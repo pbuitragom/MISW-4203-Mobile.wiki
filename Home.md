@@ -57,92 +57,86 @@
 
 ## Proyecto Vinilos - Sección Sprint 1
 
-- [Descripción de la iteración](#)
-- [Entregables](#)
-- [Avances y resultados](#)
+-  Descripción de la iteración 
+-  Entregables 
+-  Avances y resultados 
 
 ## Proyecto Vinilos - Sección Sprint 2
 
-- [Descripción de la iteración](#)
-- [Entregables](#)
-- [Avances y resultados](#)
+-  Descripción de la iteración
+-  Entregables
+-  Avances y resultados
 
 ## Proyecto Vinilos - Sección Sprint 3
 
-- [Descripción de la iteración](#)
-- [Entregables](#)
-- [Avances y resultados](#)
+-  Descripción de la iteración 
+-  Entregables
+-  Avances y resultados 
 
 
 ## Documentación para Usuarios
 
-- [Manual de Usuario para Iteración 1](#)
-- [Manual de Usuario para Iteración 2](#)
-- [Manual de Usuario para Iteración 3](#)
-- [Manuales de Instalación y Configuración](#)
+-  Manual de Usuario para Iteración 1
+-  Manual de Usuario para Iteración 2
+-  Manual de Usuario para Iteración 3
+-  Manuales de Instalación y Configuración
 
 ## Seguimiento y Control
 
 ### Sprint Review
-
+- **Inception**
+  -  Demostración Sprint 1 - Video
+  -  Presentación Sprint 1
+  -  Inceptioon Review - Wiki
+ 
 - **Sprint 1**
-  - [Demostración Sprint 1 - Video](#)
-  - [Presentación Sprint 1](#)
-  - [Sprint 1 Review - Wiki](#)
-  - [Link a Página de Despliegue](#)
+  -  Demostración Sprint 1 - Video
+  -  Presentación Sprint 1
+  -  Sprint 1 Review - Wiki
+  -  Link a Página de Despliegue
 
 - **Sprint 2**
-  - [Demostración Sprint 2 - Video](#)
-  - [Presentación Sprint 2](#)
-  - [Sprint 2 Review - Wiki](#)
-  - [Link a Página de Despliegue](#)
+  - Demostración Sprint 2 - Video
+  - Presentación Sprint 2
+  - Sprint 2 Review - Wiki
+  - Link a Página de Despliegue
 
 - **Sprint 3**
-  - [Demostración Sprint 3 - Video](#)
-  - [Presentación Sprint 3](#)
-  - [Sprint 3 Review - Wiki](#)
-  - [Link a Página de Despliegue](#)
+  - Demostración Sprint 3 - Video
+  - Presentación Sprint 3
+  - Sprint 3 Review - Wiki
+  - Link a Página de Despliegue
 
 ### Sprint Retrospective
 
 - **Sprint 1**
-  - [Starfish - Retrospective - MIRO](#)
+  - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=951879776380)
   - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 1](#)
 
 - **Sprint 2**
-  - [Retrospective Sprint 2 - MIRO](#)
+  - [Retrospective Sprint 2 - MIRO](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=195377103441)
   - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 2](#)
 
 - **Sprint 3**
-  - [Retrospective Sprint 3 - MIRO](#)
+  - [Retrospective Sprint 3 - MIRO](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=720614740381)
   - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 3](#)
 
 ### Daily Meeting
 - **Inception**
-  - [Daily 1](#)
-  - [Daily 2](#)
-
+  - [Reunión de equipo 1](#)
+  - [Reunión de equipo 2](#)
 - **Sprint 1**
-  - Daily 1
-  - Daily 2
-  - Daily 3
-  - Daily 4
-
+  - Reunión de equipo 1
+  - Reunión de equipo 2
 - **Sprint 2**
-  - Daily 1
-  - Daily 2
-  - Daily 3
-  - Daily 4
-
+  - Reunión de equipo 1
+  - Reunión de equipo 2
 - **Sprint 3**
-  - Daily 1
-  - Daily 2
-  - Daily 3
-  - Daily 4
-
+  - Reunión de equipo 1
+  - Reunión de equipo 2
 
 ### Tablero de Tareas - Projects 
 - **Inception**
@@ -155,7 +149,6 @@
   - [Backlog- Sprint 3](#)
 
 ### Calculo de Velocidad- HU Base Excel
-
 - **Sprint 1**
   - [Calculo de Velocidad Sprint 1- HU Base Excel](#)
 - **Sprint 2**
@@ -164,14 +157,12 @@
   - [Calculo de Velocidad Sprint 3- HU Base Excel](#)
 
 ### Otros
-
 - [Flujos de Trabajo](#)
 - [Video Estimación- Planning Poker](#)
+- [Canvas del Equipo](#)
 - [Informe de Riesgo](#)
 
 ### Gestión de Cambios organizados por Sprints
-- **Inception**
-  - [Gestión de Cambios - Inception](#)
 - **Sprint 1**
   - [Gestión de Cambios - Sprint 1](#)
 - **Sprint 2**
