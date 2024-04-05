@@ -44,7 +44,7 @@
 
 ## Proyecto Vinilos - Sección Inception
 * [Descripción de la iteración](link-aqui)
-* [Entregables Semana 1 y 2 ](link-aqui)
+* [Entregables Semana 1 ](link-aqui)
     * [**Backlog de Producto**](link-aqui)
     * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
     * [**Planeación de Iteraciones**](link-aqui)
@@ -53,7 +53,7 @@
     * [**Tablero de Tareas**](link-aqui)
     * [**Reuniones de Equipo**](link-aqui)
     
-* [Avances y resultados Semana 1 y 2 ](link-aqui)
+* [Avances y resultados Semana 1 ](link-aqui)
 
 
 ## Proyecto Vinilos - Sección Sprint 1
