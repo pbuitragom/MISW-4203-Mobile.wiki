@@ -1,7 +1,7 @@
 ### Repositorios
 | Nombre                        | Ubicación (URL)                                                                    | Propósito                                        |
 |-------------------------------|-------------------------------------------------------------------------------------|--------------------------------------------------|
-| vinilos-backend               | https://github.com/pbuitragom/MISW-4203-Mobile                                      | Backend para la aplicación móvil de Vinilos      |
+| vinilos-backend               | https://github.com/TheSoftwareDesignLab/BackVynils                                  | Backend para la aplicación móvil de Vinilos      |
 | vinilos-android               | https://github.com/pbuitragom/MISW-4203-Mobile                                      | Aplicación Android para Vinilos                  |
 
 ### Flujo
