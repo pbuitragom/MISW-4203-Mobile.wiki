@@ -6,7 +6,7 @@
 
 ### Flujo
 El Flujo de trabajo sera Gitflow.
-![image]()
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/5b2ad5ee-1b28-4a7c-bedb-73680cc6c8ee)
 
 
 
