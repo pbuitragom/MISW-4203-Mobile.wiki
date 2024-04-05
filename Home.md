@@ -27,7 +27,8 @@
 
 ## Requerimientos
 
-- [**Historias de Usuario**](link-aqui)
+- [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
+
 - [**Mockups y Prototipos**](https://www.figma.com/file/Jy3xVcSCGOWBr9g22oCRwm/Ingenier%C3%ADa-de-software-para-aplicaciones-m%C3%B3viles?type=design&node-id=2407%3A4768&mode=design&t=k5M8b9OpxtFfMFmk-1)
 
 ## Arquitectura del Sistema
@@ -45,7 +46,7 @@
 * [Descripción de la iteración](link-aqui)
 * [Entregables Semana 1 y 2 ](link-aqui)
     * [**Backlog de Producto**](link-aqui)
-    * [**Historias de Usuario**](link-aqui)
+    * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
     * [**Planeación de Iteraciones**](link-aqui)
     * [**Flujos de trabajo**](link-aqui)
     * [**Diseño de UX/UI**](link-aqui)
