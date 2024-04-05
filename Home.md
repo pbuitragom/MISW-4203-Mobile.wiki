@@ -14,7 +14,10 @@
 1. [Backlog de Producto](#backlog-de-producto)
 2. [Requerimientos](#requerimientos)
 3. [Arquitectura del Sistema](#arquitectura-del-sistema)
-4. [Proyecto Vinilos - Secciones](#proyecto-vinilos---secciones)
+4. [Proyecto Vinilos - Sección Inception](#proyecto-vinilos---secciones-inception)
+5. [Proyecto Vinilos - Sección Sprint 1](#proyecto-vinilos---secciones-sprint-1)
+6. [Proyecto Vinilos - Sección Sprint 2](#proyecto-vinilos---secciones-sprint-2)
+7. [Proyecto Vinilos - Sección Sprint 3](#proyecto-vinilos---secciones-sprint-3)
 5. [Documentación para Usuarios](#documentación-para-usuarios)
 6. [Seguimiento y Control](#seguimiento-y-control)
 
@@ -38,9 +41,7 @@
     - [Modelo de Navegación](link-aqui)
     - [Modelo de Navegación - MIRO](link-aqui)
 
-## Proyecto Vinilos - Secciones
-
-### Inception
+## Proyecto Vinilos - Sección Inception
 * [Descripción de la iteración](link-aqui)
 * [Entregables Semana 1 y 2 ](link-aqui)
     * [**Backlog de Producto**](link-aqui)
@@ -54,140 +55,126 @@
 * [Avances y resultados Semana 1 y 2 ](link-aqui)
 
 
-### Sprint 1
+## Proyecto Vinilos - Sección Sprint 1
 
-- [Descripción de la iteración](link-aqui)
-- [Entregables](link-aqui)
-- [Avances y resultados](link-aqui)
+- [Descripción de la iteración](#)
+- [Entregables](#)
+- [Avances y resultados](#)
 
-### Sprint 2
+## Proyecto Vinilos - Sección Sprint 2
 
-- [Descripción de la iteración](link-aqui)
-- [Entregables](link-aqui)
-- [Avances y resultados](link-aqui)
+- [Descripción de la iteración](#)
+- [Entregables](#)
+- [Avances y resultados](#)
 
-### Sprint 3
+## Proyecto Vinilos - Sección Sprint 3
 
-- [Descripción de la iteración](link-aqui)
-- [Entregables](link-aqui)
-- [Avances y resultados](link-aqui)
+- [Descripción de la iteración](#)
+- [Entregables](#)
+- [Avances y resultados](#)
 
 
 ## Documentación para Usuarios
 
-- [Manual de Usuario para Iteración 1](link-aqui)
-- [Manual de Usuario para Iteración 2](link-aqui)
-- [Manual de Usuario para Iteración 3](link-aqui)
-- [Manuales de Instalación y Configuración](link-aqui)
+- [Manual de Usuario para Iteración 1](#)
+- [Manual de Usuario para Iteración 2](#)
+- [Manual de Usuario para Iteración 3](#)
+- [Manuales de Instalación y Configuración](#)
 
 ## Seguimiento y Control
 
 ### Sprint Review
 
 - **Sprint 1**
-  - [Demostración Sprint 1 - Video](link-aqui)
-  - [Presentación Sprint 1](link-aqui)
-  - [Sprint 1 Review - Wiki](link-aqui)
-  - [Link a Página de Despliegue](link-aqui)
+  - [Demostración Sprint 1 - Video](#)
+  - [Presentación Sprint 1](#)
+  - [Sprint 1 Review - Wiki](#)
+  - [Link a Página de Despliegue](#)
 
 - **Sprint 2**
-  - [Demostración Sprint 2 - Video](link-aqui)
-  - [Presentación Sprint 2](link-aqui)
-  - [Sprint 2 Review - Wiki](link-aqui)
-  - [Link a Página de Despliegue](link-aqui)
+  - [Demostración Sprint 2 - Video](#)
+  - [Presentación Sprint 2](#)
+  - [Sprint 2 Review - Wiki](#)
+  - [Link a Página de Despliegue](#)
 
 - **Sprint 3**
-  - [Demostración Sprint 3 - Video](link-aqui)
-  - [Presentación Sprint 3](link-aqui)
-  - [Sprint 3 Review - Wiki](link-aqui)
-  - [Link a Página de Despliegue](link-aqui)
+  - [Demostración Sprint 3 - Video](#)
+  - [Presentación Sprint 3](#)
+  - [Sprint 3 Review - Wiki](#)
+  - [Link a Página de Despliegue](#)
 
 ### Sprint Retrospective
 
 - **Sprint 1**
-  - [Starfish - Retrospective - MIRO](link-aqui)
-  - [Video de Retrospective - MIRO](link-aqui)
-  - [Presentación PPT Retrospectiva Sprint 1](link-aqui)
+  - [Starfish - Retrospective - MIRO](#)
+  - [Video de Retrospective - MIRO](#)
+  - [Presentación PPT Retrospectiva Sprint 1](#)
 
 - **Sprint 2**
-  - [Retrospective Sprint 2 - MIRO](link-aqui)
-  - [Video de Retrospective - MIRO](link-aqui)
-  - [Presentación PPT Retrospectiva Sprint 2](link-aqui)
+  - [Retrospective Sprint 2 - MIRO](#)
+  - [Video de Retrospective - MIRO](#)
+  - [Presentación PPT Retrospectiva Sprint 2](#)
 
 - **Sprint 3**
-  - [Retrospective Sprint 3 - MIRO](link-aqui)
-  - [Video de Retrospective - MIRO](link-aqui)
-  - [Presentación PPT Retrospectiva Sprint 3](link-aqui)
+  - [Retrospective Sprint 3 - MIRO](#)
+  - [Video de Retrospective - MIRO](#)
+  - [Presentación PPT Retrospectiva Sprint 3](#)
 
 ### Daily Meeting
+- **Inception**
+  - [Daily 1](#)
+  - [Daily 2](#)
 
 - **Sprint 1**
-  - [Daily 1](link-aqui)
-  - [Daily 2](link-aqui)
-  - [Daily 3](link-aqui)
-  - [Daily 4](link-aqui)
+  - Daily 1
+  - Daily 2
+  - Daily 3
+  - Daily 4
 
 - **Sprint 2**
-  - [Daily 1](link-aqui)
-  - [Daily 2](link-aqui)
-  - [Daily 3](link-aqui)
-  - [Daily 4](link-aqui)
+  - Daily 1
+  - Daily 2
+  - Daily 3
+  - Daily 4
 
 - **Sprint 3**
-  - [Daily 1](link-aqui)
-  - [Daily 2](link-aqui)
-  - [Daily 3](link-aqui)
-  - [Daily 4](link-aqui)
+  - Daily 1
+  - Daily 2
+  - Daily 3
+  - Daily 4
 
-### Burndown
 
+### Tablero de Tareas - Projects 
+- **Inception**
+  - [Backlog - Inception](#)
 - **Sprint 1**
-  - [Burndown - Sprint 1](link-aqui)
-  - [Burndown - Imagen](link-aqui)
-
+  - [Backlog- Sprint 1](#)
 - **Sprint 2**
-  - [Burndown - Sprint 2](link-aqui)
-  - [Burndown - Imagen](link-aqui)
-
+  - [Backlog- Sprint 2](#)
 - **Sprint 3**
-  - [Burndown - Sprint 3](link-aqui)
-  - [Burndown - Imagen](link-aqui)
-
-### Projects - Tablero de Tareas 
-
-- **Sprint 1**
-  - [Backlog- Sprint 1](link-aqui)
-
-- **Sprint 2**
-  - [Backlog- Sprint 2](link-aqui)
-
-- **Sprint 3**
-  - [Backlog- Sprint 3](link-aqui)
+  - [Backlog- Sprint 3](#)
 
 ### Calculo de Velocidad- HU Base Excel
 
 - **Sprint 1**
-  - [Calculo de Velocidad Sprint 1- HU Base Excel](link-aqui)
-
+  - [Calculo de Velocidad Sprint 1- HU Base Excel](#)
 - **Sprint 2**
-  - [Calculo de Velocidad Sprint 2- HU Base Excel](link-aqui)
-
+  - [Calculo de Velocidad Sprint 2- HU Base Excel](#)
 - **Sprint 3**
-  - [Calculo de Velocidad Sprint 3- HU Base Excel](link-aqui)
+  - [Calculo de Velocidad Sprint 3- HU Base Excel](#)
 
 ### Otros
 
-- [Flujos de Trabajo](link-aqui)
-- [Video Estimación- Planning Poker](link-aqui)
-- [Informe de Riesgo](link-aqui)
+- [Flujos de Trabajo](#)
+- [Video Estimación- Planning Poker](#)
+- [Informe de Riesgo](#)
 
 ### Gestión de Cambios organizados por Sprints
-
+- **Inception**
+  - [Gestión de Cambios - Inception](#)
 - **Sprint 1**
-  - [Gestión de Cambios - Sprint 1](link-aqui)
-
+  - [Gestión de Cambios - Sprint 1](#)
 - **Sprint 2**
-  - [Gestión de Cambios - Sprint 2](link-aqui)
-
+  - [Gestión de Cambios - Sprint 2](#)
 - **Sprint 3**
-  - [Gestión de Cambios - Sprint 3](link-aqui)
+  - [Gestión de Cambios - Sprint 3](#)
