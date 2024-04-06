@@ -20,8 +20,6 @@ HU08 | Comentar un álbum | Como coleccionista quiero comentar un álbum para da
 | Completo | Todas las funcionalidades contempladas en el enunciado están presentes en las historias. | Equipo  |
 | Consistente | No se observan contradicciones ni inconsistencias entre las historias. | Equipo  |
 | Independiente  | Las historias son independientes entre sí y podrían desarrollarse por separado. | Equipo  |
-| Completo  | Cada historia detallada cubre completamente las funcionalidades solicitadas y contiene la información necesaria. | Equipo   |
-| Consistente | No se presentan contradicciones ni inconsistencias en las historias detalladas. | Equipo |
 | Negociable | Se ha determinado si cada historia es necesaria o deseable para el producto. | Equipo  |
 | Valiosa  | Cada historia agrega valor al producto y a los usuarios. | Equipo  |
 | Estimable | Es posible estimar el esfuerzo para desarrollar las historias en una tecnología conocida. | Equipo  |
