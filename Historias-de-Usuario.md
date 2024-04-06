@@ -9,7 +9,7 @@ HU04 | Consultar la información detallada de un artista | Como usuario visitant
 HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | [Irina Sinning]()
 HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [Irina Sinning]()
 [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | [Pedro Buitrago]()
-HU08 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | [Pedro Buitrago]()
+[HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08)| Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | [Pedro Buitrago]()
 
 
 ### Revisión 
