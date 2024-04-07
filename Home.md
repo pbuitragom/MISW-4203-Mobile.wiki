@@ -23,70 +23,107 @@
 
 ## Backlog de Producto
 
-* [Backlog de Producto](link-aqui)
+* [Backlog de Producto](https://github.com/users/pbuitragom/projects/3)
 
-## Requerimientos
+## Requerimientos 
 
 - [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
 
 - [**Mockups y Prototipos**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
 
-## Arquitectura de la Aplicación Móvil 
+## Arquitectura del sistema 
 - [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
   - **Diseño de Navegación**
     - [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-    - [Modelo de Navegación - ](link-aqui)
+    - [Modelo de Navegación - ](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
   - **Vista Funcional**
     - [Modelo Componente-Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
 
-
-
 ## Proyecto Vinilos - Sección Inception
-* [Descripción de la iteración](link-aqui)
+* [Descripción del Inception](link-aqui)
 * Entregables Semana 1 
-    * [**Enlace Repositorio**](link-aqui)
-    * [**Enlace Wiki**](link-aqui)
+    * [**Enlace Repositorio**](https://github.com/pbuitragom/MISW-4203-Mobile)
+    * [**Enlace Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
     * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
-    * [**Backlog de Producto**](link-aqui)
+    * [**Backlog de Producto**](https://github.com/users/pbuitragom/projects/3)
     * [**Planeación de Iteraciones**](link-aqui)
       - [**Video de Planeación**](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
     * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-       * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-      * [**Diagrama de Navegacion Wireframe**](link-aqui)
-      * [**Diagrama de Componentes**](link-aqui)
+       * [**Diseño de UX/UI - Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+      * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+      * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
     * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-    * [**Tablero de Tareas**](link-aqui)
-    * [**Reuniones de Equipo**](link-aqui)
+    * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
+    * [Reunión de equipo W1 - Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
     * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
 * [Avances y resultados Semana 1 ](link-aqui)
 
 
 ## Proyecto Vinilos - Sección Sprint 1
-
--  Descripción de la iteración 
--  Entregables 
-   * README 
-   * Documentos de diseño de arquitectura 
-   * Estrategia de pruebas 
-   * Artefactos de pruebas  
-     * Inventario
-     * Scripts
-     * Reportes de defectos
-   * Enlace a repositorio 
-   * Enlace a Wiki
+-  Descripción de la iteración 1 - Sprint 1 
+-  Entregables de la iteración 1 - Sprint 1 
    * Archivo APK listo para instalar
+   * Enlace a Repositorio
+     * README 
+     * Tablero de Tareas
+     * Labels y milestones
+     * Issues
+     * Enlace a Wiki
+     * GitFlow
+   * Historias de Usuario implementadas
+     * Diseño arquitectónico
+     * Estrategia de pruebas 
+     * Artefactos de pruebas  
+       * Inventario
+       * Scripts/Casos de prueba
+       * Reportes de defectos
+     * Código de la app con las historias de usuario de la iteración 1 - Sprint 1
+   * Retrospectiva Sprint 1 
 -  Avances y resultados 
 
 ## Proyecto Vinilos - Sección Sprint 2
+-  Descripción de la iteración 2 - Sprint 2 
+-  Entregables de la iteración 2 - Sprint 2 
+   * Archivo APK listo para instalar
+   * Enlace a Repositorio
+     * README 
+     * Tablero de Tareas
+     * Labels y milestones
+     * Issues
+     * Enlace a Wiki
+     * GitFlow
+   * Historias de Usuario implementadas
+     * Diseño arquitectónico
+     * Estrategia de pruebas 
+     * Artefactos de pruebas  
+       * Inventario
+       * Scripts/Casos de prueba
+       * Reportes de defectos
+     * Código de la app con las historias de usuario de la iteración 2 - Sprint 2
+   * Retrospectiva Sprint 2 
+-  Avances y resultados 
 
--  Descripción de la iteración
--  Entregables
--  Avances y resultados
 
 ## Proyecto Vinilos - Sección Sprint 3
-
--  Descripción de la iteración 
--  Entregables
+-  Descripción de la iteración 3 - Sprint 3 
+-  Entregables de la iteración 3 - Sprint 3 
+   * Archivo APK listo para instalar
+   * Enlace a Repositorio
+     * README 
+     * Tablero de Tareas
+     * Labels y milestones
+     * Issues
+     * Enlace a Wiki
+     * GitFlow
+   * Historias de Usuario implementadas
+     * Diseño arquitectónico
+     * Estrategia de pruebas 
+     * Artefactos de pruebas  
+       * Inventario
+       * Scripts/Casos de prueba
+       * Reportes de defectos
+     * Código de la app con las historias de usuario de la iteración 3 - Sprint 3
+   * Retrospectiva Sprint 3 
 -  Avances y resultados 
 
 
@@ -105,35 +142,32 @@
   -  Demostración Sprint 1 - Video
   -  Presentación Sprint 1
   -  Sprint 1 Review - Wiki
-  -  Link a Página de Despliegue
+  -  Link a Despliegue
 
 - **Sprint 2**
   - Demostración Sprint 2 - Video
   - Presentación Sprint 2
   - Sprint 2 Review - Wiki
-  - Link a Página de Despliegue
+  - Link a Despliegue
 
 - **Sprint 3**
   - Demostración Sprint 3 - Video
   - Presentación Sprint 3
   - Sprint 3 Review - Wiki
-  - Link a Página de Despliegue
+  - Link a Despliegue
 
 ### Sprint Retrospective
 - **Inception**
   - [Starfish - Inception Retrospective - MIRO](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
 
 - **Sprint 1**
-  - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=951879776380)
-  - [Presentación PPT Retrospectiva Sprint 1](#)
+  - Starfish - Retrospective - MIRO
 
 - **Sprint 2**
-  - [Retrospective Sprint 2 - MIRO](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=195377103441)
-  - [Presentación PPT Retrospectiva Sprint 2](#)
+  - Retrospective Sprint 2 - MIRO
 
 - **Sprint 3**
-  - [Retrospective Sprint 3 - MIRO](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=720614740381)
-  - [Presentación PPT Retrospectiva Sprint 3](#)
+  - Retrospective Sprint 3 - MIRO
 
 ### Reuniones de Equipo 
 - **Inception**
@@ -151,24 +185,22 @@
 
 ### Tablero de Tareas - Projects 
 - **Inception**
-  - [Backlog - Inception](#)
+  - [Backlog - Inception](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 1**
-  - [Backlog- Sprint 1](#)
+  - Backlog- Sprint 1
 - **Sprint 2**
-  - [Backlog- Sprint 2](#)
+  - Backlog- Sprint 2
 - **Sprint 3**
-  - [Backlog- Sprint 3](#)
+  - Backlog- Sprint 3
 
 ### Otros
 - [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-- [Video Estimación- Planning Poker](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
-- [Canvas del Equipo](#)
-- [Informe de Riesgo](#)
+- [Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
 
 ### Gestión de Cambios organizados por Sprints
 - **Sprint 1**
-  - [Gestión de Cambios - Sprint 1](#)
+  - Gestión de Cambios - Sprint 1
 - **Sprint 2**
-  - [Gestión de Cambios - Sprint 2](#)
+  - Gestión de Cambios - Sprint 2
 - **Sprint 3**
-  - [Gestión de Cambios - Sprint 3](#)
+  - Gestión de Cambios - Sprint 3
