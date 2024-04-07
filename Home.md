@@ -37,7 +37,7 @@
   - [Documento de Diseño de Arquitectura del Proyecto: Vinilos](link-aqui)
 - [**Diseño de UX/UI**](link-aqui)
   - **Vista Funcional**
-    - [Modelo Componente-Conector](link-aqui)
+    - [Modelo Componente-Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector
   - **Diseño de Navegación**
     - [Modelo de Navegación](link-aqui)
     - [Modelo de Navegación - MIRO](link-aqui)
