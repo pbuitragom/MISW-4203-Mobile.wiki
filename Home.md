@@ -29,38 +29,35 @@
 
 - [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
 
-- [**Mockups y Prototipos**](https://www.figma.com/file/Jy3xVcSCGOWBr9g22oCRwm/Ingenier%C3%ADa-de-software-para-aplicaciones-m%C3%B3viles?type=design&node-id=2407%3A4768&mode=design&t=k5M8b9OpxtFfMFmk-1)
+- [**Mockups y Prototipos**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
 
-## Arquitectura del Sistema
-
-- [**Diseño de Arquitectura del Proyecto: Vinilos**](link-aqui)
-  - [Documento de Diseño de Arquitectura del Proyecto: Vinilos](link-aqui)
+## Arquitectura de la Aplicación Móvil 
 - [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+  - **Diseño de Navegación**
+    - [**Prototipo digital - Wireframe navegable**] (https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160
+    - [Modelo de Navegación - ](link-aqui)
   - **Vista Funcional**
     - [Modelo Componente-Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
-  - **Diseño de Navegación**
-    - [Modelo de Navegación](link-aqui)
+
 
 
 ## Proyecto Vinilos - Sección Inception
 * [Descripción de la iteración](link-aqui)
-* [Entregables Semana 1 ](link-aqui)
+* Entregables Semana 1 
     * [**Enlace Repositorio**](link-aqui)
     * [**Enlace Wiki**](link-aqui)
     * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
-
     * [**Backlog de Producto**](link-aqui)
     * [**Planeación de Iteraciones**](link-aqui)
       - [**Video de Planeación**](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
-    * [**Diseño de UX/UI**](link-aqui)
-      * [**Diseño de UX/UI**](link-aqui)
+    * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+       * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
       * [**Diagrama de Navegacion Wireframe**](link-aqui)
       * [**Diagrama de Componentes**](link-aqui)
     * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
     * [**Tablero de Tareas**](link-aqui)
     * [**Reuniones de Equipo**](link-aqui)
-    * [**Retrospectiva**](link-aqui)
-   
+    * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
 * [Avances y resultados Semana 1 ](link-aqui)
 
 
@@ -123,25 +120,24 @@
   - Link a Página de Despliegue
 
 ### Sprint Retrospective
+- **Inception**
+  - [Starfish - Inception Retrospective - MIRO](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
 
 - **Sprint 1**
   - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=951879776380)
-  - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 1](#)
 
 - **Sprint 2**
   - [Retrospective Sprint 2 - MIRO](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=195377103441)
-  - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 2](#)
 
 - **Sprint 3**
   - [Retrospective Sprint 3 - MIRO](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=720614740381)
-  - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 3](#)
 
 ### Reuniones de Equipo 
 - **Inception**
-  - [Reunión de equipo W1 - Planning](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+  - [Reunión de equipo W1 - Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
   - [Reunión de equipo W2](#)
 - **Sprint 1**
   - Reunión de equipo W3
