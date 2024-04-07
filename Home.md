@@ -35,24 +35,32 @@
 
 - [**Diseño de Arquitectura del Proyecto: Vinilos**](link-aqui)
   - [Documento de Diseño de Arquitectura del Proyecto: Vinilos](link-aqui)
-- [**Diseño de UX/UI**](link-aqui)
+- [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
   - **Vista Funcional**
     - [Modelo Componente-Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
   - **Diseño de Navegación**
     - [Modelo de Navegación](link-aqui)
-    - [Modelo de Navegación - MIRO](link-aqui)
+
 
 ## Proyecto Vinilos - Sección Inception
 * [Descripción de la iteración](link-aqui)
 * [Entregables Semana 1 ](link-aqui)
-    * [**Backlog de Producto**](link-aqui)
+    * [**Enlace Repositorio**](link-aqui)
+    * [**Enlace Wiki**](link-aqui)
     * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
+
+    * [**Backlog de Producto**](link-aqui)
     * [**Planeación de Iteraciones**](link-aqui)
-    * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
+      - [**Video de Planeación**](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
     * [**Diseño de UX/UI**](link-aqui)
+      * [**Diseño de UX/UI**](link-aqui)
+      * [**Diagrama de Navegacion Wireframe**](link-aqui)
+      * [**Diagrama de Componentes**](link-aqui)
+    * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
     * [**Tablero de Tareas**](link-aqui)
     * [**Reuniones de Equipo**](link-aqui)
-    
+    * [**Retrospectiva**](link-aqui)
+   
 * [Avances y resultados Semana 1 ](link-aqui)
 
 
@@ -63,8 +71,13 @@
    * README 
    * Documentos de diseño de arquitectura 
    * Estrategia de pruebas 
-   * Artefacto de pruebas  
-   * Documentos de diseño/arquitectura
+   * Artefactos de pruebas  
+     * Inventario
+     * Scripts
+     * Reportes de defectos
+   * Enlace a repositorio 
+   * Enlace a Wiki
+   * Archivo APK listo para instalar
 -  Avances y resultados 
 
 ## Proyecto Vinilos - Sección Sprint 2
@@ -82,18 +95,14 @@
 
 ## Documentación para Usuarios
 
--  Manual de Usuario para Iteración 1
--  Manual de Usuario para Iteración 2
--  Manual de Usuario para Iteración 3
+-  Manual de Usuario para Sprint 1
+-  Manual de Usuario para Sprint 2
+-  Manual de Usuario para Sprint 3
 -  Manuales de Instalación y Configuración
 
 ## Seguimiento y Control
 
 ### Sprint Review
-- **Inception**
-  -  Demostración Sprint 1 - Video
-  -  Presentación Sprint 1
-  -  Inceptioon Review - Wiki
  
 - **Sprint 1**
   -  Demostración Sprint 1 - Video
@@ -130,19 +139,19 @@
   - [Video de Retrospective - MIRO](#)
   - [Presentación PPT Retrospectiva Sprint 3](#)
 
-### Daily Meeting
+### Reuniones de Equipo 
 - **Inception**
-  - [Reunión de equipo 1](#)
-  - [Reunión de equipo 2](#)
+  - [Reunión de equipo W1 - Planning](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+  - [Reunión de equipo W2](#)
 - **Sprint 1**
-  - Reunión de equipo 1
-  - Reunión de equipo 2
+  - Reunión de equipo W3
+  - Reunión de equipo W4
 - **Sprint 2**
-  - Reunión de equipo 1
-  - Reunión de equipo 2
+  - Reunión de equipo W5
+  - Reunión de equipo W6
 - **Sprint 3**
-  - Reunión de equipo 1
-  - Reunión de equipo 2
+  - Reunión de equipo W7
+  - Reunión de equipo W8
 
 ### Tablero de Tareas - Projects 
 - **Inception**
@@ -154,17 +163,9 @@
 - **Sprint 3**
   - [Backlog- Sprint 3](#)
 
-### Calculo de Velocidad- HU Base Excel
-- **Sprint 1**
-  - [Calculo de Velocidad Sprint 1- HU Base Excel](#)
-- **Sprint 2**
-  - [Calculo de Velocidad Sprint 2- HU Base Excel](#)
-- **Sprint 3**
-  - [Calculo de Velocidad Sprint 3- HU Base Excel](#)
-
 ### Otros
 - [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-- [Video Estimación- Planning Poker](#)
+- [Video Estimación- Planning Poker](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
 - [Canvas del Equipo](#)
 - [Informe de Riesgo](#)
 
