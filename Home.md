@@ -60,6 +60,11 @@
 
 -  Descripción de la iteración 
 -  Entregables 
+   * README 
+   * Documentos de diseño de arquitectura 
+   * Estrategia de pruebas 
+   * Artefacto de pruebas  
+   * Documentos de diseño/arquitectura
 -  Avances y resultados 
 
 ## Proyecto Vinilos - Sección Sprint 2
