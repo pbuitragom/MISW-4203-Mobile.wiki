@@ -14,32 +14,29 @@
 1. [Backlog de Producto](#backlog-de-producto)
 2. [Requerimientos](#requerimientos)
 3. [Arquitectura del Sistema](#arquitectura-del-sistema)
-4. [Proyecto Vinilos - Sección Inception](#proyecto-vinilos---secciones-inception)
-5. [Proyecto Vinilos - Sección Sprint 1](#proyecto-vinilos---secciones-sprint-1)
-6. [Proyecto Vinilos - Sección Sprint 2](#proyecto-vinilos---secciones-sprint-2)
-7. [Proyecto Vinilos - Sección Sprint 3](#proyecto-vinilos---secciones-sprint-3)
+4. [Proyecto Vinilos - Inception](#proyecto-vinilos---inception)
+5. [Proyecto Vinilos - Sprint 1](#proyecto-vinilos---sprint-1)
+6. [Proyecto Vinilos - Sprint 2](#proyecto-vinilos---sprint-2)
+7. [Proyecto Vinilos - Sprint 3](#proyecto-vinilos---sprint-3)
 5. [Documentación para Usuarios](#documentación-para-usuarios)
 6. [Seguimiento y Control](#seguimiento-y-control)
 
 ## Backlog de Producto
-
 * [Backlog de Producto](https://github.com/users/pbuitragom/projects/3)
 
 ## Requerimientos 
-
 - [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
-
 - [**Mockups y Prototipos**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
 
 ## Arquitectura del sistema 
 - [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
   - **Diseño de Navegación**
     - [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-    - [*Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+    - [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
   - **Vista Funcional**
     - [**Modelo Componente-Conector**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
 
-## Proyecto Vinilos - Sección Inception
+## Proyecto Vinilos - Inception
 * [Descripción del Inception](link-aqui)
 * Entregables Semana 1 
     * [**Enlace Repositorio**](https://github.com/pbuitragom/MISW-4203-Mobile)
@@ -55,11 +52,10 @@
        * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
     * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-
 * [Avances y resultados Semana 1 ](link-aqui)
 
 
-## Proyecto Vinilos - Sección Sprint 1
+## Proyecto Vinilos - Sprint 1
 -  Descripción de la iteración 1 - Sprint 1 
 -  Entregables de la iteración 1 - Sprint 1 
    * Archivo APK listo para instalar
@@ -81,7 +77,7 @@
    * Retrospectiva Sprint 1 
 -  Avances y resultados 
 
-## Proyecto Vinilos - Sección Sprint 2
+## Proyecto Vinilos - Sprint 2
 -  Descripción de la iteración 2 - Sprint 2 
 -  Entregables de la iteración 2 - Sprint 2 
    * Archivo APK listo para instalar
@@ -104,7 +100,7 @@
 -  Avances y resultados 
 
 
-## Proyecto Vinilos - Sección Sprint 3
+## Proyecto Vinilos - Sprint 3
 -  Descripción de la iteración 3 - Sprint 3 
 -  Entregables de la iteración 3 - Sprint 3 
    * Archivo APK listo para instalar
