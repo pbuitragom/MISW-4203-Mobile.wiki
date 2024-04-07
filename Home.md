@@ -128,7 +128,6 @@
 
 
 ## Documentación para Usuarios
-
 -  Manual de Usuario para Sprint 1
 -  Manual de Usuario para Sprint 2
 -  Manual de Usuario para Sprint 3
@@ -137,19 +136,16 @@
 ## Seguimiento y Control
 
 ### Sprint Review
- 
 - **Sprint 1**
   -  Demostración Sprint 1 - Video
   -  Presentación Sprint 1
   -  Sprint 1 Review - Wiki
   -  Link a Despliegue
-
 - **Sprint 2**
   - Demostración Sprint 2 - Video
   - Presentación Sprint 2
   - Sprint 2 Review - Wiki
   - Link a Despliegue
-
 - **Sprint 3**
   - Demostración Sprint 3 - Video
   - Presentación Sprint 3
@@ -159,13 +155,10 @@
 ### Sprint Retrospective
 - **Inception**
   - [Starfish - Inception Retrospective - MIRO](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-
 - **Sprint 1**
   - Starfish - Retrospective - MIRO
-
 - **Sprint 2**
   - Retrospective Sprint 2 - MIRO
-
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
