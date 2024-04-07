@@ -21,7 +21,7 @@
 5. [Documentación para Usuarios](#documentación-para-usuarios)
 6. [Seguimiento y Control](#seguimiento-y-control)
 
-## Backlog de Producto
+## [Backlog de Producto](https://github.com/users/pbuitragom/projects/3)
 * [Backlog de Producto](https://github.com/users/pbuitragom/projects/3)
 
 ## Requerimientos 
