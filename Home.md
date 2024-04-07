@@ -35,27 +35,27 @@
 - [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
   - **Diseño de Navegación**
     - [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-    - [Modelo de Navegación - ](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+    - [*Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
   - **Vista Funcional**
-    - [Modelo Componente-Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
+    - [**Modelo Componente-Conector**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
 
 ## Proyecto Vinilos - Sección Inception
 * [Descripción del Inception](link-aqui)
 * Entregables Semana 1 
     * [**Enlace Repositorio**](https://github.com/pbuitragom/MISW-4203-Mobile)
-    * [**Enlace Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
-    * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
+      * [**Enlace Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
+      * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
+      * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
     * [**Backlog de Producto**](https://github.com/users/pbuitragom/projects/3)
-    * [**Planeación de Iteraciones**](link-aqui)
-      - [**Video de Planeación**](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+      * [**Backlog de Producto - Planeación de Iteraciones**](link-aqui)
+      * [Reunión de equipo W1 - Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+    * [**Historias de Usuario**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
     * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
        * [**Diseño de UX/UI - Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-      * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
-      * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
-    * [**Flujos de trabajo**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-    * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
-    * [Reunión de equipo W1 - Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+       * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+       * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
     * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+
 * [Avances y resultados Semana 1 ](link-aqui)
 
 
@@ -188,7 +188,7 @@
 
 ### Otros
 - [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-- [Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+- [Backlog, Planning y estimación - Video](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
 
 ### Gestión de Cambios organizados por Sprints
 - **Sprint 1**
