@@ -37,7 +37,7 @@
     - [**Modelo Componente-Conector**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
 
 ## Proyecto Vinilos - Inception
-* [Descripción del Inception](link-aqui)
+* [Descripción del Inception](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Inception-%E2%80%90-Desarrollo-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 * Entregables Semana 1 
     * [**Enlace Repositorio**](https://github.com/pbuitragom/MISW-4203-Mobile)
       * [**Enlace Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
@@ -52,7 +52,7 @@
        * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
     * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-* [Avances y resultados Semana 1 ](link-aqui)
+
 
 
 ## Proyecto Vinilos - Sprint 1
