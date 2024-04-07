@@ -35,3 +35,5 @@ Indicar los acuerdos del equipo para uso de los repositorios y ramas. Incluir ac
 | Eliminar ramas | Cada desarrollador | Al finalizar el desarrollo de una historia de usuario y luego de ser aprobado e integrado en la rama principal, las ramas temporales remotas no deben ser eliminadas. | Máquina local |
 | GitHub Actions mezclar cambios de ramas temporales a develop | Cada desarrollador | Al finalizar el desarrollo de una historia de usuario se debe generar un commit con la palabra FINALIZADO, para que el GitHub Actions se ejecute y mezcle los cambios automáticamente con la rama develop. | Máquina local |
 | GitHub Actions Generar rama release y mezclar a master | Cada desarrollador | Cada vez que se quiera generar una rama release (se debe generar desde develop), se debe generar un commit vacío que contenga la palabra VERSIONADO. Asi el GitHub Actions se ejecute y mezcle los cambios automáticamente con la rama master| Máquina local |
+
+
