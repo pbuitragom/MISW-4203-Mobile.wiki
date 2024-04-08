@@ -1,4 +1,4 @@
-# Proyecto Vinilos - Sprint 2
+# Sprint 2 - Proyecto Vinilos 
 
 ## Descripción de la Iteración 2 - Sprint 2
 La segunda iteración se centrará en la expansión de la funcionalidad de la aplicación, agregando nuevas historias de usuario y mejorando la interfaz de usuario.
