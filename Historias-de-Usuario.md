@@ -9,7 +9,7 @@ Código | Nombre | Descripción | Responsable
 [HU05](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05) | Consultar listado de coleccionistas | Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese. | [Irina Sinning](https://github.com/isinning1)
 [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales. | [Irina Sinning](https://github.com/isinning1)
 [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07) | Crear un álbum | Como coleccionista quiero agregar un álbum al listado. | [Pedro Buitrago](https://github.com/pbuitragom)
-[HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08)| Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | [Pedro Buitrago](https://github.com/pbuitragom)
+[HU09](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU09)| Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión. | [Pedro Buitrago](https://github.com/pbuitragom)
 
 
 ### Revisión 
