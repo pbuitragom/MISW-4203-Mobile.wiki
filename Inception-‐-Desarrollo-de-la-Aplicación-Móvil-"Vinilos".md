@@ -66,7 +66,7 @@ Para el diseño de la interfaz de usuario, hemos utilizado la herramienta Figma.
 Puede consultar la descripción en la [Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n) y el diseño de componentes conector en [Modelo Componente Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector).
 
 ## Entregables Semana 1
-- [**Descripción del Inception**](link-aqui)
+- [**Descripción del Inception**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Inception-%E2%80%90-Desarrollo-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 - [**Repositorio**](https://github.com/pbuitragom/MISW-4203-Mobile)
   - [**Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
   - [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
