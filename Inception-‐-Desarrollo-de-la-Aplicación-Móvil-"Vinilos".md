@@ -27,7 +27,7 @@ El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https
 
 ## [**Backlog de Producto**](https://github.com/users/pbuitragom/projects/3)
 - [**Backlog de Producto**](https://github.com/users/pbuitragom/projects/3)
-- [**Planeación de Iteraciones**](link-aqui)
+- [**Planeación de Iteraciones**](https://github.com/users/pbuitragom/projects/3)
 - [Reunión de equipo W1 - Backlog, Planning y Estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
 
 ## Planificación de Sprints
