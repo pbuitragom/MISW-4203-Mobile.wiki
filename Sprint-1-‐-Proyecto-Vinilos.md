@@ -1,7 +1,7 @@
 # Proyecto Vinilos - Sprint 1
 
 ## Descripción de la Iteración 1 - Sprint 1
-La primera iteración del proyecto se enfoca en establecer la base de la aplicación, incluyendo la configuración inicial del proyecto, la implementación de historias de usuario básicas y la configuración del entorno de desarrollo.
+La primera iteración del proyecto se enfocará en establecer la base de la aplicación, incluyendo la configuración inicial del proyecto, la implementación de historias de usuario básicas y la configuración del entorno de desarrollo.
 
 ## Entregables de la iteración 1 - Sprint 1
    * Archivo APK listo para instalar
