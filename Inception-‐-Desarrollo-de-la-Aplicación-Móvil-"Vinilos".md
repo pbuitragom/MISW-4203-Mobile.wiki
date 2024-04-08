@@ -44,7 +44,7 @@ La distribución de las historias de usuario en cada iteración es la siguiente:
   - [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06): Consultar la información detallada de coleccionista.
   - [HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08): Comentar un álbum.
 
-## Historias de Usuario
+## [Historias de Usuario](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario)
 Las historias de usuario para la versión móvil de Vinilos se basan en las mismas historias de la versión web. Nuestro MVP incluye las 8 historias de usuario (HU01 – HU08), disponibles en el [Listado Historias de usuario](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Historias-de-Usuario).
 
 * Detalle de Historias de usuario
