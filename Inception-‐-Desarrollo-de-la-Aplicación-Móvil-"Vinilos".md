@@ -63,7 +63,7 @@ Las historias de usuario para la versión móvil de Vinilos se basan en las mism
 ## [Diseño de UX/UI](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
 Para el diseño de la interfaz de usuario, hemos utilizado la herramienta Figma. El prototipo digital navegable se encuentra en el siguiente enlace: [Wireframe Navegable](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160).
 
-Puede consultar la descripción en la [Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n) y el diseño de componentes conector en [Modelo Componente Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector).
+Puede consultar la descripción en la [Modelo de Navegación](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n) y el diseño de componentes conector en [Modelo Componente Conector](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector).
 
 ## Entregables Semana 1
 - [**Descripción del Inception**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Inception-%E2%80%90-Desarrollo-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
