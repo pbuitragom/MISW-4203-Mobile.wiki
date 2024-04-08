@@ -19,7 +19,7 @@ Las reuniones de trabajo establecidas son:
 
 El flujo de trabajo para el desarrollo se encuentra en [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo).
 
-## Enlace al Repositorio
+## [Enlace al Repositorio](https://github.com/pbuitragom/MISW-4203-Mobile)
 - [**Repositorio Android**](https://github.com/pbuitragom/MISW-4203-Mobile)
   - [**Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
   - [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
