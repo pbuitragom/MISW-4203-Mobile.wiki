@@ -186,6 +186,7 @@
 ### Otros
 - [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
 - [Backlog, Planning y estimación - Video](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+- [Refinamiento de Inception según recomendaciones - Video](https://www.youtube.com/watch?v=M7cYbHpJv3Q)
 
 ### Gestión de Cambios organizados por Sprints
 - **Sprint 1**
