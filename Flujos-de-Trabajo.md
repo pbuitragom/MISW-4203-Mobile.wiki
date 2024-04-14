@@ -17,7 +17,7 @@ El Flujo de trabajo sera Gitflow.
 |release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí­ se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
 | develop                 | Rama principal para integrar ramas temporales del proyecto donde estará código fuente de la solución. El Flujo de trabajo sera Gitflow. |
 | ramas de feature        |  feature/numero-de-ticket-nombre-de-la-HU formato a ser utilizado para cada rama de las historias de usuario a ser implementadas. Por ejemplo: feature/08-consultar-album. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main. |
-|ramas de bug             |  bugfix/numero-de-ticket-del-bug formato a ser utilizado para cada rama que resuelvan un bug. Por ejemplo: bugfix/17-revision-bug-listar-albumes. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main.                                                      |
+|ramas de bug             |  proveniente del master bugfix/numero-de-ticket-del-bug formato a ser utilizado para cada rama que resuelvan un bug. Por ejemplo: bugfix/17-revision-bug-listar-albumes. El nombre de cada rama debe ser escrito sin usar mayúsculas. Estas ramas serán temporales hasta que sean incluidas en la rama main.                                                      |
 
 
 ### Acuerdos
