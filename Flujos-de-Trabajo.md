@@ -8,6 +8,9 @@
 El Flujo de trabajo sera Gitflow.
 ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/5b2ad5ee-1b28-4a7c-bedb-73680cc6c8ee)
 
+<img width="880" alt="image" src="https://github.com/pbuitragom/MISW-4203-Mobile/assets/142738381/2fc3be78-b1d4-4160-a024-28ced7814d35">
+
+
 
 
 ### Ramas
