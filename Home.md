@@ -53,7 +53,8 @@
        * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
     * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-
+       * [**Miro**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+       * [**Reunión**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
 
 
 ## Proyecto Vinilos - Sprint 1
