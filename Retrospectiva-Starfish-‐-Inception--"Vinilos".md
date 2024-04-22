@@ -1,4 +1,4 @@
-# Retrospectiva Starfish - Inception de la Aplicación Móvil "Vinilos"
+# Retrospectiva Starfish - Inception "Vinilos"
 
 Durante la fase de inception, nuestro equipo trabajó en la definición del backlog, la planificación de sprints, y el diseño inicial de UX/UI para la aplicación móvil "Vinilos". Esta retrospectiva tiene como objetivo recopilar aprendizajes y ajustar nuestras prácticas para las próximas fases del proyecto.
 
