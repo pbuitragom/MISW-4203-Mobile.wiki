@@ -71,12 +71,12 @@
 -  Entregables de la iteración 1 - Sprint 1 
    * Archivo APK listo para instalar
    * Enlace a Repositorio
-     * README 
-     * Tablero de Tareas
-     * Labels y milestones
-     * Issues
-     * Enlace a Wiki
-     * GitFlow
+     * [README](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
+     * [Tablero de Tareas](https://github.com/users/pbuitragom/projects/3)
+     * [Labels y milestones](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
+     * [Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+     * [Enlace a Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
+     * [GitFlow](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
      * Diseño arquitectónico
      * Estrategia de pruebas 
