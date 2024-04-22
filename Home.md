@@ -59,6 +59,14 @@
 
 
 ## Proyecto Vinilos - Sprint 1
+
+- Actividaes previas al Sprint 
+    * [**Retrospectiva**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
+       * [**Starfish - Inception Retrospective - MIRO**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+       * [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
+       * [**Reunión de equipo W3 - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+       * [**Reunión de equipo W3 - Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
+
 -  Descripción de la iteración 1 - Sprint 1 
 -  Entregables de la iteración 1 - Sprint 1 
    * Archivo APK listo para instalar
@@ -169,8 +177,8 @@
   - [**Reunión de equipo W2 - Refinamiento de Inception según recomendaciones**](https://www.youtube.com/watch?v=M7cYbHpJv3Q)
 - **Sprint 1**
   - Reunión de equipo W3
-     - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
-     - [**Video - Reunión Inicial Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
+     - [**Reunión de equipo W3 - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+     - [**Reunión de equipo W3- Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
   - Reunión de equipo W4
 - **Sprint 2**
   - Reunión de equipo W5
