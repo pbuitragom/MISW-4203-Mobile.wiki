@@ -3,8 +3,10 @@
 Durante la fase de inception, nuestro equipo trabajó en la definición del backlog, la planificación de sprints, y el diseño inicial de UX/UI para la aplicación móvil "Vinilos". Esta retrospectiva tiene como objetivo recopilar aprendizajes y ajustar nuestras prácticas para las próximas fases del proyecto.
 
 ## Enlaces a Herramientas para Retrospectiva 
-  - [**Starfish - Inception Retrospective - MIRO**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
   - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+  - [**Starfish - Inception Retrospective - MIRO**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+
+    - ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/99074252-aa6e-47aa-86c1-6fd4586b1196)
 
 ## Start (Empezar)
 - **Sesiones de revisión de código constructivas**: Organizar revisiones de código donde el enfoque sea la mejora y el aprendizaje mutuo.
