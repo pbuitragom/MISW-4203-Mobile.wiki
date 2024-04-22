@@ -52,9 +52,10 @@
        * [**Diseño de UX/UI - Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=11-1833&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
        * [**Diagrama de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
-    * [**Retrospectiva**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-       * [**Miro**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
-       * [**Reunión**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+    * [**Retrospectiva**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
+       * [**Starfish - Inception Retrospective - MIRO**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+       * [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+       * [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 
 
 ## Proyecto Vinilos - Sprint 1
@@ -153,6 +154,8 @@
 ### Sprint Retrospective
 - **Inception**
   - [Starfish - Inception Retrospective - MIRO](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
+  - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+  - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
   - Starfish - Retrospective - MIRO
 - **Sprint 2**
@@ -162,10 +165,12 @@
 
 ### Reuniones de Equipo 
 - **Inception**
-  - [Reunión de equipo W1 - Backlog, Planning y estimación](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
-  - [Reunión de equipo W2 - Refinamiento de Inception según recomendaciones](https://www.youtube.com/watch?v=M7cYbHpJv3Q)
+  - [**Reunión de equipo W1 - Backlog, Planning y estimación**](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
+  - [**Reunión de equipo W2 - Refinamiento de Inception según recomendaciones**](https://www.youtube.com/watch?v=M7cYbHpJv3Q)
 - **Sprint 1**
   - Reunión de equipo W3
+     - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
+     - [**Video - Reunión Inicial Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
   - Reunión de equipo W4
 - **Sprint 2**
   - Reunión de equipo W5
@@ -178,7 +183,7 @@
 - **Inception**
   - [Backlog - Inception](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 1**
-  - Backlog- Sprint 1
+  - [Backlog- Sprint 1  ](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 2**
   - Backlog- Sprint 2
 - **Sprint 3**
