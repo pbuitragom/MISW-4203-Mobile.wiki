@@ -67,7 +67,7 @@
        * [**Reunión de equipo W3 - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
        * [**Reunión de equipo W3 - Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
 
--  [**Descripción de la iteración 1 - Sprint 1**]() 
+-  [**Descripción de la iteración 1 - Sprint 1**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-1-%E2%80%90-Iteraci%C3%B3n-1-%E2%80%90-Desarrollo-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22) 
 -  **Entregables de la iteración 1 - Sprint 1**
    * [**Archivo APK listo para instalar**]()
    * **Enlace a Repositorio**
@@ -99,7 +99,7 @@
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
    * **Retrospectiva Sprint 1** 
-     - [Starfish - Retrospective - MIRO]()
+     - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
      - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
      - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 -  **Avances y resultados** 
@@ -181,7 +181,7 @@
   - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
   - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
-  - [Starfish - Retrospective - MIRO]()
+  - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
   - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
   - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 - **Sprint 2**
