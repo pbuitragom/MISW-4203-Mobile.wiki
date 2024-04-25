@@ -67,25 +67,41 @@
        * [**Reunión de equipo W3 - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
        * [**Reunión de equipo W3 - Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
 
--  Descripción de la iteración 1 - Sprint 1 
--  Entregables de la iteración 1 - Sprint 1 
-   * Archivo APK listo para instalar
-   * Enlace a Repositorio
+-  [**Descripción de la iteración 1 - Sprint 1**]() 
+-  **Entregables de la iteración 1 - Sprint 1**
+   * [**Archivo APK listo para instalar**]()
+   * **Enlace a Repositorio**
      * [README](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [Tablero de Tareas](https://github.com/users/pbuitragom/projects/3)
      * [Labels y milestones](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
      * [Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
      * [Enlace a Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
      * [GitFlow](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-   * Historias de Usuario implementadas
-     * Diseño arquitectónico
-     * Estrategia de pruebas 
-     * Artefactos de pruebas  
-       * Inventario
-       * Scripts/Casos de prueba
-       * Reportes de defectos
-     * Código de la app con las historias de usuario de la iteración 1 - Sprint 1
+   * **Historias de Usuario implementadas**
+       * [**Release Sprint 1**]()
+       * [**Código de la app con las historias de usuario de la iteración 1 - Sprint 1**]() 
+       * [**Sprint 1 Review - Wiki**]()
+       * [**Video - Demostración Sprint 1**]() 
+     * **Diseño arquitectónico**
+       * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+         * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+         * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+       * [**Diagramas de Clases**]()
+       * [**Diagrama de Componentes**]()
+       * [**Diagrama de Paquetes**]()
+     * **Estrategia de pruebas**
+        * [**Documento de Estrategia de Pruebas**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EaHB_DiL64tKhQ92WaHTd3UBrJVOULxiR-DH2Q6VcamEXg?e=9dgLH6) 
+     * **Artefactos de pruebas**  
+       * **Inventario**
+         * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
+       * **Scripts/Casos de prueba**
+         * [**Código Script/Casos de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
+       * **Reportes de defectos**
+         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
    * Retrospectiva Sprint 1 
+     - [Starfish - Retrospective - MIRO]()
+     - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
+     - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 -  Avances y resultados 
 
 ## Proyecto Vinilos - Sprint 2
@@ -165,7 +181,9 @@
   - [**Video - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
   - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
-  - Starfish - Retrospective - MIRO
+  - [Starfish - Retrospective - MIRO]()
+  - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
+  - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 - **Sprint 2**
   - Retrospective Sprint 2 - MIRO
 - **Sprint 3**
@@ -180,6 +198,8 @@
      - [**Reunión de equipo W3 - Reunión Retrospectiva Starfish Inception**](https://www.loom.com/share/48c26275527644cb8cdd49e956009fb6?sid=71bf6df9-7ed6-43b6-bc49-7c2dad2eafc6)
      - [**Reunión de equipo W3- Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
   - Reunión de equipo W4
+     - [**Reunión de equipo W4- Reunión Seguimiento Sprint 1**]()
+     - [**Reunión de equipo W4- Reunión Retrospectiva Starfish Sprint 1**]()
 - **Sprint 2**
   - Reunión de equipo W5
   - Reunión de equipo W6
