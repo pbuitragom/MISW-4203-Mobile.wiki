@@ -95,7 +95,7 @@
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
        * **Scripts/Casos de prueba**
-         * [**Código Script/Casos de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
+         * [**Código Script/Casos de Pruebas**]()
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
    * **Retrospectiva Sprint 1** 
