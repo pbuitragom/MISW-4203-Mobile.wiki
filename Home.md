@@ -60,7 +60,7 @@
 
 ## Proyecto Vinilos - Sprint 1
 
-- Actividaes previas al Sprint 
+- **Actividaes previas al Sprint** 
     * [**Retrospectiva**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
        * [**Starfish - Inception Retrospective - MIRO**](https://miro.com/app/board/uXjVKXnnDxc=/?share_link_id=163648329419)
        * [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
@@ -98,11 +98,11 @@
          * [**Código Script/Casos de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
-   * Retrospectiva Sprint 1 
+   * **Retrospectiva Sprint 1** 
      - [Starfish - Retrospective - MIRO]()
      - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
      - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
--  Avances y resultados 
+-  **Avances y resultados** 
 
 ## Proyecto Vinilos - Sprint 2
 -  Descripción de la iteración 2 - Sprint 2 
