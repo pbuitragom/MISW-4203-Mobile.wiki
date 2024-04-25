@@ -23,10 +23,12 @@ Definimos las tareas para las historias de usuario HU01 y HU02, y por consecuent
 #### HU01: Consultar catálogo de álbumes
 - Funcionalidad para navegar por el catálogo completada.
 - Interfaz de usuario con lista de álbumes y búsqueda implementada.
+* [**Video de HU-001**]()
 
 #### HU02: Consultar la información detallada de un álbum
 - Vista de detalles de álbum con información completa creada.
 - Interacción con la lista de tracks y performers establecida.
+* [**Video de HU-002**]()
 
 ### Pruebas E2E 
 - Desarrollo de scripts de pruebas para cada historia de usuario.
@@ -61,4 +63,4 @@ Actualización del [tablero](https://github.com/users/pbuitragom/projects/3) con
 ### Android Studio
 Se confirma de que el proyecto se compila y ejecuta sin errores en Android Studio.
 
-*[Video de Compilación del Proyecto]()
+* [**Video de Compilación del Proyecto**]()
