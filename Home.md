@@ -87,7 +87,7 @@
          * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
          * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
        * [**Diagramas de Clases**]()
-       * [**Diagrama de Componentes**]()
+       * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-Componente-Conector)
        * [**Diagrama de Paquetes**]()
      * **Estrategia de pruebas**
         * [**Documento de Estrategia de Pruebas**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EaHB_DiL64tKhQ92WaHTd3UBrJVOULxiR-DH2Q6VcamEXg?e=9dgLH6) 
