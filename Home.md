@@ -102,7 +102,6 @@
    * **Retrospectiva Sprint 1** 
      - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
      - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
-     - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 
 
 ## Proyecto Vinilos - Sprint 2
@@ -173,6 +172,7 @@
   - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
   - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
+  - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
 - **Sprint 2**
   - Retrospective Sprint 2 - MIRO
 - **Sprint 3**
@@ -211,10 +211,4 @@
 - [Backlog, Planning y estimación - Video](https://www.youtube.com/watch?v=bIXeD92oZJo&feature=youtu.be)
 - [Refinamiento de Inception según recomendaciones - Video](https://www.youtube.com/watch?v=M7cYbHpJv3Q)
 
-### Gestión de Cambios organizados por Sprints
-- **Sprint 1**
-  - Gestión de Cambios - Sprint 1
-- **Sprint 2**
-  - Gestión de Cambios - Sprint 2
-- **Sprint 3**
-  - Gestión de Cambios - Sprint 3
+
