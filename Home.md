@@ -80,7 +80,7 @@
    * **Historias de Usuario implementadas**
        * [**Release Sprint 1**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.1)
        * [**Código de la app con las historias de usuario de la iteración 1 - Sprint 1**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main) 
-       * [**Sprint 1 Review - Wiki**]()
+       * [**Sprint 1 Review - Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-1-Review)
        * [**Video - Demostración Sprint 1**](https://youtu.be/3Q8PAjn29Ug) 
      * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-1-%E2%80%90-Vinilos) 
        * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
@@ -90,6 +90,7 @@
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas**
+        * [Página de Wiki Estrategia de Pruebas](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-1-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
         * [**Documento de Estrategia de Pruebas**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EaHB_DiL64tKhQ92WaHTd3UBrJVOULxiR-DH2Q6VcamEXg?e=9dgLH6) 
      * **Artefactos de pruebas**  
        * **Inventario**
@@ -102,7 +103,7 @@
      - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
      - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
      - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
--  **Avances y resultados** 
+
 
 ## Proyecto Vinilos - Sprint 2
 -  Descripción de la iteración 2 - Sprint 2 
@@ -150,30 +151,20 @@
 -  Avances y resultados 
 
 
-## Documentación para Usuarios
--  Manual de Usuario para Sprint 1
--  Manual de Usuario para Sprint 2
--  Manual de Usuario para Sprint 3
--  Manuales de Instalación y Configuración
 
 ## Seguimiento y Control
 
 ### Sprint Review
 - **Sprint 1**
-  -  Demostración Sprint 1 - Video
-  -  Presentación Sprint 1
-  -  Sprint 1 Review - Wiki
-  -  Link a Despliegue
+  -  [**Demostración Sprint 1 - Video**](https://www.youtube.com/watch?v=3Q8PAjn29Ug)
+  -  [**Sprint 1 Review - Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-1-Review)
 - **Sprint 2**
   - Demostración Sprint 2 - Video
-  - Presentación Sprint 2
   - Sprint 2 Review - Wiki
-  - Link a Despliegue
 - **Sprint 3**
   - Demostración Sprint 3 - Video
-  - Presentación Sprint 3
   - Sprint 3 Review - Wiki
-  - Link a Despliegue
+
 
 ### Sprint Retrospective
 - **Inception**
@@ -182,8 +173,6 @@
   - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
   - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
-  - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
-  - [**Retrospectiva Starfish - Sprint 1 "Vinilos" - Página WIKI**]()
 - **Sprint 2**
   - Retrospective Sprint 2 - MIRO
 - **Sprint 3**
@@ -199,8 +188,7 @@
      - [**Reunión de equipo W3- Reunión Planning Sprint 1**](https://www.loom.com/share/48e6224b0570403d9a7fe5196cff8912?sid=bf40f879-0476-4f74-a4b2-dc99dc23c226)
   - Reunión de equipo W4
      - [**Reunión de equipo W4- Reunión Seguimiento Sprint 1**](https://www.loom.com/share/e0557e9ae3894542ad1f0e961bd25066?t=6&sid=670eb800-ec1f-4b7c-be52-4aa1f84c15df)
-     - [**Reunión de equipo W4- Reunión Demostración Sprint 1**]()
-     - [**Reunión de equipo W4- Reunión Retrospectiva Starfish Sprint 1**]()
+     - [**Reunión de equipo W4- Reunión Demostración Sprint 1**](https://www.youtube.com/watch?v=3Q8PAjn29Ug)
 - **Sprint 2**
   - Reunión de equipo W5
   - Reunión de equipo W6
