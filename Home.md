@@ -78,7 +78,7 @@
      * [Enlace a Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
      * [GitFlow](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * **Historias de Usuario implementadas**
-       * [**Release Sprint 1**]()
+       * [**Release Sprint 1**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.1)
        * [**Código de la app con las historias de usuario de la iteración 1 - Sprint 1**]() 
        * [**Sprint 1 Review - Wiki**]()
        * [**Video - Demostración Sprint 1**]() 
