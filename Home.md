@@ -69,7 +69,7 @@
 
 -  [**Descripción de la iteración 1 - Sprint 1**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-1-%E2%80%90-Iteraci%C3%B3n-1-%E2%80%90-Desarrollo-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22) 
 -  **Entregables de la iteración 1 - Sprint 1**
-   * [**Archivo APK listo para instalar**]()
+   * [**Archivo APK listo para instalar**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.1)
    * **Enlace a Repositorio**
      * [README](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [Tablero de Tareas](https://github.com/users/pbuitragom/projects/3)
