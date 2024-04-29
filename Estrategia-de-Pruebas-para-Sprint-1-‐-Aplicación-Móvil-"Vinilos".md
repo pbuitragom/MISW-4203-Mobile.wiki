@@ -131,8 +131,9 @@ Las siguientes pruebas se realizan en el paquete `co.com.uniandes.vinilos.album.
 - Comprobamos que la descripción del álbum "Buscando América" esté detallada y visible en el detalle.
 
 ### Evidencias de Pruebas Expresso
-     * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/v0.0.1/app/src/androidTest/java/co/com/uniandes/vinilos/album/view)
-     * [Video de Ejecución de Pruebas E2E](https://www.loom.com/share/a3d1912b42f84a6f98f1e686dbcbd6ee?sid=6c91e738-afe2-4758-b4e8-ba27a88bbfc8)
+
+* [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/v0.0.1/app/src/androidTest/java/co/com/uniandes/vinilos/album/view)
+* [Video de Ejecución de Pruebas E2E](https://www.loom.com/share/a3d1912b42f84a6f98f1e686dbcbd6ee?sid=6c91e738-afe2-4758-b4e8-ba27a88bbfc8)
 
 Cada prueba automatizada verifica un aspecto clave de la interfaz de usuario de la aplicación para asegurar que los componentes no solo estén presentes, sino que también funcionen como se espera. Esto incluye la interacción con la aplicación, como hacer clic en los botones y escribir en los campos de texto, así como la verificación del contenido mostrado.
 
