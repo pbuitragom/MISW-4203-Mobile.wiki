@@ -17,13 +17,13 @@ La aplicación Vinilos ofrece una plataforma intuitiva que permite a los usuario
 - Visualización detallada de cada álbum incluyendo información como portada, tracks y artistas.
 
 ### 1.5. Diagramas de Arquitectura:
-     * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-1-%E2%80%90-Vinilos) 
-       * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-         * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
-         * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
-       * [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
-       * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
-       * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
+* [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-1-%E2%80%90-Vinilos) 
+  * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+  * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+  * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+  * [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
+  * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
+  * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
 
 ## 2. Contexto de la estrategia de pruebas
 
@@ -51,7 +51,7 @@ El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de
 
 Para la ejecución de las pruebas, el equipo de contó con la siguiente infraestructura y herramientas:
 
-- **Dispositivos Android Físicos**: Se dispone de varios dispositivos con diferentes versiones del sistema operativo Android, lo que permite realizar pruebas de compatibilidad y rendimiento en un entorno real y diverso.
+- **Dispositivos Android Físicos**: Se dispone de varios dispositivos con diferentes versiones del sistema operativo Android 14, lo que permite realizar pruebas de compatibilidad y rendimiento en un entorno real y diverso.
 
 - **Emuladores Android**: Utilizamos emuladores configurados en un entorno de desarrollo integrado (IDE) para simular una amplia gama de dispositivos y tamaños de pantalla, facilitando así las pruebas de usabilidad y diseño.
 
