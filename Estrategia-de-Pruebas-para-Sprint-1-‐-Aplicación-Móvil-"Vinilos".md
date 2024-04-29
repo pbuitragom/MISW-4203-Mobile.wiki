@@ -137,5 +137,5 @@ Las siguientes pruebas se realizan en el paquete `co.com.uniandes.vinilos.album.
 Cada prueba automatizada verifica un aspecto clave de la interfaz de usuario de la aplicación para asegurar que los componentes no solo estén presentes, sino que también funcionen como se espera. Esto incluye la interacción con la aplicación, como hacer clic en los botones y escribir en los campos de texto, así como la verificación del contenido mostrado.
 
 ### 2.6.3. Gestión de defectos
-Se utiliza un enfoque ágil para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub:
+Se utiliza un enfoque para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub:
 [Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
