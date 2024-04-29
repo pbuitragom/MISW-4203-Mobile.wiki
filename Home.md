@@ -98,7 +98,7 @@
        * **Scripts/Casos de prueba**
          * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/v0.0.1/app/src/androidTest/java/co/com/uniandes/vinilos/album/view)
        * **Reportes de defectos**
-         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
    * **Retrospectiva Sprint 1** 
      - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
      - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
