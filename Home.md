@@ -97,6 +97,7 @@
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
        * **Scripts/Casos de prueba**
          * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/v0.0.1/app/src/androidTest/java/co/com/uniandes/vinilos/album/view)
+         * [Video de Ejecución de Pruebas E2E](https://www.loom.com/share/a3d1912b42f84a6f98f1e686dbcbd6ee?sid=6c91e738-afe2-4758-b4e8-ba27a88bbfc8)
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
    * **Retrospectiva Sprint 1** 
