@@ -102,7 +102,6 @@ La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes
 La arquitectura de la aplicación Vinilos se organizó en varios componentes distribuidos en categorías que siguen el patrón Modelo-Vista-ViewModel (MVVM). A continuación, se detallan la estructura y las responsabilidades de cada componente:
 
 * ![**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
-## Vista (View)
 * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
 
 ## Vista (View)
