@@ -191,6 +191,7 @@
   - Reunión de equipo W4
      - [**Reunión de equipo W4- Reunión Seguimiento Sprint 1**](https://www.loom.com/share/e0557e9ae3894542ad1f0e961bd25066?t=6&sid=670eb800-ec1f-4b7c-be52-4aa1f84c15df)
      - [**Reunión de equipo W4- Reunión Demostración Sprint 1**](https://www.youtube.com/watch?v=3Q8PAjn29Ug)
+     - [**Reunión de equipo W4- Reunión Retrospectiva Sprint 1**]()
 - **Sprint 2**
   - Reunión de equipo W5
   - Reunión de equipo W6
