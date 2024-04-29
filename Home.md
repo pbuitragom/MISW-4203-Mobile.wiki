@@ -92,7 +92,6 @@
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas**
         * [Página de Wiki Estrategia de Pruebas](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-1-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
-        * [**Documento de Estrategia de Pruebas**](https://uniandes-my.sharepoint.com/:w:/g/personal/i_sinning_uniandes_edu_co/EaHB_DiL64tKhQ92WaHTd3UBrJVOULxiR-DH2Q6VcamEXg?e=9dgLH6) 
      * **Artefactos de pruebas**  
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EeJ0vNyKo2ZAgGcdmHFHuDUBZCDvisV_ZEDd1mv8qVmkZw?e=UzXd4a)
