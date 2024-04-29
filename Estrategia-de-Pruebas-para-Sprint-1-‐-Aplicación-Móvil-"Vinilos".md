@@ -129,6 +129,8 @@ Las siguientes pruebas se realizan en el paquete `co.com.uniandes.vinilos.album.
 
 ### Prueba de Visibilidad de la Descripción en Detalle del Álbum
 - Comprobamos que la descripción del álbum "Buscando América" esté detallada y visible en el detalle.
+
+### Evidencias de Pruebas Expresso
      * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/v0.0.1/app/src/androidTest/java/co/com/uniandes/vinilos/album/view)
      * [Video de Ejecución de Pruebas E2E](https://www.loom.com/share/a3d1912b42f84a6f98f1e686dbcbd6ee?sid=6c91e738-afe2-4758-b4e8-ba27a88bbfc8)
 
@@ -136,4 +138,4 @@ Cada prueba automatizada verifica un aspecto clave de la interfaz de usuario de 
 
 ### 2.6.3. Gestión de defectos
 Se utiliza un enfoque ágil para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub:
-[Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+[Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
