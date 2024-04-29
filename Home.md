@@ -102,7 +102,7 @@
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
    * **Retrospectiva Sprint 1** 
      - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
-     - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
+     - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
 
 
 ## Proyecto Vinilos - Sprint 2
@@ -174,7 +174,7 @@
   - [**Retrospectiva Starfish - Inception "Vinilos" - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-Starfish-%E2%80%90-Inception--%22Vinilos%22)
 - **Sprint 1**
   - [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
-  - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**]()
+  - [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
 - **Sprint 2**
   - Retrospective Sprint 2 - MIRO
 - **Sprint 3**
@@ -191,7 +191,7 @@
   - Reunión de equipo W4
      - [**Reunión de equipo W4- Reunión Seguimiento Sprint 1**](https://www.loom.com/share/e0557e9ae3894542ad1f0e961bd25066?t=6&sid=670eb800-ec1f-4b7c-be52-4aa1f84c15df)
      - [**Reunión de equipo W4- Reunión Demostración Sprint 1**](https://www.youtube.com/watch?v=3Q8PAjn29Ug)
-     - [**Reunión de equipo W4- Reunión Retrospectiva Sprint 1**]()
+     - [**Reunión de equipo W4- Reunión Retrospectiva Sprint 1**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
 - **Sprint 2**
   - Reunión de equipo W5
   - Reunión de equipo W6
