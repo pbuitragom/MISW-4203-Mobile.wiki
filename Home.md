@@ -106,6 +106,14 @@
 
 
 ## Proyecto Vinilos - Sprint 2
+
+- **Actividaes previas al Sprint - 2** 
+    * [**Retrospectiva**]()
+       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - MIRO**]()
+       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart-Página WIKI**]()
+       * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart*]()
+       * [**Reunión de equipo W5 - Reunión Planning Sprint 2**]()
+
 -  Descripción de la iteración 2 - Sprint 2 
 -  Entregables de la iteración 2 - Sprint 2 
    * Archivo APK listo para instalar
