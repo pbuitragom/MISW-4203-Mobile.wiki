@@ -108,9 +108,11 @@
 ## Proyecto Vinilos - Sprint 2
 
 - **Actividaes previas al Sprint - 2** 
-    * [**Retrospectiva**]()
+    * [**Retrospectiva**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
+       * [Starfish - Retrospective - MIRO](https://miro.com/app/board/uXjVKXr28_M=/?share_link_id=277488326947)
+       * [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
        * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=308645181643)
-       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart-Página WIKI**]()
+       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart*]()
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**]()
 
