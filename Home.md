@@ -109,7 +109,7 @@
 
 - **Actividaes previas al Sprint - 2** 
     * [**Retrospectiva**]()
-       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - MIRO**]()
+       * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=308645181643)
        * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart-Página WIKI**]()
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart*]()
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**]()
