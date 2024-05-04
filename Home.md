@@ -113,8 +113,8 @@
        * [**Video - Reunión Retrospectiva Starfish Sprint 1 "Vinilos"**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
        * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=308645181643)
        * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-       * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**]()
-       * [**Reunión de equipo W5 - Reunión Planning Sprint 2**]()
+       * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
+       * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
 
 -  Descripción de la iteración 2 - Sprint 2 
 -  Entregables de la iteración 2 - Sprint 2 
