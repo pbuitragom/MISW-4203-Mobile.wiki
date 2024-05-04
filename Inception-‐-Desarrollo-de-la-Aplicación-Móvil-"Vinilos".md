@@ -39,7 +39,7 @@ La distribución de las historias de usuario en cada iteración es la siguiente:
 - **Iteración 2 - Sprint 2:**
   - [HU03](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU03): Consultar el listado de artistas.
   - [HU04](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU04): Consultar la información detallada de un artista.
-  - [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07): Crear un álbum.
+  - [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07): Gestionar Menú 
 - **Iteración 3 - Sprint 3:**
   - [HU05](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05): Consultar listado de coleccionistas.
   - [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06): Consultar la información detallada de coleccionista.
@@ -55,7 +55,7 @@ Las historias de usuario para la versión móvil de Vinilos se basan en las mism
 - **Iteración 2 - Sprint 2:**
   - [HU03](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU03): Consultar el listado de artistas. [HU03 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU03)
   - [HU04](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU04): Consultar la información detallada de un artista. [HU04 Detalle]
-  - [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07): Crear un álbum. [HU07 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07)
+  - [HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07): Gestionar Menú. [HU07 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07)
 - **Iteración 3 - Sprint 3:**
   - [HU05](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05): Consultar listado de coleccionistas.[HU05 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05)
   - [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06): Consultar la información detallada de coleccionista. [HU06 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06)
