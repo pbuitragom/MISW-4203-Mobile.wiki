@@ -204,6 +204,8 @@
      - [**Reunión de equipo W4- Reunión Retrospectiva Sprint 1**](https://www.loom.com/share/a6176c00788245d08e12af26edb67dc6?sid=5d894e9c-0e29-43a6-b4b7-02fa0d8b2c3a)
 - **Sprint 2**
   - Reunión de equipo W5
+       * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**]()
+       * [**Reunión de equipo W5 - Reunión Planning Sprint 2**]()
   - Reunión de equipo W6
 - **Sprint 3**
   - Reunión de equipo W7
