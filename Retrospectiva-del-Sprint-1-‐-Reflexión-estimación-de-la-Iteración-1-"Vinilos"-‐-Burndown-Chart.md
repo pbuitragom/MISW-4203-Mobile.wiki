@@ -9,11 +9,11 @@ La primera iteración del proyecto se desarrolló entre el 15 y el 28 de abril d
 
 * **Burn Down Chart - Herramienta en MIRO - Iteración 1 - Reporte actualizado a las actividades realizadas**
   * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**]()
+  * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
   * ![**Burn Down Chart - Imagen en MIRO - Iteración 1 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/47efce27-bb74-4351-ad30-e4b0dc5c08a8)
   * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/)
 
-  * **Burn Down Chart - Herramienta Para las estimación de las iteraciones**](
+  * **Burn Down Chart - Herramienta Para las estimación de las iteraciones**
     * [**Burn Down Chart - Herramienta  propuesta Para las estimación de las iteraciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart#workspaces/my-team-workspace-66303ff0dc50f7000f2b833c/reports/milestones)
 
 
