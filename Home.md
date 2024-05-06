@@ -119,7 +119,7 @@
 -  Descripción de la iteración 2 - Sprint 2 
 
 -  Entregables de la iteración 2 - Sprint 2 
-   * Archivo APK listo para instalar
+   * [Archivo APK listo para instalar]()
    * Enlace a Repositorio
      * [README](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [Tablero de Tareas](https://github.com/users/pbuitragom/projects/3)
@@ -128,7 +128,7 @@
      * [Enlace a Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
      * [GitFlow](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
-       * **Release Sprint 2**
+       * [**Release Sprint 2**]()
        * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2 - En desarrollo actual**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
        * **Sprint 2 Review - Documento**
        * **Sprint 2 Review - Video Reunión**
@@ -141,16 +141,21 @@
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas**
-        * Página de Wiki Estrategia de Pruebas
-     * **Artefactos de pruebas**  
+        * [Página de Wiki Estrategia de Pruebas]()
+     * **Artefactos de pruebas**
+       * **Analisis de desempeño**
+         * [**Reporte de Analisis de desempeño - Android Performance**]()
+         * [**Reporte de Microoptimizaciones**]()  
+         * [**Reporte de Uso hilos/Co-rutinas - ANRs **]()  
+         * [**Reporte de Perfilamiento de Aplicación Vinilos Sprint 2 **]()  
        * **Inventario**
-         * **Inventario de Pruebas - Excel**
+         * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EaiSAJXeL79NivkgM4OeJFEBb1aqXWA4Bu2S2KCiq9Hf7Q?e=2MhRKP)
        * **Scripts/Casos de prueba**
-         * **Código Script/Casos de Pruebas**
-         * **Video de Ejecución de Pruebas E2E**
-         * **Video de Ejecución de Pruebas**
+         * [**Código Script/Casos de Pruebas**]()
+         * [**Video de Ejecución de Pruebas E2E**]()
+         * [**Video de Ejecución de Pruebas**]()
        * **Reportes de defectos**
-         * **Reportes de defectos**
+         * [**Reportes de defectos**]()
    * **Retrospectiva Sprint 2** 
 
 
@@ -208,7 +213,11 @@
   * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * [**Video - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
 - **Sprint 2**
-  - Retrospective Sprint 2 - MIRO
+  - **Retrospective Sprint 2 - MIRO**
+  - **Video - Reunión Retrospective Sprint 2 "Vinilos"**
+  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**
+  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**
+  * **Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
