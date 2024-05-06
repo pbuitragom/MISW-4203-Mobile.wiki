@@ -235,11 +235,11 @@
 
 ### Tablero de Tareas - Projects 
 - **Inception**
-  - [Backlog - Inception](https://github.com/users/pbuitragom/projects/3)
+  - [**Backlog - Inception**](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 1**
-  - [Backlog- Sprint 1  ](https://github.com/users/pbuitragom/projects/3)
+  - [**Backlog- Sprint 1**](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 2**
-  - Backlog- Sprint 2
+  - [**Backlog- Sprint 2**](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 3**
   - Backlog- Sprint 3
 
