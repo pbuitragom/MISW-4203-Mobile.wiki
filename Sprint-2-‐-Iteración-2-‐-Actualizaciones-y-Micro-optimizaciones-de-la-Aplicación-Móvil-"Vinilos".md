@@ -1,0 +1,1 @@
+Sprint 2 - Iteración 2 - Actualizaciones y Micro optimizaciones de la Aplicación Móvil "Vinilos"
