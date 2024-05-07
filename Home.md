@@ -116,7 +116,7 @@
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
 
--  Descripción de la iteración 2 - Sprint 2 
+-  [Descripción de la iteración 2 - Sprint 2](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-%E2%80%90-Actualizaciones-y-Micro-optimizaciones-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  Entregables de la iteración 2 - Sprint 2 
    * [Archivo APK listo para instalar]()
@@ -130,10 +130,10 @@
    * Historias de Usuario implementadas
        * [**Release Sprint 2**]()
        * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2 - En desarrollo actual**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
-       * **Sprint 2 Review - Documento**
-       * **Sprint 2 Review - Video Reunión**
-       * **Video - Demostración Sprint 2** 
-     * **Diseño arquitectónico**
+       * [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
+       * [**Sprint 2 Review - Video Reunión**]()
+       * [**Video - Demostración Sprint 2**]()
+     * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-2-%E2%80%90-Vinilos)
        * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
          * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
          * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
@@ -141,23 +141,24 @@
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas**
-        * [Página de Wiki Estrategia de Pruebas]()
+        * [Página de Wiki Estrategia de Pruebas](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-2-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
-         * [**Reporte de Analisis de desempeño - Android Performance**]()
-         * [**Reporte de Microoptimizaciones**]()  
-         * [**Reporte de Uso hilos/Co-rutinas - ANRs **]()  
-         * [**Reporte de Perfilamiento de Aplicación Vinilos Sprint 2 **]()  
+         * [**Reporte de Analisis de desempeño - Android Profiler - Performance**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-en-Vinilos)
+         * [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22)  
+         * [**Reporte de Uso hilos/Co-rutinas - ANRs **](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-Vinilos)  
+         * [**Reporte de Perfilamiento de Aplicación Vinilos Sprint 2 **](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Perfilamiento-de-Aplicaci%C3%B3n-%22Vinilos%22-%E2%80%90-Sprint-2)  
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EaiSAJXeL79NivkgM4OeJFEBb1aqXWA4Bu2S2KCiq9Hf7Q?e=2MhRKP)
        * **Scripts/Casos de prueba**
          * [**Código Script/Casos de Pruebas**]()
          * [**Video de Ejecución de Pruebas E2E**]()
-         * [**Video de Ejecución de Pruebas**]()
+         * [**Video de Ejecución de Otras Pruebas**]()
        * **Reportes de defectos**
-         * [**Reportes de defectos**]()
+         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
    * **Retrospectiva Sprint 2** 
-
+     * [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
+     * [**Video - Reunión Retrospective Sprint 2 "Vinilos"**]()
 
 
 ## Proyecto Vinilos - Sprint 3
@@ -213,11 +214,11 @@
   * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * [**Video - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
 - **Sprint 2**
-  - **Retrospective Sprint 2 - MIRO**
-  - **Video - Reunión Retrospective Sprint 2 "Vinilos"**
-  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**
-  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**
-  * **Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
+  - [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
+  - [**Video - Reunión Retrospective Sprint 2 "Vinilos"**]()
+  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=264326350953)
+  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
+  * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**]()
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
@@ -238,6 +239,9 @@
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
   - Reunión de equipo W6
+       * [**Reunión de equipo W6 - Seguimiento de Sprint 2 de tareas asignadas y Estrategias de Pruebas E2E]()
+       * [**Reunión de equipo W6 - Reunión Demostración Sprint 2**]()
+       * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**]()
 - **Sprint 3**
   - Reunión de equipo W7
   - Reunión de equipo W8
