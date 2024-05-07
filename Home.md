@@ -116,17 +116,17 @@
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
 
--  [Descripción de la iteración 2 - Sprint 2](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-%E2%80%90-Actualizaciones-y-Micro-optimizaciones-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
+-  [**Descripción de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-%E2%80%90-Actualizaciones-y-Micro-optimizaciones-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  Entregables de la iteración 2 - Sprint 2 
-   * [Archivo APK listo para instalar]()
+   * [**Archivo APK listo para instalar**]()
    * Enlace a Repositorio
-     * [README](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
-     * [Tablero de Tareas](https://github.com/users/pbuitragom/projects/3)
-     * [Labels y milestones](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
-     * [Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
-     * [Enlace a Wiki](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
-     * [GitFlow](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
+     * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
+     * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
+     * [**Labels y milestones**](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
+     * [**Issues**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+     * [**Enlace a Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
+     * [**GitFlow**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
        * [**Release Sprint 2**]()
        * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2 - En desarrollo actual**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
@@ -146,8 +146,8 @@
        * **Analisis de desempeño**
          * [**Reporte de Analisis de desempeño - Android Profiler - Performance**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-en-Vinilos)
          * [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22)  
-         * [**Reporte de Uso hilos/Co-rutinas - ANRs **](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-Vinilos)  
-         * [**Reporte de Perfilamiento de Aplicación Vinilos Sprint 2 **](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Perfilamiento-de-Aplicaci%C3%B3n-%22Vinilos%22-%E2%80%90-Sprint-2)  
+         * [**Reporte de Uso hilos/Co-rutinas - ANRs**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-Vinilos)  
+         * [**Reporte de Perfilamiento de Aplicación Vinilos Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Perfilamiento-de-Aplicaci%C3%B3n-%22Vinilos%22-%E2%80%90-Sprint-2)  
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EaiSAJXeL79NivkgM4OeJFEBb1aqXWA4Bu2S2KCiq9Hf7Q?e=2MhRKP)
        * **Scripts/Casos de prueba**
