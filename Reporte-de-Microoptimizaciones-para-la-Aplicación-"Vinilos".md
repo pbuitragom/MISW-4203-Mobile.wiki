@@ -57,6 +57,7 @@ import co.com.uniandes.vinilos.album.model.Album
 interface AlbumListener {
     fun openDetailAlbum(albumId: Int)
 }
+```
 
 ### PerformerListener
 ```kotlin
@@ -67,8 +68,10 @@ import co.com.uniandes.vinilos.performer.model.Performer
 interface PerformerListener {
     fun openDetailPerformer(id: Int)
 }
+```
 
 ### VinilosActivityBase
+
 ```kotlin
 package co.com.uniandes.vinilos
 
@@ -107,6 +110,7 @@ abstract class VinilosActivityBase : AppCompatActivity(){
         }
     }
 }
+```
 
 ## Evidencias de Rendimiento
 Para validar estas optimizaciones, realizamos pruebas de carga utilizando Apache Benchmark tanto en la aplicación móvil como en la API de backend. Nuestro análisis mostró una reducción significativa en el uso de memoria y en los errores ANR:
