@@ -1,0 +1,1 @@
+# Retrospectiva del Sprint 2 ‐ Reflexión estimación de la Iteración 1 "Vinilos" ‐ Burndown Chart
