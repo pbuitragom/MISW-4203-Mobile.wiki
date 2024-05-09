@@ -129,7 +129,7 @@
      * [**GitFlow**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
        * [**Release Sprint 2**]()
-       * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2 - En desarrollo actual**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
+       * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
        * [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
        * [**Sprint 2 Review - Video Reunión**]()
        * [**Video - Demostración Sprint 2**]()
