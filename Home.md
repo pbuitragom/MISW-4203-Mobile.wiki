@@ -132,7 +132,7 @@
        * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/develop) 
        * [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
        * [**Sprint 2 Review - Video Reunión**]()
-       * [**Video - Demostración Sprint 2**]()
+       * [**Video - Demostración Sprint 2**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
      * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-2-%E2%80%90-Vinilos)
        * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
          * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
