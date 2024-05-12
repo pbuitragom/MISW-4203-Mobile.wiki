@@ -221,6 +221,181 @@ Se realiza un record del profiler sobre `performer.view.PerformerDetailActivity`
             - **Ocurrencias**: 4
      El hilo principal pasa una porción significativa del tiempo sin asignación y durmiendo, lo cual puede indicar ineficiencias en la gestión de tareas. Se trabajará sobre la gestión de tareas para reducir el tiempo sin asignación de hilos y minimizar el tiempo en estado durmiendo, por ejemplo podemos delegar el cargue del detalle del performer a hilos de fondo para liberar el hilo principal.
 
+## Análisis de la aplicación haciendo uso de Test Lab Firebase
+
+<img width="1654" alt="image" src="https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/2ef70daf-fd88-4f39-bec1-8eb4206d1b24">
+
+### Resumen de Resultados de la Prueba
+
+- **Nombre de la Prueba**: Prueba Robo
+- **Fecha y Hora**: 12/5/24, 5:23 p.m.
+- **Resultado General**: Correcta
+- **Errores**: 0
+- **Pruebas Correctas**: 9
+- **Total de Dispositivos**: 9
+
+### Detalles de los Dispositivos
+
+1. **Galaxy Note9**
+    
+    - **Nivel de API**: 29
+    - **Configuración Regional**: Inglés (Estados Unidos)
+2. **Galaxy Z Fold4**
+    
+    - **Nivel de API**: 33
+    - **Configuración Regional**: Inglés (Estados Unidos)
+3. **AQUOS sense2 SH-01L**
+    
+    - **Nivel de API**: 28
+    - **Configuración Regional**: Inglés (Estados Unidos)
+4. **Galaxy Tab A (2016)**
+    
+    - **Nivel de API**: 27
+    - **Configuración Regional**: Inglés (Estados Unidos)
+5. **F-01L**
+    
+    - **Nivel de API**: 27
+    - **Configuración Regional**: Inglés (Estados Unidos)
+6. **Pixel 5**
+    
+    - **Nivel de API**: 30
+    - **Configuración Regional**: Inglés (Estados Unidos)
+7. **Pixel 7**
+    
+    - **Nivel de API**: 33
+    - **Configuración Regional**: Inglés (Estados Unidos)
+8. **Nokia 1**
+    
+    - **Nivel de API**: 27
+    - **Configuración Regional**: Inglés (Estados Unidos)
+9. **Galaxy A03s**
+    
+    - **Nivel de API**: 33
+    - **Configuración Regional**: Inglés (Estados Unidos)
+
+### Pruebas sobre API 27
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/7d3755ba-ae8c-40b3-b816-99e9635a0f31)
+
+#### Resultados de las Pruebas de Firebase Test Lab sobre API 27
+
+- **Dispositivos probados con API 27**:
+    1. **Galaxy Tab A (2016)**
+        
+        - **Configuración Regional**: Inglés (Estados Unidos)
+        - **Duración de Rastreo**: 1 min 12 s
+        - **Acciones Realizadas**: 36
+        - **Actividades Exploradas**: 2
+        - **Pantallas Exploradas**: 8
+    2. **F-01L**
+        
+        - **Configuración Regional**: Inglés (Estados Unidos)
+    3. **Nokia 1**
+        
+        - **Configuración Regional**: Inglés (Estados Unidos)
+
+#### Detalles de la Prueba Robo en Galaxy Tab A (2016)
+
+- **Duración de Rastreo**: 1 min 12 s
+- **Estadísticas de Rastreo**:
+    - **Acciones Realizadas**: 36
+    - **Actividades Exploradas**: 2
+    - **Pantallas Exploradas**: 8
+- **Gráfico de Rastreo**:
+    - **Inicio**: `START_SCREEN`
+    - **Actividades Visitadas**:
+        - `AlbumActivity-1`
+        - `AlbumActivity-7`
+    - **Acciones Realizadas**:
+        - `LONG_CLICK` en `More options`
+        - `ELEMENT_CLICK` en `Search`
+        - `ELEMENT_CLICK` en `Clear query`
+        - `ELEMENT_INPUT` en `Search src_text`
+
+#### Análisis de Desempeño en Galaxy Tab A (2016)
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/ef0c141b-2ab0-460e-8e0f-d518c7778890)
+
+- **CPU (Porcentaje)**:
+    
+    - **Promedio de Uso**: Variable, con picos regulares entre 5% y 15%, y algunos picos más altos alcanzando cerca del 20%.
+    - **Estabilidad**: Fluctuaciones regulares durante la duración de la prueba, indicando una actividad constante de la aplicación.
+- **Memoria (KiB)**:
+    
+    - **Inicio**: Aproximadamente 50 KiB.
+    - **Incremento**: Subida gradual hasta cerca de 100 KiB.
+    - **Estabilidad**: Posterior a un pequeño incremento, la memoria se mantiene estable con un pequeño decremento hacia el final de la prueba.
+    - **Reducción**: Al finalizar la prueba, la memoria retorna a un valor cercano al inicial.
+- **Red (Bytes/s)**:
+    
+    - **Frecuencia de Red Recibida**: Picos notables alrededor de los 30 segundos, con varias transmisiones pequeñas durante la prueba.
+    - **Frecuencia de Red Enviada**: Generalmente baja, con actividad mínima a lo largo de la prueba.
+
+### API 28
+
+#### Resultados de las Pruebas de Firebase Test Lab sobre API 28
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/1799bcbe-bedb-440d-9176-86d80190a045)
+
+- **Dispositivos probados con API 28**:
+    1. **AQUOS sense2 SH-01L**
+        - **Configuración Regional**: Inglés (Estados Unidos)
+        - **Duración de Rastreo**: 1 min 32 s
+        - **Acciones Realizadas**: 42
+        - **Actividades Exploradas**: 3
+        - **Pantallas Exploradas**: 11
+
+#### Detalles de la Prueba Robo en AQUOS sense2 SH-01L
+
+- **Duración de Rastreo**: 1 min 32 s
+    
+- **Estadísticas de Rastreo**:
+    
+    - **Acciones Realizadas**: 42
+    - **Actividades Exploradas**: 3
+    - **Pantallas Exploradas**: 11
+
+- **Sugerencia**:
+    
+    - **Robo no rastreó algunas partes de la app que podrían ser importantes**: Se recomienda proporcionar una secuencia de comandos de Robo para mejorar el rastreo.
+- **Gráfico de Rastreo**:
+    
+    - **Inicio**: `START_SCREEN`
+    - **Actividades Visitadas**:
+        - `AlbumActivity-1`
+        - `AlbumActivity-3`
+    - **Acciones Realizadas**:
+        - `LONG_CLICK` en `More options`
+        - `ELEMENT_CLICK` en `Search`
+        - `ELEMENT_CLICK` en `Clear query`
+        - `ELEMENT_INPUT` en `Search src_text`
+        - **Nota**: Algunos elementos pueden no haber sido rastreados completamente.
+
+#### Análisis de Desempeño en AQUOS sense2 SH-01L
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/d05bf994-c514-4c75-a5db-669b49754957)
+
+- **CPU (Porcentaje)**:
+    
+    - **Promedio de Uso**: La CPU muestra fluctuaciones regulares, con picos alrededor del 20%.
+    - **Estabilidad**: El uso de la CPU es constante con varios picos de actividad, lo que indica una operación activa de la aplicación durante la prueba.
+- **Memoria (KiB)**:
+    
+    - **Inicio**: Aproximadamente 50 KiB.
+    - **Incremento**: Subida gradual hasta superar los 100 KiB.
+    - **Estabilidad**: La memoria muestra una tendencia a estabilizarse después de un incremento inicial significativo.
+    - **Reducción**: Al final de la prueba, la memoria regresa a niveles cercanos a los iniciales.
+- **Red (Bytes/s)**:
+    
+    - **Frecuencia de Red Recibida**: Picos notables a los 10 y 30 segundos, con varios incrementos menores a lo largo de la prueba.
+    - **Frecuencia de Red Enviada**: Actividad mínima, con algunos picos menores en momentos específicos de la prueba.
+
+### Observaciones Generales
+
+- **Consistencia en la Configuración Regional**: Todos los dispositivos estaban configurados en Inglés (Estados Unidos).
+- **Rango de API**: La prueba abarca un rango de niveles de API desde 27 hasta 33, lo que cubre una buena variedad de versiones de Android.
+- **Éxito Completo**: Todas las pruebas en los dispositivos listados fueron exitosas sin errores.
+
 ## Conclusiones
 El análisis de desempeño de la aplicación Vinilos proporcionó una comprensión integral de las áreas de mejora necesarias para optimizar el rendimiento. La implementación de co-rutinas, el uso de estructuras de caché y el análisis detallado de los escenarios de carga ayudaron a lograr los siguientes resultados:
 
