@@ -78,6 +78,14 @@ Se realiza un record del profiler sobre `album.view.AlbumActiviy`  para analizar
     
 	Como se puede observar el hilo pasa más de la mitad del tiempo en ejecución, lo que evidencia que le cuesta al sistema realizar la tarea de carga constante.
 
+#### Después de la Implementación del Caché:
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/0bb385cd-8a96-43db-9d62-55c636c2bb1c)
+
+Reducción del Uso de CPU: La CPU ahora trabaja a un nivel significativamente más bajo, cerca del 50%, gracias a la reutilización de datos cacheados en lugar de cargar repetidamente los datos desde el servidor.
+
+Mejora en la Fluidez de la UI: La reducción en Janky frames sugiere una experiencia de usuario más suave y rápida.
+
 
 ### Análisis General Detalle Album
 Se realiza un record del profiler sobre `album.view.AlbumDetailActiviy`  para analizar el uso de la CPU sobre la carga del detalle del album. Hay que tener en cuenta que para este análisis el cover del album utiliza una imagen de 117 Mb.
