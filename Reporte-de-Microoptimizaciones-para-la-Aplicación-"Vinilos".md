@@ -147,3 +147,33 @@ abstract class VinilosActivityBase : AppCompatActivity(){
 - Uso de memoria después de la optimización en la view.
 
 ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/60819bbd-f21b-4df4-859e-00ad823bf1a8)
+
+
+## Microoptimizaciones sobre AlbumDetailActivity
+
+1. **Uso de `with` en `setupUI`**:
+    - Agrupa las configuraciones de la interfaz de usuario, reduciendo llamadas repetidas a `binding`.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/dae64a04-b2ac-49ae-8ef4-ec2d901642af)
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/d91388ce-5a22-4908-a374-89eb2d3068be)
+
+2. **Simplificación de `updateUI`**:
+    - Uso de `with(binding)` para agrupar actualizaciones de la UI y reducir el acceso repetido a `binding`.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/9c28a948-6951-44ce-8d19-22d2482384af)
+
+
+3. **Separación de Lógica de Inicialización**:
+    - Separación de la lógica de configuración de la UI (`setupUI`), inicialización del ViewModel (`initializeViewModel`) y observación del ViewModel (`observeViewModel`).
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/df79e4c9-cb92-40c6-9439-5a5014179c62)
+
+- uso de memoria antes de la optimización en la activity
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/c8a7e7a7-4ca5-4d9c-84e6-2fac0e8893c3)
+
+
+- uso de memoria despues de la optimización en la activity
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/cddf5608-f520-405a-a91d-cf095ce7a792)
+
