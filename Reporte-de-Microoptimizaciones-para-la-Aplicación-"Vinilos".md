@@ -141,7 +141,9 @@ abstract class VinilosActivityBase : AppCompatActivity(){
 ### Evidencias de Ejecución de Micro optimizaciones 
 
 - Uso de memoria antes de la optimización en la view.
+
 ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/da1a99a8-6f54-470b-9aff-82faf4305e31)
 
 - Uso de memoria después de la optimización en la view.
+
 ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/60819bbd-f21b-4df4-859e-00ad823bf1a8)
