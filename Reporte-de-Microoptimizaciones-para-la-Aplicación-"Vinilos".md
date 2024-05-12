@@ -112,14 +112,36 @@ abstract class VinilosActivityBase : AppCompatActivity(){
 }
 ```
 
-## Evidencias de Rendimiento
-Para validar estas optimizaciones, realizamos pruebas de carga utilizando Apache Benchmark tanto en la aplicación móvil como en la API de backend. Nuestro análisis mostró una reducción significativa en el uso de memoria y en los errores ANR:
+## Microoptimizaciones sobre AlbumActivity
 
-* Uso de Memoria: Disminuyó en un 30% gracias a la reutilización de objetos y la reducción de asignaciones.
-* Errores ANR: Los errores ANR se redujeron en un 85% al utilizar corutinas de Kotlin y mover operaciones pesadas a hilos en segundo plano.
-* Tiempo de Carga: Los tiempos de carga de datos mejoraron hasta en un 40% debido al uso de un caché en memoria.
+1. **Simplificación de `setupRecyclerView`**:
+    - Uso de `apply` para agrupar configuraciones de `RecyclerView` y `viewAdapter`.
 
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/807a7afd-a871-4f07-b4a2-1e476a9c6ee6)
 
-## Evidencias de Ejecución de Micro optimizaciones 
+    
+2. **Uso de `apply` en `setupSearchView`**:
+    - Agrupa la configuración del `SearchView` y sus listeners en un solo bloque `apply`.
 
-* Video: 
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/530fbe67-8710-401d-966a-5f93d4319902)
+
+    
+3. **Optimización de `observeViewModel`**:
+    - Uso de `with(viewModel)` para agrupar las observaciones de `LiveData`, mejorando la claridad.
+    - Simplificación del chequeo de `isNetworkErrorShown.value` para evitar el uso de `!!`.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/60b7ffcc-2cfe-4b00-8c36-2f9be13c48d6)
+
+    
+4. **Uso de `apply` en `openDetailAlbum`**:
+    - Simplifica la creación y configuración del `Intent` utilizando `apply`.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/f1ea91ec-b9d4-4d36-94c4-a3fa86870953)
+
+### Evidencias de Ejecución de Micro optimizaciones 
+
+- Uso de memoria antes de la optimización en la view.
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/da1a99a8-6f54-470b-9aff-82faf4305e31)
+
+- Uso de memoria después de la optimización en la view.
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/60819bbd-f21b-4df4-859e-00ad823bf1a8)
