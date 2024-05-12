@@ -177,3 +177,48 @@ abstract class VinilosActivityBase : AppCompatActivity(){
 
 ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/cddf5608-f520-405a-a91d-cf095ce7a792)
 
+
+## Microoptimizaciones sobre PerformerActivity
+
+1. Uso de with en observeViewModel:
+
+    - Agrupa las llamadas a viewModel para mejorar la eficiencia.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/07603ed1-70d2-4ca8-a352-b3c270aaa09c)
+
+
+2. Uso de apply en setupRecyclerView
+
+    - Agrupa la configuración del RecyclerView para reducir llamadas repetitivas a findViewById y viewAdapter.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/d09ce1f1-a94c-47c8-978e-25d2ff29fb35)
+
+3. Uso de apply en setupSearchView:
+
+    - Agrupa la configuración del SearchView para reducir llamadas repetitivas.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/2136bcf3-8015-47be-ad2b-cef08bc5a496)
+
+4. Conversión a MutableList:
+
+    - Se elimina la conversión innecesaria de la lista de álbumes a MutableList en observeViewModel.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/60d52a0e-f4d8-4ada-bf32-6d9a40323c6b)
+
+
+5. Refactorización de openDetailPerformer:
+
+    - Uso de apply para simplificar la creación y configuración del Intent.
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/01c8359a-b7d0-4463-947f-efab3ef933c8)
+
+- uso de memoria antes de la optimización en la activity
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/50adf173-9cac-43ea-ba31-29eee76f0141)
+
+
+- uso de memoria después de la optimización en la activity
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/4873011c-268d-4f8e-aa4f-37d57691fa9b)
+
+
