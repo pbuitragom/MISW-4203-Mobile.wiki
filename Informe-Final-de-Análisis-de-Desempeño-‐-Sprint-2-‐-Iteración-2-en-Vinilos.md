@@ -84,6 +84,8 @@ Se realiza un record del profiler sobre `album.view.AlbumActiviy`  para analizar
 
 Reducción del Uso de CPU: La CPU ahora trabaja a un nivel significativamente más bajo, cerca del 50%, gracias a la reutilización de datos cacheados en lugar de cargar repetidamente los datos desde el servidor.
 
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/dab40c27-cdc2-4de9-ae3d-f7944d770bea)
+
 Mejora en la Fluidez de la UI: La reducción en Janky frames sugiere una experiencia de usuario más suave y rápida.
 
 
