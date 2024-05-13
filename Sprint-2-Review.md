@@ -46,10 +46,22 @@ Para evitar errores ANR, el equipo implementó las siguientes técnicas:
 ### 6. Pruebas de Desempeño
 - **Firebase Test Lab**: Opcionalmente, se evaluó la estabilidad de la aplicación en diferentes dispositivos.
 
+### **Analisis de desempeño**
+* [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-en-Vinilos)
+* [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22)  
+* [**Reporte de Uso hilos/Co-rutinas - ANRs**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co‐rutinas-en-Vinilos)
+
 ## Resultados Obtenidos
 - **HU03**: El listado de artistas se despliega de manera eficiente, sin bloqueos ni demoras.
 - **HU04**: Los detalles del artista muestran información completa, con navegación entre elementos relacionados.
 - **HU07**: El menú permite una navegación coherente entre las actividades.
+
+* [**Archivo APK listo para instalar**](https://github.com/pbuitragom/MISW-4203-Mobile/files/15288550/vinyls.zip)
+* [**Release Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.2)
+* [**Video - Demostración Sprint 2**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
+* [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/a9d211c8397c4921b6da26ce99491d65?sid=74158bcf-ddd2-46b1-ac5d-813450e15ba7)
+* [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
+
 
 ## Conclusiones
 El Sprint 2 proporcionó una base sólida para la aplicación Vinilos, alcanzando un rendimiento óptimo y minimizando errores ANR. Las microoptimizaciones y técnicas de perfilamiento fueron clave para lograr la fluidez en la experiencia de usuario. Continuaremos refinando estos procesos en sprints futuros.
