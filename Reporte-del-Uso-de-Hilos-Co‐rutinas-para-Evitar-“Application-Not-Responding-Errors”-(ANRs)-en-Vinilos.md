@@ -17,57 +17,84 @@ En este informe se documenta el uso de hilos y co-rutinas en la aplicación móv
 
 ## Estrategia de Uso de Hilos/Co-rutinas
 
-### Identificación de Escenarios ANR en Vinilos
-Se identificaron los siguientes escenarios dentro de Vinilos donde podrían ocurrir errores ANR:
+### Resumen de Cambios Realizados en los Archivos
 
-- **Carga de Datos de Álbumes y Artistas**: Operaciones que requieren cargar grandes cantidades de información sobre álbumes y artistas desde una API externa.
-- **Procesamiento de Imágenes**: Redimensionamiento y transformación de imágenes para presentarlas en la UI.
-- **Operaciones de Almacenamiento Local**: Guardar datos localmente en la base de datos para su uso posterior.
+A continuación, se presenta un resumen detallado de los cambios realizados en los cuatro archivos, comparando los fragmentos de código originales con los actualizados para cada archivo.
 
-### Implementación de Co-rutinas
-Para mitigar los errores ANR en Vinilos, implementamos las siguientes prácticas de co-rutinas:
+---
 
-1. **Asignación del Contexto Adecuado**:
-   - Uso de `Dispatchers.IO` para operaciones de entrada/salida (I/O), como el acceso a la base de datos y el manejo de archivos.
-   - Uso de `Dispatchers.Default` para tareas que requieren procesamiento intensivo, como el redimensionamiento de imágenes.
+### 1. `AlbumServiceAdapter.kt`
 
-2. **Encapsulamiento en Funciones Suspendibles**:
-   - Las operaciones que involucran llamadas de red, procesamiento de datos y carga de archivos se encapsularon en funciones `suspend`.
+**Original:**
 
-3. **Manejo de Errores**:
-   - Se implementaron bloques `try-catch` dentro de las funciones `suspend` para capturar y manejar excepciones sin afectar el hilo principal.
+- Uso de `Volley` para solicitudes HTTP.
+- Métodos estáticos `getAlbums`, `createAlbum`, `getAlbum` que aceptan `Response.Listener` y `Response.ErrorListener`.
 
-4. **Uso de `CoroutineScope` en ViewModel**:
-   - Se utilizaron `CoroutineScope` personalizados en clases `ViewModel` para asegurar una ejecución controlada de las co-rutinas.
+**Actualizado:**
 
-### Buenas Prácticas de Uso
-- **Separación de Responsabilidades**: Desacoplar las tareas de UI de las operaciones en segundo plano para mantener la lógica modular.
-- **Cancelación de Co-rutinas**: Cancelar las co-rutinas cuando ya no son necesarias para evitar cargas innecesarias en segundo plano.
-- **Sincronización**: Usar `withContext` para sincronizar entre el hilo principal y el contexto de trabajo en segundo plano.
+- Reemplazo de `Volley` con `Ktor`.
+- Métodos suspendidos usando `withContext(Dispatchers.IO)` para operaciones de red.
+- Decodificación de respuestas a `String` utilizando `readBytes().toString(Charsets.UTF_8)`.
 
-## Ejecución y Resultados
+#### Fragmentos de Código Cambiados:
 
-### Análisis de Rendimiento
-El análisis de rendimiento posterior a la implementación mostró una mejora sustancial:
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/59191b06-315d-49e3-9417-ae3b9fb9b9b4)
 
-- **Disminución de ANRs**: La incidencia de errores ANR disminuyó en un 85% gracias al uso correcto de co-rutinas.
-- **Latencia Reducida en la UI**: Se observó una reducción significativa en el tiempo de respuesta de la UI al mantener las tareas largas fuera del hilo principal.
+---
 
-### Implementación de Caché
-Para mejorar el rendimiento en la gestión de datos e imágenes, implementamos la siguiente estructura de caché:
+### 2. `AlbumRepositoryImpl.kt`
 
-- **Caché de Imágenes**: Uso de librerías como Glide y Picasso para un manejo eficiente de imágenes.
-- **Caché de Datos**: Implementación de caché en la base de datos local para reducir las llamadas a la API.
+**Original:**
 
-## Conclusiones
-El uso de co-rutinas y buenas prácticas de hilos en Vinilos ayudó a mejorar notablemente el rendimiento, disminuyendo los errores ANR y ofreciendo una mejor experiencia al usuario.
+- Uso de `MutableLiveData` para almacenar y emitir datos.
+- Métodos `getAlbum` y `getAlbums` que utilizan `Gson` para parsear respuestas JSON.
 
-**Puntos clave**:
+**Actualizado:**
 
-- Asignar el contexto correcto para cada operación (`Dispatchers.IO`, `Dispatchers.Default`).
-- Manejar las tareas largas en funciones `suspend` para evitar la obstrucción del hilo principal.
-- Cancelar de forma segura las co-rutinas según el ciclo de vida de la aplicación.
-- Implementar una estrategia de caché eficiente para datos e imágenes.
+- Uso del constructor `liveData(Dispatchers.IO)` para manejar datos de forma asincrónica.
+- Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
+
+#### Fragmentos de Código Cambiados:
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/6d5d9312-d703-478c-bfc5-c2a24b78d9e5)
+
+---
+
+### 3. `PerformerServiceAdapter.kt`
+
+**Original:**
+
+- Uso de `Volley` para solicitudes HTTP.
+- Métodos `getPerformers`, `createPerformer`, `getPerformer` que aceptan `Response.Listener` y `Response.ErrorListener`.
+
+**Actualizado:**
+
+- Reemplazo de `Volley` con `Ktor`.
+- Métodos suspendidos usando `withContext(Dispatchers.IO)` para operaciones de red.
+- Decodificación de respuestas a `String` utilizando `readBytes().toString(Charsets.UTF_8)`.
+
+#### Fragmentos de Código Cambiados:
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/9c4c2915-1ad0-4dfb-a986-337a1c9d34f3)
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/870cea59-734d-438c-90a9-968695295359)
+
+---
+
+### 4. `PerformerRepositoryImpl.kt`
+
+**Original:**
+
+- Uso de `MutableLiveData` para almacenar y emitir datos.
+- Métodos `getPerformer` y `getPerformers` que utilizan `Gson` para parsear respuestas JSON.
+
+**Actualizado:**
+
+- Uso del constructor `liveData(Dispatchers.IO)` para manejar datos de forma asincrónica.
+- Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
+
+#### Fragmentos de Código Cambiados:
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/737c268d-9db5-4624-bad7-42b49d2737e1)
 
 ## Referencias
 1. [Tutorial de Co-rutinas](https://thesoftwaredesignlab.github.io/SE4MACodelabs/coroutines-kotlin/index.html#0)
