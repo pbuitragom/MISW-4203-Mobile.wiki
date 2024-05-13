@@ -192,8 +192,8 @@
   -  [**Sprint 1 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-1-Review)
   -  [**Sprint 1 Review - Video Reunión**](https://www.loom.com/share/3addcaa753d34e91a430b4a17683028d)
 - **Sprint 2**
-  -  **Demostración Sprint 2 - Video**
-  -  **Sprint 2 Review - Documento**
+  -  [**Demostración Sprint 2 - Video**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
+  -  [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
   -  [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
 - **Sprint 3**
   - Demostración Sprint 3 - Video
@@ -238,7 +238,6 @@
        * [**Reunión de equipo W5 - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
   - Reunión de equipo W6
-       * [**Reunión de equipo W6 - Seguimiento de Sprint 2 de tareas asignadas y Estrategias de Pruebas E2E]()
        * [**Reunión de equipo W6 - Reunión Demostración Sprint 2**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
        * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
 - **Sprint 3**
