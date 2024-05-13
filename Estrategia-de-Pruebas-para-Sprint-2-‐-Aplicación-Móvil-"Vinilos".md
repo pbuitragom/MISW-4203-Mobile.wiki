@@ -157,22 +157,18 @@ Durante el Sprint 2 de la aplicación "Vinilos", se implementaron nuevas funcion
    - Verificar que el álbum buscado aparezca en los resultados.
    - **Resultado:** Al buscar un álbum específico, el título buscado aparece correctamente en los resultados de búsqueda.
 
-4. **Prueba de Listado de Canciones del Álbum**
-   - Navegar al listado de canciones del álbum seleccionado.
-   - Verificar que se muestren las canciones correctamente.
-   - **Resultado:** Las canciones del álbum seleccionado se cargan y se muestran correctamente, proporcionando información completa al usuario.
+- Otras Pruebas Ver el Video de Ejecución 
 
 #### Gestión de Menú
 
 1. **Accesibilidad y Funcionalidad del Menú**
-   - Realizar pruebas para asegurar que los ítems del menú sean accesibles y funcionen correctamente desde la barra de herramientas.
+   - Realizar pruebas para asegurar que los ítems del menú sean accesibles y funcionen correctamente desde el desplegable.
    - **Resultado:** Los ítems del menú son accesibles y funcionan correctamente, permitiendo a los usuarios navegar sin inconvenientes.
 
 2. **Prueba de Enlaces del Menú**
-   - Probar la visibilidad y funcionalidad de los enlaces al menú "Settings" y "About".
-   - **Resultado:** Los enlaces a "Settings" y "About" son visibles y funcionales, dirigiendo correctamente a los usuarios a las respectivas páginas.
+   - Probar la visibilidad y funcionalidad de los enlaces al menú.
+   - **Resultado:** Los enlaces a "Album" y "Artista" son visibles y funcionales, dirigiendo correctamente a los usuarios a las respectivas vistas.
 
-### Resultados Generales de las Pruebas
 
 Todas las pruebas implementadas para las funcionalidades de performers, álbumes y gestión del menú se ejecutaron con éxito. Los elementos de interfaz respondieron adecuadamente a las interacciones, y la navegación entre diferentes partes de la aplicación demostró ser robusta y confiable. Los detalles esenciales, como las imágenes, nombres y descripciones, se cargaron correctamente, proporcionando una experiencia de usuario coherente y satisfactoria.
 
