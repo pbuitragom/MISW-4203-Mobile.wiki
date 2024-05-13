@@ -141,7 +141,7 @@
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas**
-        * [Página de Wiki Estrategia de Pruebas](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-2-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
+        * [**Página de Wiki Estrategia de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-2-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
          * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-en-Vinilos)
