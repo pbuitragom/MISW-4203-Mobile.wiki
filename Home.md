@@ -153,12 +153,11 @@
        * **Scripts/Casos de prueba**
          * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos)
          * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/a9d211c8397c4921b6da26ce99491d65?sid=74158bcf-ddd2-46b1-ac5d-813450e15ba7)
-         * [**Video de Ejecución de Otras Pruebas**]()
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
    * **Retrospectiva Sprint 2** 
      * [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
-     * [**Video - Reunión Retrospective Sprint 2 "Vinilos"**]()
+     * [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
 
 
 ## Proyecto Vinilos - Sprint 3
@@ -240,8 +239,8 @@
        * [**Reunión de equipo W5 - Reunión Planning Sprint 2**](https://www.loom.com/share/cd19b4653d3341788fc616b9c732eac1?sid=4b601c2e-03b3-42b1-b3ef-3f9e57b57cb4)
   - Reunión de equipo W6
        * [**Reunión de equipo W6 - Seguimiento de Sprint 2 de tareas asignadas y Estrategias de Pruebas E2E]()
-       * [**Reunión de equipo W6 - Reunión Demostración Sprint 2**]()
-       * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**]()
+       * [**Reunión de equipo W6 - Reunión Demostración Sprint 2**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
+       * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
 - **Sprint 3**
   - Reunión de equipo W7
   - Reunión de equipo W8
