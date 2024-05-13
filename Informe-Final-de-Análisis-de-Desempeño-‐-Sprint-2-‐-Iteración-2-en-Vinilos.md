@@ -390,6 +390,69 @@ Se realiza un record del profiler sobre `performer.view.PerformerDetailActivity`
     - **Frecuencia de Red Recibida**: Picos notables a los 10 y 30 segundos, con varios incrementos menores a lo largo de la prueba.
     - **Frecuencia de Red Enviada**: Actividad mínima, con algunos picos menores en momentos específicos de la prueba.
 
+### API 33
+
+#### Resultados de las Pruebas de Firebase Test Lab sobre API 33
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/2b30e849-878b-4fc3-92a1-4a5855c84289)
+
+- **Dispositivos probados con API 33**:
+    1. **Galaxy Z Fold4**
+        - **Configuración Regional**: Inglés (Estados Unidos)
+        - **Duración de Rastreo**: 1 min 5 s
+        - **Acciones Realizadas**: 63
+        - **Actividades Exploradas**: 4
+        - **Pantallas Exploradas**: 15
+
+#### Detalles de la Prueba Robo en Galaxy Z Fold4
+
+- **Duración de Rastreo**: 1 min 5 s
+    
+- **Estadísticas de Rastreo**:
+    
+    - **Acciones Realizadas**: 63
+    - **Actividades Exploradas**: 4
+    - **Pantallas Exploradas**: 15
+- **Sugerencia**:
+    
+    - **Robo no rastreó algunas partes de la app que podrían ser importantes**: Se recomienda proporcionar una secuencia de comandos de Robo para mejorar el rastreo.
+- **Gráfico de Rastreo**:
+    
+    - **Inicio**: `START_SCREEN`
+    - **Actividades Visitadas**:
+        - `AlbumActivity-1`
+    - **Acciones Realizadas**:
+        - `LONG_CLICK` en `More options`
+        - `ELEMENT_CLICK` en `Search`
+        - `ELEMENT_CLICK` en `Clear query`
+        - `ELEMENT_INPUT` en `Search src_text`
+        - **Nota**: Algunos elementos pueden no haber sido rastreados completamente.
+
+#### Análisis de Desempeño en Galaxy Z Fold4
+
+![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/22087913/1e3934fe-24b1-4d6c-9818-edcc41e629a0)
+
+- **CPU (Porcentaje)**:
+    
+    - **Promedio de Uso**: La CPU muestra fluctuaciones regulares, con picos alrededor del 10-20%.
+    - **Estabilidad**: El uso de la CPU es constante con varios picos de actividad, lo que indica una operación activa de la aplicación durante la prueba.
+    - **Detalles Específicos**:
+        - La actividad de la CPU muestra picos significativos especialmente cerca de los 20 y 50 segundos.
+- **Memoria (KiB)**:
+    
+    - **Inicio**: Aproximadamente 50 KiB.
+    - **Incremento**: Subida gradual hasta superar los 200 KiB.
+    - **Estabilidad**: La memoria muestra una tendencia a estabilizarse después de un incremento inicial significativo.
+    - **Reducción**: Al final de la prueba, la memoria regresa a niveles cercanos a los iniciales.
+    - **Detalles Específicos**:
+        - Se observa un incremento significativo en la memoria alrededor de los 10 segundos, estabilizándose después.
+- **Red (Bytes/s)**:
+    
+    - **Frecuencia de Red Recibida**: Picos notables a los 10, 20, y 50 segundos, con varios incrementos menores a lo largo de la prueba.
+    - **Frecuencia de Red Enviada**: Actividad mínima, con algunos picos menores en momentos específicos de la prueba.
+    - **Detalles Específicos**:
+        - La frecuencia de red recibida muestra actividad significativa en momentos clave, pero la red enviada permanece baja.
+
 ### Observaciones Generales
 
 - **Consistencia en la Configuración Regional**: Todos los dispositivos estaban configurados en Inglés (Estados Unidos).
