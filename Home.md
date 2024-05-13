@@ -154,7 +154,7 @@
          * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos)
          * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/a9d211c8397c4921b6da26ce99491d65?sid=74158bcf-ddd2-46b1-ac5d-813450e15ba7)
        * **Reportes de defectos**
-         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 2** 
      * [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
      * [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
