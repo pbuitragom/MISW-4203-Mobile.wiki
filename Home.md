@@ -195,7 +195,7 @@
 - **Sprint 2**
   -  **Demostración Sprint 2 - Video**
   -  **Sprint 2 Review - Documento**
-  -  **Sprint 2 Review - Video Reunión**
+  -  [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
 - **Sprint 3**
   - Demostración Sprint 3 - Video
   - Sprint 3 Review - Wiki
