@@ -151,7 +151,7 @@
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EaiSAJXeL79NivkgM4OeJFEBb1aqXWA4Bu2S2KCiq9Hf7Q?e=2MhRKP)
        * **Scripts/Casos de prueba**
-         * [**Código Script/Casos de Pruebas**]()
+         * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos)
          * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/a9d211c8397c4921b6da26ce99491d65?sid=74158bcf-ddd2-46b1-ac5d-813450e15ba7)
          * [**Video de Ejecución de Otras Pruebas**]()
        * **Reportes de defectos**
