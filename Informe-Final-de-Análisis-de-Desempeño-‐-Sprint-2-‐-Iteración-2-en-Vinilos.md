@@ -43,7 +43,6 @@ Se utilizaron las siguientes herramientas para identificar problemas de rendimie
 ### Carga de Trabajo
 Para simular la carga de trabajo, se usaron:
 
-- **Monkey**: Pruebas automatizadas de estrés con clics aleatorios.
 - **Firebase Test Lab**: Pruebas remotas en dispositivos reales para evaluar el comportamiento en diversas configuraciones.
 
 ### Caché
@@ -484,6 +483,6 @@ Se realiza un record del profiler sobre `performer.view.PerformerDetailActivity`
 
 ## Referencias
 1. [Tutorial de Profiling](https://thesoftwaredesignlab.github.io/SE4MACodelabs/android-profiling/index.html#0)
-2. [Pruebas con Monkey y Firebase](https://thesoftwaredesignlab.github.io/SE4MACodelabs/monkey-rip-tests/index.html#0)
+2. [Pruebas con Firebase](https://thesoftwaredesignlab.github.io/SE4MACodelabs/monkey-rip-tests/index.html#0)
 3. [Glide](https://bumptech.github.io/glide/)
 4. [Room](https://developer.android.com/training/data-storage/room)

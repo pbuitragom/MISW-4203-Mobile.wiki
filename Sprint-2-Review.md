@@ -44,7 +44,6 @@ Para evitar errores ANR, el equipo implementó las siguientes técnicas:
 - **Estrategias de Caching**: La implementación de estructuras de caché permitió evitar llamadas duplicadas a la red, agilizando el rendimiento de las vistas.
 
 ### 6. Pruebas de Desempeño
-- **Monkey Testing**: Se siguieron los lineamientos de [este tutorial](https://thesoftwaredesignlab.github.io/SE4MACodelabs/monkey-rip-tests/index.html#0) para verificar la resistencia de la aplicación frente a eventos aleatorios.
 - **Firebase Test Lab**: Opcionalmente, se evaluó la estabilidad de la aplicación en diferentes dispositivos.
 
 ## Resultados Obtenidos

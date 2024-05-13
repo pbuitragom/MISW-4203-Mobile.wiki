@@ -45,7 +45,7 @@ La metodología utilizada consistió en:
 
 1. **Recolección de Datos Iniciales**: Capturamos métricas base sobre el consumo de memoria y rendimiento de la interfaz en escenarios de alta carga.
 2. **Identificación de Problemas**: Usamos herramientas de perfilamiento como Android Profiler, Heap Dump, y los [tutoriales de micro-optimizaciones](https://thesoftwaredesignlab.github.io/SE4MACodelabs/android-microoptimizations/index.html#0) para identificar fugas de memoria, cuellos de botella y otros problemas.
-3. **Ejecución de Pruebas**: Se llevaron a cabo pruebas bajo escenarios simulados usando Monkey y Firebase para identificar casos no considerados.
+3. **Ejecución de Pruebas**: Se llevaron a cabo pruebas bajo escenarios simulados usando Firebase para identificar casos no considerados.
 
 
 ### Análisis de Impacto en el Consumo de Memoria
@@ -76,7 +76,7 @@ Se puede encontrar un video con el recorrido de extremo a extremo del perfilamie
 ## Conclusiones
 - **Eficiencia de Memoria**: La implementación de pools, el ajuste del caché, y la eliminación de referencias retenidas permitieron un uso más eficiente de memoria.
 - **Mejoras de Rendimiento**: Las consultas más eficientes y el uso optimizado de herramientas de imágenes (Glide) resultaron en una interfaz más rápida y fluida.
-- **Importancia de la Monitorización**: El perfilamiento continuo y las pruebas bajo escenarios simulados (Monkey y Firebase) demostraron ser críticos para identificar problemas.
+- **Importancia de la Monitorización**: El perfilamiento continuo y las pruebas bajo escenarios simulados (Firebase) demostraron ser críticos para identificar problemas.
 
 
 ## Referencias
