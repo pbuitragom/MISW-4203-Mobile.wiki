@@ -459,14 +459,28 @@ Se realiza un record del profiler sobre `performer.view.PerformerDetailActivity`
 - **Rango de API**: La prueba abarca un rango de niveles de API desde 27 hasta 33, lo que cubre una buena variedad de versiones de Android.
 - **Éxito Completo**: Todas las pruebas en los dispositivos listados fueron exitosas sin errores.
 
-## Conclusiones
-El análisis de desempeño de la aplicación Vinilos proporcionó una comprensión integral de las áreas de mejora necesarias para optimizar el rendimiento. La implementación de co-rutinas, el uso de estructuras de caché y el análisis detallado de los escenarios de carga ayudaron a lograr los siguientes resultados:
+### Conclusiones
 
-- **Reducción significativa de ANRs**: El uso de co-rutinas y el desacoplamiento de tareas largas del hilo principal fueron críticos.
-- **Mejora en la Experiencia de Usuario**: Se mejoró notablemente el tiempo de carga, la eficiencia del scroll y la estabilidad general.
-- **Optimización de Recursos**: La aplicación ahora usa memoria de forma más eficiente, reduciendo significativamente el riesgo de errores "Out of Memory".
+1. **Reducción del Uso de CPU mediante Caché**: La implementación de un mecanismo de caché para manejar las cargas de datos masivas resultó en una reducción significativa del uso de la CPU. Anteriormente, los picos de CPU alcanzaban casi el 80% durante las operaciones intensivas, mientras que después de la implementación, la CPU se estabilizó alrededor del 50%, mejorando la eficiencia del procesamiento de datos.
+    
+2. **Mejora en la Fluidez de la Interfaz de Usuario**: La utilización de técnicas de caché y optimización de hilos resultó en una notable disminución de los marcos inestables (janky frames). Esto sugiere que la experiencia de usuario ha mejorado significativamente, con una interfaz más fluida y tiempos de respuesta más rápidos, especialmente durante la navegación y el scroll en listas de gran tamaño.
+    
+3. **Optimización de la Gestión de Memoria**: La optimización de la gestión de memoria, particularmente mediante el uso de librerías como Glide para la carga de imágenes, permitió una reducción en el uso de memoria. Esto se traduce en una disminución del riesgo de errores de memoria insuficiente (Out of Memory) y un mejor rendimiento general de la aplicación.
+    
+4. **Reducción de Errores ANR**: La implementación de co-rutinas y la optimización de la gestión de hilos han sido críticas para reducir los errores "Application Not Responding" (ANR). Al mover tareas intensivas fuera del hilo principal, se ha mejorado la capacidad de respuesta de la aplicación, reduciendo significativamente los ANR.
+    
+5. **Estabilidad del Uso de Recursos de Red**: Las pruebas de rendimiento mostraron que la frecuencia de red recibida y enviada se ha estabilizado, con picos controlados en momentos clave. Esto indica una mejor gestión de las operaciones de red, lo que puede contribuir a una experiencia de usuario más suave y eficiente.
+    
+6. **Eficiencia en la Carga de Datos**: La utilización de Room para el almacenamiento local ha mejorado la eficiencia en la carga de datos, reduciendo la dependencia de llamadas constantes a la API. Esto no solo mejora el rendimiento, sino que también reduce la carga en el servidor backend, contribuyendo a una mayor escalabilidad.
+    
+7. **Consistencia en Diferentes Configuraciones de Dispositivos**: Las pruebas realizadas en diversos dispositivos y niveles de API (27 a 33) mostraron que la aplicación mantiene un rendimiento consistente. Esto demuestra la robustez de las optimizaciones implementadas, garantizando un buen funcionamiento en una amplia gama de dispositivos y versiones de Android.
+    
+8. **Impacto Positivo de Firebase Test Lab**: El uso de Firebase Test Lab para pruebas remotas permitió identificar y corregir problemas específicos en dispositivos reales, mejorando la cobertura de pruebas y asegurando que la aplicación funcione de manera óptima en diferentes entornos de usuario.
+    
+9. **Mejora en el Tiempo de Respuesta de la UI**: Las optimizaciones en la carga y procesamiento de datos han resultado en una notable mejora en el tiempo de respuesta de la interfaz de usuario. Esto es particularmente evidente en actividades que anteriormente mostraban retrasos significativos debido a la carga intensiva de datos.
+    
+10. **Adopción de Mejores Prácticas en Ingeniería de Software**: El informe destaca la importancia de adoptar mejores prácticas en ingeniería de software, como la implementación de co-rutinas, caché eficiente y el uso de herramientas de profiling. Estas prácticas no solo mejoran el rendimiento, sino que también aseguran una mayor sostenibilidad y escalabilidad de la aplicación a largo plazo.
 
-Este informe refleja un enfoque basado en las mejores prácticas en la ingeniería de software para asegurar un rendimiento óptimo en aplicaciones móviles.
 
 ## Referencias
 1. [Tutorial de Profiling](https://thesoftwaredesignlab.github.io/SE4MACodelabs/android-profiling/index.html#0)
