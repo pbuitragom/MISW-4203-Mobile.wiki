@@ -119,7 +119,7 @@
 -  [**Descripción de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-%E2%80%90-Actualizaciones-y-Micro-optimizaciones-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  Entregables de la iteración 2 - Sprint 2 
-   * [**Archivo APK listo para instalar**]()
+   * [**Archivo APK listo para instalar**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.2)
    * Enlace a Repositorio
      * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
@@ -215,9 +215,9 @@
 - **Sprint 2**
   - [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
   - [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
-  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=264326350953)
-  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**]()
+  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**
+  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**
+  * **Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
