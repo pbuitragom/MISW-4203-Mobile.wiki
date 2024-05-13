@@ -129,7 +129,7 @@
      * [**GitFlow**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
        * [**Release Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.2)
-       * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile): El código se encuentra tanto en el release 0.0.2 como en la rama main.  
+       * [**Código de la app con las historias de usuario de la iteración 2 - Sprint 2**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main): El código se encuentra tanto en el release 0.0.2 como en la rama main.  
        * [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
        * [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
        * [**Video - Demostración Sprint 2**](https://www.loom.com/share/5597688258114ce4996cf86c5fe798b8?sid=6126721b-5e1f-48bc-83c2-be4c8c7d9971)
@@ -147,7 +147,6 @@
          * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-2-%E2%80%90-Iteraci%C3%B3n-2-en-Vinilos)
          * [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22)  
          * [**Reporte de Uso hilos/Co-rutinas - ANRs**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co‐rutinas-en-Vinilos)
-
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EaiSAJXeL79NivkgM4OeJFEBb1aqXWA4Bu2S2KCiq9Hf7Q?e=2MhRKP)
        * **Scripts/Casos de prueba**
