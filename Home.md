@@ -242,6 +242,8 @@
        * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
 - **Sprint 3**
   - Reunión de equipo W7
+       * **Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
+       * **Reunión de equipo W7 - Reunión Planning Sprint 3**
   - Reunión de equipo W8
 
 ### Tablero de Tareas - Projects 
@@ -252,7 +254,7 @@
 - **Sprint 2**
   - [**Backlog- Sprint 2**](https://github.com/users/pbuitragom/projects/3)
 - **Sprint 3**
-  - Backlog- Sprint 3
+  - [**Backlog- Sprint 3**](https://github.com/users/pbuitragom/projects/3)
 
 ### Otros
 - [Flujos de Trabajo](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
