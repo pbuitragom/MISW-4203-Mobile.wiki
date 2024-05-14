@@ -34,10 +34,10 @@ Durante el Sprint 2, el equipo planificó completar un total de 16 puntos de his
 
 2. **Ejecución durante el Sprint**:
    - En los primeros días, el equipo avanzó conforme a lo planeado, completando tareas y reduciendo el trabajo restante de manera constante.
-   - Hubo un periodo de estancamiento a mediados del sprint donde no se registraron avances significativos, posiblemente debido a la complejidad de las tareas en curso o la necesidad de resolver impedimentos técnicos.
+   - Hubo un periodo de revisión de tareas transversales a mediados del sprint, debido a la complejidad de las tareas de micro optimizaciones, ANRs, Perfilamiento y análisis de desempeño en curso o la necesidad de resolver impedimentos técnicos.
 
 3. **Finalización del Sprint**:
-   - En los últimos días del sprint, se observó un aumento en la velocidad de cierre de tareas, culminando en la finalización de todos los puntos de historia planificados.
+   - En los últimos días del sprint, se observó un aumento en la velocidad de cierre de tareas, culminando en la finalización de todos los puntos de historia planificados y cerrando actividades derivadas del análisis de desempeño sin contratiempos se cierra sprint 2.
    - El equipo completó el 100% de los puntos de historia antes de la fecha límite, aunque con algunas tareas cerradas muy cerca del final del periodo, lo que podría indicar una presión temporal para cumplir con los objetivos.
 
 ### Reflexión Retrospectiva
@@ -48,10 +48,11 @@ Durante el Sprint 2, el equipo planificó completar un total de 16 puntos de his
 
 **Estimación y Planificación**:
 - La estimación inicial de 16 puntos de historia fue precisa y realista, permitiendo al equipo organizar su trabajo de manera efectiva.
+- Se requirió gran capacidad técnica y de integración para las actividades transversales como microoptimizaciones, ANRs, Perfilamiento y Analisis de Desempeño, que proporciono gran capacidad de aprendizaje y de ejecución de tareas adicionales para mejorar la aplicación. 
 - La necesidad de ajustes menores y la superación de obstáculos técnicos a mitad del sprint destacan la importancia de mantener una flexibilidad en la planificación y la capacidad de adaptación a cambios y retos inesperados.
 
-**Mejoras Futuras**:
-- Se recomienda mejorar la identificación temprana de posibles impedimentos y la implementación de estrategias para mitigarlos rápidamente.
+**Mejoras**:
+- Se considera continuar implementando comunicación asertiva y continua para la identificación temprana de posibles impedimentos y la implementación de estrategias para mitigarlos rápidamente.
 - Continuar con la práctica de revisiones periódicas y ajustes a la planificación para asegurar una ejecución más fluida y evitar acumulaciones de trabajo hacia el final del sprint.
 
 
