@@ -1,7 +1,5 @@
 # Retrospectiva del Sprint 2 ‐ Reflexión estimación de la Iteración 2 "Vinilos" ‐ Burndown Chart
 
-# Retrospectiva del Sprint 2 ‐ Reflexión estimación de la Iteración 2 "Vinilos" ‐ Burndown Chart
-
 ## Introducción
 
 En esta sección, presentamos el análisis del Burndown chart correspondiente al Sprint 2 del proyecto Vinilos, que se desarrolló del 29 de abril al 12 de mayo. El objetivo es revisar la estimación realizada para la iteración 2 respecto a la ejecución real, analizando el rendimiento del equipo y la evolución del trabajo a lo largo del sprint.
@@ -44,3 +42,47 @@ Durante el Sprint 2, el equipo planificó completar un total de 16 puntos de his
 **Mejoras Futuras**:
 - Se recomienda mejorar la identificación temprana de posibles impedimentos y la implementación de estrategias para mitigarlos rápidamente.
 - Continuar con la práctica de revisiones periódicas y ajustes a la planificación para asegurar una ejecución más fluida y evitar acumulaciones de trabajo hacia el final del sprint.
+
+
+# Retrospectiva del Proyecto Vinilos - Sprint 2
+
+Durante el Sprint 2 del Proyecto Vinilos, el equipo llevó a cabo una retrospectiva para analizar el progreso y determinar áreas de mejora. Por consiguiente, presentamos las observaciones y acciones derivadas de esta sesión, con un enfoque en la implementación de prácticas ágiles efectivas.
+
+## Observaciones por Integrante
+
+### Integrante 1
+- **Definición y Distribución de Tareas**: Continuar con la definición y distribución de tareas al inicio de las iteraciones para mantener la claridad en responsabilidades y objetivos.
+- **Seguimiento de Tareas**: La asignación de un líder de seguimiento ha sido crucial para mantener el trabajo organizado a lo largo de las iteraciones.
+- **Mejora Continua**: Es esencial profundizar en la mejora continua, iteración tras iteración, adaptando y optimizando procesos constantemente.
+
+### Integrante 2
+- **Pruebas Automatizadas**: Continuar implementando pruebas automatizadas de desempeño para asegurar la calidad del producto.
+- **Documentación Actualizada**: Mantener la documentación de código y arquitectura de la aplicación actualizada y accesible para todos los miembros del equipo.
+- **Experiencia del Usuario**: Mejorar la experiencia del usuario mediante la minimización de interrupciones y respuestas claras ante problemas.
+
+### Integrante 3
+- **Revisiones de Código**: Implementar revisiones de código regulares en las que participe todo el equipo para mejorar la calidad y el intercambio de conocimientos.
+- **Reuniones Diarias**: Mantener reuniones diarias breves para sincronizar el equipo, identificar obstáculos y planificar el trabajo del día.
+- **Tableros Kanban**:  Continuar Utilizando tableros Kanban para visualizar el flujo de trabajo y gestionar tareas de manera eficiente, permitiendo un seguimiento de las actividades. 
+
+### Integrante 4
+- **Rotación de Roles**: La rotación de roles ha permitido diversificar las habilidades y conocimientos de los miembros del equipo.
+- **Diversificación de Roles**: Diversificar las tareas ejecutadas por cada miembro del equipo para mejorar la versatilidad y resiliencia del equipo.
+
+## Cuadro de Ideas
+
+1. **Seguimiento de Tareas**: La coordinación de las actividades por un miembro del equipo ha sido fundamental para el éxito del sprint.
+2. **Documentación Actualizada**: Continuar Manteniendo la documentación de código y arquitectura al día es crucial para la transparencia y eficiencia del equipo.
+3. **Revisiones de Código**: Continuar implementando revisiones de código regulares mejora la calidad y fomenta el intercambio de conocimientos.
+
+## Acciones de Mejora
+
+1. **Revisiones de Código**: Continuar con revisiones de código enfocadas en refactorización y optimización de acuerdo con los requisitos.
+2. **Revisiones Interdiarias de Tareas**: Realizar reuniones interdiarias para discutir avances y obstáculos, asegurando una comunicación continua.
+3. **Documentación Continua**: Mantener la documentación de código y arquitectura actualizada para asegurar accesibilidad y comprensión por parte de todo el equipo.
+4. **Coordinación de Tareas**: Asegurar una coordinación efectiva de tareas para optimizar el flujo de trabajo y el cumplimiento de los objetivos.
+
+## Conclusión
+
+El Sprint 2 ha permitido al equipo identificar y abordar áreas clave de mejora. Las acciones propuestas aseguran una mayor eficiencia, calidad y cohesión en el desarrollo de la aplicación Vinilos. El equipo continuará implementando estas prácticas ágiles para mejorar continuamente y alcanzar los objetivos establecidos para el desarrollo de la  aplicación Vinilos de acuerdo a las mejores practicas agiles de entrega continua. 
+
