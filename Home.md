@@ -160,6 +160,16 @@
 
 
 ## Proyecto Vinilos - Sprint 3
+
+- **Actividaes previas al Sprint - 2** 
+    * [**Retrospectiva**]()
+       * [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
+       * [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
+       * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=328149946549)
+       * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
+       * **Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
+       * **Reunión de equipo W7 - Reunión Planning Sprint 3**
+
 -  Descripción de la iteración 3 - Sprint 3 
 -  Entregables de la iteración 3 - Sprint 3 
    * Archivo APK listo para instalar
@@ -214,9 +224,9 @@
 - **Sprint 2**
   - [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
   - [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
-  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**
-  * **Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**
-  * **Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
+  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=328149946549)
+  * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
+
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
