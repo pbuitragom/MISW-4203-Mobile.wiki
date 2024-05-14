@@ -13,7 +13,7 @@ En esta sección, presentamos el análisis del Burndown chart correspondiente al
 ## Análisis del Burndown Chart
 
 * **Burn Down Chart - Herramienta en MIRO - Iteración 2 - Reporte actualizado a las actividades realizadas**
-  * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**]()
+  * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**]()
   * ![**Burn Down Chart - Imagen en MIRO - Iteración 2 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/b8f1d3bc-9f9e-4052-8acd-d1d708d51471)
   * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=36830218703)
@@ -56,6 +56,12 @@ Durante el Sprint 2, el equipo planificó completar un total de 16 puntos de his
 
 
 # Retrospectiva del Proyecto Vinilos - Sprint 2
+
+## Enlaces a Herramientas Retrospective - Sprint 2 
+
+* [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
+* [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
+* ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0fe44914-2d8d-480a-805b-f69573e88ded)
 
 Durante el Sprint 2 del Proyecto Vinilos, el equipo llevó a cabo una retrospectiva para analizar el progreso y determinar áreas de mejora. Por consiguiente, presentamos las observaciones y acciones derivadas de esta sesión, con un enfoque en la implementación de prácticas ágiles efectivas.
 
