@@ -7,7 +7,7 @@ En esta sección, presentamos el análisis del Burndown chart correspondiente al
 ## Burndown Chart
 
 
-* ![Burndown Chart Sprint 2](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/9a6a2edb-6c89-4368-aedc-5760a61a0d33
+* ![Burndown Chart Sprint 2](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/9a6a2edb-6c89-4368-aedc-5760a61a0d33)
 
 
 ## Análisis del Burndown Chart
