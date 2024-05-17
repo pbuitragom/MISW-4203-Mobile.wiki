@@ -252,7 +252,7 @@
        * [**Reunión de equipo W6 - Reunión Retrospectiva Sprint 2**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
 - **Sprint 3**
   - Reunión de equipo W7
-       * **Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**
+       * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
        * **Reunión de equipo W7 - Reunión Planning Sprint 3**
   - Reunión de equipo W8
 
