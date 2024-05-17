@@ -59,7 +59,7 @@ Las historias de usuario para la versión móvil de Vinilos se basan en las mism
 - **Iteración 3 - Sprint 3:**
   - [HU05](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05): Consultar listado de coleccionistas.[HU05 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05)
   - [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06): Consultar la información detallada de coleccionista. [HU06 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06)
-  - [HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08): Comentar un álbum. [HU08 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08)
+  - [HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08): Crear Coleccionista. [HU08 Detalle](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08)
 
 ## [Diseño de UX/UI](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
 Para el diseño de la interfaz de usuario, hemos utilizado la herramienta Figma. El prototipo digital navegable se encuentra en el siguiente enlace: [Wireframe Navegable](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160).
