@@ -171,27 +171,47 @@
        * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
 
 -  Descripción de la iteración 3 - Sprint 3 
+
 -  Entregables de la iteración 3 - Sprint 3 
    * Archivo APK listo para instalar
    * Enlace a Repositorio
-     * README 
-     * Tablero de Tareas
-     * Labels y milestones
-     * Issues
-     * Enlace a Wiki
-     * GitFlow
+     * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
+     * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
+     * [**Labels y milestones**](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
+     * [**Issues**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
+     * [**Enlace a Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
+     * [**GitFlow**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
    * Historias de Usuario implementadas
-     * Diseño arquitectónico
+       * [**Release Sprint 3**]()
+       * [**Código de la app con las historias de usuario de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main)  
+       * **Sprint 3 Review - Documento**
+       * **Sprint 3 Review - Video Reunión**
+       * **Video - Demostración Sprint 3**
+     * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-2-%E2%80%90-Vinilos)
+       * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+         * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+         * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+       * [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
+       * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
+       * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * Estrategia de pruebas 
-     * Artefactos de pruebas  
-       * Inventario
-       * Scripts/Casos de prueba
-       * Reportes de defectos
-     * Código de la app con las historias de usuario de la iteración 3 - Sprint 3
-   * Retrospectiva Sprint 3 
--  Avances y resultados 
-
-
+        * **Página de Wiki Estrategia de Pruebas**
+     * **Artefactos de pruebas**
+       * **Analisis de desempeño**
+         * **Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**
+         * **Reporte de Microoptimizaciones**
+         * **Reporte de Uso hilos/Co-rutinas - ANRs**
+         * **Reporte de Accesibilidad
+       * **Inventario**
+         * **Inventario de Pruebas - Excel**
+       * **Scripts/Casos de prueba**
+         * **Código Script/Casos de Pruebas**
+         * **Video de Ejecución de Pruebas E2E**
+       * **Reportes de defectos**
+         * [**Reportes de defectos**]()
+   * **Retrospectiva Sprint 3** 
+     * **Retrospective Sprint 3 - MIRO**
+     * **Video - Reunión Retrospective Sprint 3 "Vinilos"**
 
 ## Seguimiento y Control
 
@@ -207,7 +227,7 @@
 - **Sprint 3**
   - Demostración Sprint 3 - Video
   - Sprint 3 Review - Wiki
-
+  - Sprint 2 Review - Video Reunión**
 
 ### Sprint Retrospective
 - **Inception**
@@ -229,7 +249,12 @@
   * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
 - **Sprint 3**
-  - Retrospective Sprint 3 - MIRO
+  - **Retrospectiva - Pagina Wiki**
+  - **Retrospective Sprint 3 - MIRO**
+  - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
+  * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**
+  * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**
+  * **Video - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
 
 ### Reuniones de Equipo 
 - **Inception**
@@ -256,6 +281,10 @@
        * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
        * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
   - Reunión de equipo W8
+       * **Reunión de equipo W8 - Reunión Demostración Sprint 3**
+       * **Reunión de equipo W8 - Reunión Demostracion Pruebas Sprint 3**
+       * **Reunión de equipo W8 - Reunión Retrospectiva Sprint 3**
+       * **Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
 
 ### Tablero de Tareas - Projects 
 - **Inception**
