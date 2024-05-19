@@ -222,11 +222,12 @@
   * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * [**Video - Reunión Reflexión de la estimación de la iteración 1 - Burndown Chart**](https://www.loom.com/share/96ff75f526594a3d99178ed0f6f91eb4?sid=e6062841-6481-432e-8dc2-eef3a525ae51)
 - **Sprint 2**
+  - [**Retrospectiva - Pagina Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   - [**Retrospective Sprint 2 - MIRO**](https://miro.com/app/board/uXjVKXgOPE0=/?share_link_id=232030562100)
   - [**Video - Reunión Retrospective Sprint 2 "Vinilos"**](https://www.loom.com/share/0649728d4fc4404ab99563d10fb42ec9)
   * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=328149946549)
   * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-
+  * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
 - **Sprint 3**
   - Retrospective Sprint 3 - MIRO
 
