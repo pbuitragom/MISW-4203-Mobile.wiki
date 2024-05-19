@@ -1,0 +1,1 @@
+# Estrategia de Pruebas para Sprint 3 - Aplicación Móvil "Vinilos"
