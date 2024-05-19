@@ -1,1 +1,0 @@
-# Reporte de Accesibilidad "Vinilos" Sprint 3 ‐ Iteración 3
