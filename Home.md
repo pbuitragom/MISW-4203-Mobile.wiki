@@ -168,7 +168,7 @@
        * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=328149946549)
        * [**Reflexión estimación de la Iteración 2 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
        * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
-       * [**Reunión de equipo W7 - Reunión Planning Sprint 3**] (https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
+       * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
 
 -  Descripción de la iteración 3 - Sprint 3 
 -  Entregables de la iteración 3 - Sprint 3 
