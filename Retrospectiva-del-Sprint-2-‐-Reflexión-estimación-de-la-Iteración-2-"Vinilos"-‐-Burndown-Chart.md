@@ -14,7 +14,7 @@ En esta sección, presentamos el análisis del Burndown chart correspondiente al
 
 * **Burn Down Chart - Herramienta en MIRO - Iteración 2 - Reporte actualizado a las actividades realizadas**
   * [**Reflexión estimación de la Iteración 1 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-2-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-2-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**]()
+  * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
   * ![**Burn Down Chart - Imagen en MIRO - Iteración 2 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/b8f1d3bc-9f9e-4052-8acd-d1d708d51471)
   * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=36830218703)
 
