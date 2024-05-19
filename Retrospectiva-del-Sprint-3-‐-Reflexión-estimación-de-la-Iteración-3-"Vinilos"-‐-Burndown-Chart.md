@@ -1,0 +1,1 @@
+# Retrospectiva del Sprint 3 ‐ Reflexión estimación de la Iteración 3 "Vinilos" ‐ Burndown Chart
