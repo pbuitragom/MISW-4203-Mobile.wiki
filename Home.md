@@ -170,18 +170,18 @@
        * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
        * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
 
--  Descripción de la iteración 3 - Sprint 3 
+-  **Descripción de la iteración 3 - Sprint 3** 
 
--  Entregables de la iteración 3 - Sprint 3 
-   * Archivo APK listo para instalar
-   * Enlace a Repositorio
+-  **Entregables de la iteración 3 - Sprint 3** 
+   * **Archivo APK listo para instalar**
+   * **Enlace a Repositorio**
      * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
      * [**Labels y milestones**](https://github.com/users/pbuitragom/projects/3/views/1?filterQuery=milestone%3A%22Entrega+Iteraci%C3%B3n+1%22)
      * [**Issues**](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
      * [**Enlace a Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki)
      * [**GitFlow**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Flujos-de-Trabajo)
-   * Historias de Usuario implementadas
+   * **Historias de Usuario implementadas**
        * [**Release Sprint 3**]()
        * [**Código de la app con las historias de usuario de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main)  
        * **Sprint 3 Review - Documento**
@@ -194,7 +194,7 @@
        * [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
-     * Estrategia de pruebas 
+     * **Estrategia de pruebas** 
         * **Página de Wiki Estrategia de Pruebas**
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
@@ -203,12 +203,12 @@
          * **Reporte de Uso hilos/Co-rutinas - ANRs**
          * **Reporte de Accesibilidad
        * **Inventario**
-         * **Inventario de Pruebas - Excel**
+         * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYo-zGGe2FBGrMLc9_wHUJcBb0nqkeSiO_MFLWJCC-6Cyw?e=IcRqn2)
        * **Scripts/Casos de prueba**
          * **Código Script/Casos de Pruebas**
          * **Video de Ejecución de Pruebas E2E**
        * **Reportes de defectos**
-         * [**Reportes de defectos**]()
+         * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 3** 
      * **Retrospective Sprint 3 - MIRO**
      * **Video - Reunión Retrospective Sprint 3 "Vinilos"**
