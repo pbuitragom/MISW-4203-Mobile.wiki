@@ -1,0 +1,1 @@
+# Sprint 3 - Iteración 3 - MVP - Performance y Micro optimizaciones, Mejoras de Accesibilidad de la Aplicación Móvil "Vinilos"
