@@ -198,10 +198,10 @@
         * **Página de Wiki Estrategia de Pruebas**
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
-         * **Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**
-         * **Reporte de Microoptimizaciones**
-         * **Reporte de Uso hilos/Co-rutinas - ANRs**
-         * **Reporte de Accesibilidad
+         * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**]()
+         * [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+         * [**Reporte de Uso hilos/Co-rutinas - ANRs**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+         * [**Reporte de Accesibilidad**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYo-zGGe2FBGrMLc9_wHUJcBb0nqkeSiO_MFLWJCC-6Cyw?e=IcRqn2)
        * **Scripts/Casos de prueba**
@@ -210,7 +210,7 @@
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 3** 
-     * **Retrospective Sprint 3 - MIRO**
+     * **Retrospective Sprint 3 - MIRO**]()
      * **Video - Reunión Retrospective Sprint 3 "Vinilos"**
 
 ## Seguimiento y Control
@@ -226,7 +226,7 @@
   -  [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
 - **Sprint 3**
   - Demostración Sprint 3 - Video
-  - Sprint 3 Review - Wiki
+  - [**Sprint 3 Review - Wiki**]()
   - Sprint 2 Review - Video Reunión**
 
 ### Sprint Retrospective
