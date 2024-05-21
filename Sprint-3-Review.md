@@ -16,7 +16,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 
 ### Iteración 1 - Sprint 1
 
-#### HU01: Consultar catálogo de álbumes
+### HU01: Consultar catálogo de álbumes
 
 **Descripción:** Como usuario, quiero ver una lista de álbumes para explorar música nueva.
 
@@ -29,7 +29,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Adapter:** `AlbumViewAdapter` gestiona la visualización de cada álbum en la lista, incluyendo la funcionalidad de filtrado.
 - **ViewModel:** `AlbumViewModel` gestiona la lógica de negocio y la comunicación entre la vista y el repositorio.
 
-#### HU02: Consultar la información detallada de un álbum
+### HU02: Consultar la información detallada de un álbum
 
 **Descripción:** Como usuario, quiero ver los detalles de un álbum específico para conocer más sobre él.
 
@@ -41,7 +41,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 
 ### Iteración 2 - Sprint 2
 
-#### HU03: Consultar el listado de artistas
+### HU03: Consultar el listado de artistas
 
 **Descripción:** Como usuario, quiero ver una lista de intérpretes para descubrir nuevos artistas.
 
@@ -54,7 +54,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Adapter:** `PerformerViewAdapter` gestiona la visualización de cada intérprete en la lista, incluyendo la funcionalidad de filtrado.
 - **ViewModel:** `PerformerViewModel` gestiona la lógica de negocio y la comunicación entre la vista y el repositorio.
 
-#### HU04: Consultar la información detallada de un artista
+### HU04: Consultar la información detallada de un artista
 
 **Descripción:** Como usuario, quiero ver los detalles de un intérprete específico para conocer más sobre él.
 
@@ -64,7 +64,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Vista:** Se creó `PerformerDetailActivity` que muestra los detalles completos del intérprete, utilizando `Glide` para cargar imágenes.
 - **ViewModel:** `PerformerViewModel` maneja la carga y observación de los datos de un intérprete específico.
 
-#### HU07: Gestionar Menú
+### HU07: Gestionar Menú
 
 **Descripción:** Como usuario, quiero un menú de navegación intuitivo para acceder fácilmente a las diferentes secciones de la aplicación.
 
@@ -76,7 +76,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 
 ### Iteración 3 - Sprint 3
 
-#### HU05: Consultar listado de coleccionistas
+### HU05: Consultar listado de coleccionistas
 
 **Descripción:** Como usuario, quiero ver una lista de coleccionistas para saber quiénes son.
 
@@ -89,7 +89,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Adapter:** `CollectorViewAdapter` gestiona la visualización de cada coleccionista en la lista, incluyendo la funcionalidad de filtrado.
 - **ViewModel:** `CollectorViewModel` gestiona la lógica de negocio y la comunicación entre la vista y el repositorio.
 
-#### HU06: Consultar la información detallada de coleccionista
+### HU06: Consultar la información detallada de coleccionista
 
 **Descripción:** Como usuario, quiero ver los detalles de un coleccionista específico para conocer más sobre él.
 
@@ -99,7 +99,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Vista:** Se creó `CollectorDetailActivity` que muestra los detalles completos del coleccionista.
 - **ViewModel:** `CollectorViewModel` maneja la carga y observación de los datos de un coleccionista específico.
 
-#### HU08: Crear Coleccionista
+### HU08: Crear Coleccionista
 
 **Descripción:** Como administrador, quiero crear nuevos coleccionistas para mantener actualizada la base de datos.
 
@@ -109,6 +109,9 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **ViewModel:** `CollectorViewModel` maneja la lógica de negocio para la creación de nuevos coleccionistas y la comunicación con el repositorio.
 - **Repositorio:** `CollectorRepositoryImpl` incluye el método `save` para almacenar nuevos coleccionistas en la base de datos a través de la API externa.
 - **Servicio Adaptador:** `CollectorServiceAdapter` se utiliza para realizar solicitudes POST a la API externa para guardar nuevos coleccionistas.
+
+
+## Sustentación de las 8 Historias de Usuarios Implementadas 
 
 * [**Video de Sustentación de Historia de Usuarios Implementadas**]()
 
