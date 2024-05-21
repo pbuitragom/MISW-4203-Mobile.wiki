@@ -1,8 +1,5 @@
 # Reporte del Uso de Hilos/Co-rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 - Iteración 3
 
-
-# Reporte del Uso de Hilos/Co-rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 - Iteración 3
-
 ## Tabla de Contenidos
 
 - [Introducción](#introducción)
