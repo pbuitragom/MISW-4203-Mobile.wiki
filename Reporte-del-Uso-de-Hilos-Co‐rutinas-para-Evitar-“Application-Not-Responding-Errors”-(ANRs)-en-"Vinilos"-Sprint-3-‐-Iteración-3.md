@@ -58,15 +58,16 @@ if (response.status == HttpStatusCode.OK) {
 ```
 
 
-###2. AlbumRepositoryImpl.kt
+### 2. AlbumRepositoryImpl.kt
 * Original:
 
 * Uso de MutableLiveData para almacenar y emitir datos.
 Métodos getAlbum y getAlbums que utilizan Gson para parsear respuestas JSON.
-Actualizado:
 
-* Uso del constructor liveData(Dispatchers.IO) para manejar datos de forma asincrónica.
-Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
+* Actualizado:
+
+   * Uso del constructor liveData(Dispatchers.IO) para manejar datos de forma asincrónica.
+   * Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
 
 * Fragmentos de Código Cambiados:
 ```kotlin
@@ -91,7 +92,7 @@ override fun getAlbum(albumId: Int): LiveData<Album?> = liveData(Dispatchers.IO)
   * Métodos getPerformers, createPerformer, getPerformer que aceptan Response.Listener y Response.ErrorListener.
 
 
-*Actualizado:
+* Actualizado:
 
   * Reemplazo de Volley con Ktor.
   * Métodos suspendidos usando withContext(Dispatchers.IO) para operaciones de red.
