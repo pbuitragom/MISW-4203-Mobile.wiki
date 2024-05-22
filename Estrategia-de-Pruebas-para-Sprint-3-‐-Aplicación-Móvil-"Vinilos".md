@@ -83,23 +83,17 @@ El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de
 
 Esta distribución de esfuerzo se diseñó siguiendo el modelo de la pirámide invertida, priorizando las pruebas más fundamentales y de mayor impacto en la calidad de la aplicación.
 
-### 2.6. Reporte de Experiencia y de Resultados de las Pruebas Sprint 2
+### 2.6. Reporte de Experiencia y de Resultados de las Pruebas Sprint 3
 
 #### Pruebas Espresso en Vinilos App:
-Durante el Sprint 2 de la aplicación "Vinilos", se implementaron nuevas funcionalidades relacionadas con la gestión de performers. A continuación, se detallan los resultados de las pruebas Espresso realizadas en la aplicación:
+Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcionalidades relacionadas con la gestión de coleccionistas y performers. A continuación, se detallan los resultados de las pruebas Espresso realizadas en la aplicación:
 
-#### Pruebas en `PerformerActivityTest`:
-- **Prueba de Visibilidad del Listado de Performers:** Verificar que el listado de performers se muestre correctamente en la pantalla.
-- **Prueba de Orden Alfabético de Performers:** Comprobar que los performers se ordenen alfabéticamente por nombre.
-- **Prueba de Búsqueda de Performers por Nombre:** Realizar una búsqueda por el nombre de un performer y verificar que el performer buscado aparezca en los resultados.
-- **Prueba de Detalle de Performer:** Seleccionar un performer para ver su detalle y comprobar que se cargue correctamente el nombre, imagen y descripción del performer.
-- **Prueba de Listado de Álbumes del Performer:** Navegar al listado de álbumes en los que ha participado el performer y verificar que se muestren los álbumes correctamente.
+#### Pruebas en `CollectorActivityTest`:
+- **Prueba de Visibilidad del Listado de Coleccionistas:** Verificar que el listado de coleccionistas se muestre correctamente en la pantalla.
+- **Prueba de Búsqueda de Coleccionistas por Nombre:** Realizar una búsqueda por el nombre de un coleccionista y verificar que el coleccionista buscado aparezca en los resultados.
+- **Prueba de Detalle de Coleccionista:** Seleccionar un coleccionista para ver su detalle y comprobar que se cargue correctamente el nombre, teléfono y correo electrónico del coleccionista.
+- **Prueba de Creación de Coleccionista:** Crear un nuevo coleccionista y verificar que aparezca en el listado.
 
-#### Pruebas en `PerformerDetailActivityTest`:
-- **Prueba de Visibilidad del Detalle del Performer:** Comprobar que el diseño del detalle del performer, incluido el toolbar, esté presente.
-- **Prueba de Visibilidad de la Imagen en Detalle del Performer:** Verificar que la imagen del performer sea visible en el detalle.
-- **Prueba de Visibilidad del Nombre en Detalle del Performer:** Asegurar que el nombre del performer esté visible en el detalle.
-- **Prueba de Visibilidad de la Descripción en Detalle del Performer:** Comprobar que la descripción del performer esté detallada y visible en el detalle.
 
 #### Evidencias de Pruebas Espresso:
 - Código Script/Casos de Pruebas
