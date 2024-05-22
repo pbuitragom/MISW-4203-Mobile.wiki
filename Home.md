@@ -195,7 +195,7 @@
        * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
        * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
      * **Estrategia de pruebas** 
-        * **Página de Wiki Estrategia de Pruebas**
+        * [**Página de Wiki Estrategia de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-3-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
          * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**]()
@@ -226,7 +226,7 @@
   -  [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
 - **Sprint 3**
   - Demostración Sprint 3 - Video
-  - [**Sprint 3 Review - Wiki**]()
+  - [**Sprint 3 Review - Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-Review)
   - Sprint 2 Review - Video Reunión**
 
 ### Sprint Retrospective
