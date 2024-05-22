@@ -198,15 +198,15 @@
         * [**Página de Wiki Estrategia de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Estrategia-de-Pruebas-para-Sprint-3-%E2%80%90-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
      * **Artefactos de pruebas**
        * **Analisis de desempeño**
-         * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**]()
+         * [**Reporte de Analisis de desempeño y Reporte de Perfilamiento de Aplicación - Android Profiler - Performance - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
          * [**Reporte de Microoptimizaciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Microoptimizaciones-para-la-Aplicaci%C3%B3n-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
          * [**Reporte de Uso hilos/Co-rutinas - ANRs**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
          * [**Reporte de Accesibilidad**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYo-zGGe2FBGrMLc9_wHUJcBb0nqkeSiO_MFLWJCC-6Cyw?e=IcRqn2)
        * **Scripts/Casos de prueba**
-         * **Código Script/Casos de Pruebas**
-         * **Video de Ejecución de Pruebas E2E**
+         * [**Código Script/Casos de Pruebas**]()
+         * [**Video de Ejecución de Pruebas E2E**]()
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 3** 
@@ -252,7 +252,7 @@
   - **Retrospectiva - Pagina Wiki**
   - [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
   - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
-  * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**
+  * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**]()
   * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**
   * **Video - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
 
