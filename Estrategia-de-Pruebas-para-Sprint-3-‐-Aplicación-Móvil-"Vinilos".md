@@ -7,7 +7,7 @@
 Vinilos Mobile App
 
 ### 1.2. Versión:
-v0.0.2
+v0.0.3
 
 ### 1.3. Descripción:
 La aplicación Vinilos ofrece una plataforma intuitiva que permite a los usuarios explorar y descubrir música a través de un catálogo de álbumes, artistas promoviendo una experiencia auditiva enriquecedora.
