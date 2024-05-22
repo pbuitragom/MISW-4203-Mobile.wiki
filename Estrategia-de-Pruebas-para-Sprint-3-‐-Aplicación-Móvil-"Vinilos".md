@@ -90,14 +90,40 @@ Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcion
 
 #### Pruebas en `CollectorActivityTest`:
 - **Prueba de Visibilidad del Listado de Coleccionistas:** Verificar que el listado de coleccionistas se muestre correctamente en la pantalla.
+- **Prueba de Orden Alfabético de Coleccionistas:** Comprobar que los coleccionistas se ordenen alfabéticamente por nombre.
 - **Prueba de Búsqueda de Coleccionistas por Nombre:** Realizar una búsqueda por el nombre de un coleccionista y verificar que el coleccionista buscado aparezca en los resultados.
-- **Prueba de Detalle de Coleccionista:** Seleccionar un coleccionista para ver su detalle y comprobar que se cargue correctamente el nombre, teléfono y correo electrónico del coleccionista.
-- **Prueba de Creación de Coleccionista:** Crear un nuevo coleccionista y verificar que aparezca en el listado.
+- **Prueba de Detalle de Coleccionista:** Seleccionar un coleccionista para ver su detalle y comprobar que se cargue correctamente el nombre, imagen y descripción del coleccionista.
+
+#### Pruebas en `CollectorDetailActivityTest`:
+- **Prueba de Visibilidad del Detalle del Coleccionista:** Comprobar que el diseño del detalle del coleccionista, incluido el toolbar, esté presente.
+- **Prueba de Visibilidad de la Imagen en Detalle del Coleccionista:** Verificar que la imagen del coleccionista sea visible en el detalle.
+- **Prueba de Visibilidad del Nombre en Detalle del Coleccionista:** Asegurar que el nombre del coleccionista esté visible en el detalle.
+- **Prueba de Visibilidad de la Descripción en Detalle del Coleccionista:** Comprobar que la descripción del coleccionista esté detallada y visible en el detalle.
+
+#### Pruebas en `CreateCollectorActivityTest`:
+- **Prueba de Visibilidad de la Pantalla de Creación de Coleccionista:** Comprobar que el formulario de creación de coleccionista se muestre correctamente.
+- **Prueba de Validación de Campos:** Verificar que todos los campos del formulario de creación de coleccionista sean obligatorios.
+- **Prueba de Creación de Coleccionista:** Navegar a la pantalla de creación de coleccionista, llenar el formulario y verificar que el nuevo coleccionista sea creado correctamente.
 
 
 #### Evidencias de Pruebas Espresso:
 - Código Script/Casos de Pruebas
 - Video de Ejecución de Pruebas E2E
+
+### Pruebas de Accesibilidad:
+Se realizaron pruebas de accesibilidad utilizando la herramienta AXE para asegurar que la aplicación sea accesible para usuarios con discapacidades. Las pruebas incluyeron la verificación de:
+
+- **Compatibilidad con lectores de pantalla:** Asegurando que todos los elementos interactivos sean accesibles mediante lectores de pantalla.
+- **Contraste de color:** Verificación del contraste de color en todos los elementos de la UI para garantizar la legibilidad.
+- **Navegación mediante teclado:** Asegurando que todas las funciones sean accesibles mediante navegación por teclado.
+- **Etiquetas y roles accesibles:** Verificación de que todos los elementos de la UI tengan etiquetas y roles apropiados para la accesibilidad.
+
+Evidencias de Pruebas de Accesibilidad:
+- Reportes generados por la herramienta AXE.
+- Capturas de pantalla de las pruebas de accesibilidad.
+- Videos de ejecución de pruebas de accesibilidad.
+
+Las mejoras realizadas y las estrategias de pruebas implementadas han permitido asegurar que la aplicación "Vinilos" no solo cumpla con los requisitos funcionales, sino que también proporcione una experiencia accesible y de alta calidad a todos los usuarios.
 
 #### Gestión de Defectos:
 Se utiliza un enfoque para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub: [Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
