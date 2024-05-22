@@ -250,7 +250,7 @@
   * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
 - **Sprint 3**
   - **Retrospectiva - Pagina Wiki**
-  - **Retrospective Sprint 3 - MIRO**(https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
+  - [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
   - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
   * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**
   * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**
