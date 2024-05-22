@@ -170,7 +170,7 @@
        * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
        * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
 
--  **Descripción de la iteración 3 - Sprint 3** 
+-  [**Descripción de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-%E2%80%90-MVP-%E2%80%90-Performance-y-Micro-optimizaciones,-Mejoras-de-Accesibilidad-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  **Entregables de la iteración 3 - Sprint 3** 
    * **Archivo APK listo para instalar**
@@ -210,7 +210,7 @@
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 3** 
-     * **Retrospective Sprint 3 - MIRO**]()
+     * **Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
      * **Video - Reunión Retrospective Sprint 3 "Vinilos"**
 
 ## Seguimiento y Control
@@ -250,7 +250,7 @@
   * [**Video - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
 - **Sprint 3**
   - **Retrospectiva - Pagina Wiki**
-  - **Retrospective Sprint 3 - MIRO**
+  - **Retrospective Sprint 3 - MIRO**(https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
   - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
   * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**
   * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**
