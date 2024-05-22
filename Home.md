@@ -184,7 +184,7 @@
    * **Historias de Usuario implementadas**
        * [**Release Sprint 3**]()
        * [**Código de la app con las historias de usuario de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main)  
-       * **Sprint 3 Review - Documento**
+       * [**Sprint 3 Review - Documento**]( https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-Review)
        * **Sprint 3 Review - Video Reunión**
        * **Video - Demostración Sprint 3**
      * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-3-%E2%80%90-Vinilos)
