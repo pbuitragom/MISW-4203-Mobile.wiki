@@ -56,6 +56,8 @@ Las pruebas de accesibilidad realizadas durante el Sprint 3 arrojaron los siguie
 - **TalkBack:** La navegación y la descripción del contenido mediante TalkBack fueron fluidas y precisas, mejorando significativamente la experiencia para usuarios con discapacidades visuales.
 - **Accessibility Scanner:** Identificamos y corregimos varias oportunidades de mejora, como la falta de descripciones de contenido en algunos elementos y problemas menores de contraste de colores.
 - **Pruebas Automatizadas:** Las pruebas automatizadas validaron consistentemente las mejoras de accesibilidad implementadas, asegurando que la aplicación cumpliera con los estándares de accesibilidad en cada iteración de desarrollo.
+- **Firebase Test Lab:** Las pruebas en Firebase Test Lab aseguraron una cobertura amplia en diferentes dispositivos y escenarios, identificando y corrigiendo problemas específicos de accesibilidad en diversos contextos de uso.
+
 
 ## Conclusión
 
