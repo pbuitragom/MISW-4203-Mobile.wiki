@@ -1,7 +1,5 @@
 # Informe Final de Análisis de Desempeño - Sprint 3 - Iteración 3 en Vinilos
 
-# Informe Final de Análisis de Desempeño - Sprint 3 - Iteración 3 en Vinilos
-
 ## Tabla de Contenidos
 - [Introducción](#introducción)
 - [Estrategia de Análisis de Desempeño](#estrategia-de-análisis-de-desempeño)
