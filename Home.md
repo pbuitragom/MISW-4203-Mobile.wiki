@@ -253,7 +253,7 @@
   - [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
   - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
   * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**]()
-  * **Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**
+  * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   * **Video - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
 
 ### Reuniones de Equipo 
