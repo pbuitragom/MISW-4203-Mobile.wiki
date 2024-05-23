@@ -4,11 +4,14 @@
 
 Retrospectiva del Sprint 3 - Proyecto Vinilos
 
-## Participantes
-- Integrante 1
-- Integrante 2
-- Integrante 3
-- Integrante 4
+
+## Enlaces a Herramientas Retrospective - Sprint 3 
+
+* [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=49790242990)
+* [**Video - Reunión Retrospective Sprint 3 "Vinilos"**]()
+* ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/a0c1bec3-e42d-4711-9c6b-6e8f0d0ed5f4)
+
+Durante el Sprint 2 del Proyecto Vinilos, el equipo llevó a cabo una retrospectiva para analizar el progreso y determinar áreas de mejora. Por consiguiente, presentamos las observaciones y acciones derivadas de esta sesión, con un enfoque en la implementación de prácticas ágiles efectivas.
 
 ## Qué salió bien
 
@@ -65,18 +68,16 @@ Retrospectiva del Sprint 3 - Proyecto Vinilos
 
 1. **Organización Semanal de la Iteración**
    - **Acción**: Continuar con la planificación semanal detallada, gestionando reuniones de planificación los lunes y asignación de tareas, con revisiones de progreso intermedias.
-   - **Responsable**: Scrum Master
-   - **Herramientas**: JIRA, Trello, Asana
-   - **Plazo**: Inmediato
+
 
 2. **Distribución de Actividades Basada en los Skills de los Miembros del Equipo**
    - **Acción**: Gestionar las habilidades del equipo, asignando tareas según las competencias de cada miembro.
-   - **Responsable**: Líder Técnico
-   - **Herramientas**: Google Sheets, Excel, Miro
-   - **Plazo**: Próxima iteración, con revisiones mensuales.
+
 
 3. **Socialización de lo Desarrollado para que el Equipo se Retroalimente**
    - **Acción**: Organizar sesiones semanales de retroalimentación donde el equipo comparte los avances de sus desarrollos. Estas sesiones permiten recibir feedback constructivo y ajustar las estrategias en tiempo real, fomentando una mejora continua y colaborativa.
-   - **Responsable**: Scrum Master
-   - **Herramientas**: Slack, Microsoft Teams, Zoom
-   - **Plazo**: Inmediato
+
+
+## Conclusiones
+
+La experiencia del Sprint 3 fue gratificante, ya que permitió mejorar significativamente nuestra organización semanal, fortalecer la comunicación y colaboración del equipo, y optimizar la distribución de actividades basadas en las habilidades de cada miembro. Implementamos sesiones semanales de retroalimentación que fomentaron una mejora continua y colaborativa, permitiéndonos resolver problemas rápidamente y mantener un flujo de trabajo eficiente. Estas acciones aseguraron que las actividades planificadas se completaran dentro del plazo, mejorando la calidad del código y el rendimiento de la aplicación.
