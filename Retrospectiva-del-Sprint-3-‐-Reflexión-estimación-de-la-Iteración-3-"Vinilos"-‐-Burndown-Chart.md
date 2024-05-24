@@ -1,8 +1,55 @@
 # Retrospectiva del Sprint 3 ‐ Reflexión estimación de la Iteración 3 "Vinilos" ‐ Burndown Chart
 
 
+# Burndown Chart
 
-Retrospectiva del Sprint 3 - Proyecto Vinilos
+
+* ![Burndown Chart Sprint 3](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/07939c7a-2bd7-425a-8087-ac5c3f77a3e3)
+)
+
+
+## Análisis del Burndown Chart
+
+* **Burn Down Chart - Herramienta en MIRO - Iteración 3 - Reporte actualizado a las actividades realizadas**
+  * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
+  * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
+  * ![**Burn Down Chart - Imagen en MIRO - Iteración 3 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/c8a70374-630b-46e6-b3ef-6bcb18c75bc4)
+  * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=36830218703)
+
+  * **Burn Down Chart - Herramienta Para las estimación de las iteraciones**
+    * [**Burn Down Chart - Herramienta  propuesta Para las estimación de las iteraciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart#workspaces/my-team-workspace-66303ff0dc50f7000f2b833c/reports/milestones)
+
+## Análisis del Burndown Chart
+
+Durante la Iteración 3, que se desarrolló del 13 al 26 de mayo de 2024, nuestro equipo se centró en cumplir con los 13 puntos de historia planeados, transversalmente desarrollar actividades de microoptimizaciones, gestión de pruebas, mejoras en el desempeño y la accesibilidad de la aplicación. El Burndown Chart muestra nuestra progresión y destaca el trabajo completado en comparación con lo estimado. En la gráfica, se presentan dos líneas clave:
+
+- **Línea Ideal (gris)**: Representa la disminución planificada y uniforme del trabajo a lo largo del tiempo.
+- **Línea Real (azul)**: Muestra la cantidad real de trabajo restante día a día.
+
+### Análisis de la Ejecución
+
+- **Inicio del Sprint**: Comenzamos la iteración con un total de 13 puntos de historia, en línea con nuestra planificación.
+- **Primera Semana (13-19 de mayo)**: Durante esta semana, logramos una reducción significativa en los primeros días, completando aproximadamente la mitad del trabajo planeado. Esto se refleja en la caída brusca de la línea azul desde el punto inicial de 13 hasta 5 puntos restantes.
+- **Segunda Semana (20-26 de mayo)**: En la segunda semana, mantuvimos un progreso constante. Aunque hubo períodos de actividad lenta alrededor del 21 y 22 de mayo por las tareas transversales de gestión de desempeño de la aplicación, finalmente completamos todos los puntos de historia el 23 de mayo, y logrando dar cierre a las otras actividades transversales de forma satisfactoria.
+
+### Evaluación de la Estimación
+
+La comparación entre la línea ideal y la línea real sugiere que nuestra estimación inicial fue precisa. Sin embargo, observamos algunas variaciones:
+
+- **Alta Productividad**: La mayor parte del trabajo se completó en los primeros días, lo cual puede indicar que nos enfocamos en tareas prioritarias o de alta complejidad al inicio del Sprint, posteriormente se centro en mejoras de la aplicación como desempeño, accesibilidad entre otras.
+- **Estabilidad Posterior**: A pesar de los días con menor reducción en la cantidad de trabajo restante, la tendencia general se mantuvo hacia la finalización antes de la fecha límite.
+
+### Reflexión
+
+Nuestro equipo demostró un excelente manejo de la capacidad y un fuerte compromiso con las entregas planificadas. La capacidad para completar el trabajo lo que refleja una buena organización y una rápida adaptación a cualquier impedimento que surgió.
+
+En resumen, hemos demostrado una fuerte capacidad para cumplir con los objetivos del Sprint, y la Iteración 3 puede considerarse un éxito tanto en planificación como en ejecución.
+
+Posterior al análisis del Burndown Chart, concluimos que nuestro equipo está bien alineado con las mejores prácticas de agilismo. La entrega puntual y la finalización anticipada de los puntos de historia reflejan un alto nivel de eficiencia y coordinación dentro del equipo.
+
+
+
+# Retrospectiva del Sprint 3 - Proyecto Vinilos
 
 
 ## Enlaces a Herramientas Retrospective - Sprint 3 
