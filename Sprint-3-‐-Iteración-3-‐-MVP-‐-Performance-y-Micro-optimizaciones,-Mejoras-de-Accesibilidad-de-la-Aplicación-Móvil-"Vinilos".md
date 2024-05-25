@@ -71,8 +71,7 @@ Para mantener el rendimiento de la aplicación y mejorar la experiencia del usua
 
 ### Pruebas de Desempeño
 
-- **Firebase Test Lab:** Evaluar la estabilidad de la aplicación en diferentes dispositivos.
-- **Monkey Test Android:** Realizar pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
+- **Firebase Test Lab:** Evaluar la estabilidad de la aplicación en diferentes dispositivos. Adicionalmente, realizar pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
 
 ### Reporte de Accesibilidad con Firebase
 
