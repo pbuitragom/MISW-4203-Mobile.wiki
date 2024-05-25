@@ -36,10 +36,7 @@ A continuación, se presenta un resumen detallado de los cambios realizados en l
 **Fragmentos de Código Cambiados:**
 
 ```kotlin
-// Original
-// Código usando una librería tradicional (ej. Volley)
 
-// Actualizado
 import android.content.Context
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.android.Android
