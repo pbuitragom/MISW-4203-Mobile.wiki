@@ -10,7 +10,7 @@ Vinilos Mobile App
 v0.0.3
 
 ### 1.3. Descripción:
-La aplicación Vinilos ofrece una plataforma intuitiva que permite a los usuarios explorar y descubrir música a través de un catálogo de álbumes, artistas promoviendo una experiencia auditiva enriquecedora.
+La aplicación Vinilos ofrece una plataforma intuitiva que permite a los usuarios explorar y descubrir música a través de un catálogo de álbumes, artistas y  coleccionistas promoviendo una experiencia auditiva enriquecedora.
 
 ### 1.4. Funcionalidades Core:
 - Exploración de un catálogo de álbumes completo.
@@ -19,23 +19,26 @@ La aplicación Vinilos ofrece una plataforma intuitiva que permite a los usuario
 - Consulta el listado de artistas.
 - Consulta la información detallada de un artista.
 - Gestión de menú.
+- Consultar el listad de artista.
+- Consulta la información detallada de un coleccionista. 
+- Crea un coleccionista. 
 
 ### 1.5. Diagramas de Arquitectura:
-- Diseño arquitectónico
-- Diseño de UX/UI
-- Prototipo digital - Wireframe navegable
-- Modelo de Navegación
-- Diagramas de Clases
-- Diagrama de Componentes
-- Diagrama de Paquetes
+* [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-3-%E2%80%90-Vinilos)
+  * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+    * [**Prototipo digital - Wireframe navegable**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
+    * [**Modelo de Navegación**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Modelo-de-Navegaci%C3%B3n)
+    * [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/7113d2ae-9206-406b-8d7f-2d9675f83a9b)
+    * [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/e5578b0b-647f-411d-97ad-986565e10c0c)
+    * [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/d5cb3fdd-e180-40f5-b726-61b20fe8308b)
 
 ## 2. Contexto de la Estrategia de Pruebas
 
 ### 2.1. Objetivos:
-Garantizar la fiabilidad y la usabilidad de la aplicación, asegurando que las funcionalidades core cumplen con las expectativas del usuario y los requisitos de negocio. Asegurar que las nuevas funcionalidades implementadas en el Sprint 2 funcionen correctamente y sean fáciles de usar.
+Garantizar la fiabilidad y la usabilidad de la aplicación, asegurando que las funcionalidades core cumplen con las expectativas del usuario y los requisitos de negocio. Asegurar que las nuevas funcionalidades implementadas en el Sprint 3 funcionen correctamente y sean fáciles de usar. Adicionalmente implementar pruebas y mejoras en la accesibilidad. 
 
 ### 2.2. Duración de la Iteración de Pruebas:
-2 semanas, alineados con la duración del Sprint 2 del proyecto.
+2 semanas, alineados con la duración del Sprint 3 del proyecto.
 
 ### 2.3. Presupuesto de Pruebas:
 | Recurso                    | Total de horas | Costo Por Hora (USD) | Costo Total (USD) |
@@ -48,7 +51,7 @@ Garantizar la fiabilidad y la usabilidad de la aplicación, asegurando que las f
 | **Total**                  | 48             |                      | $4,160            |
 
 #### 2.3.1. Recursos Humanos:
-El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de Pruebas, un Automatizador de Pruebas y un miembro del Equipo de Pruebas, todos dedicando 12 horas a lo largo de las dos semanas del sprint.
+El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de Pruebas, un Automatizador de Pruebas y un miembro del Equipo de Pruebas, todos dedicando 12 horas a lo largo de las dos semanas del sprint 3.
 
 #### 2.3.2. Recursos Computacionales:
 - **Dispositivos Android Físicos:** Varios dispositivos con diferentes versiones del sistema operativo Android 14.
@@ -61,12 +64,12 @@ El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de
 |------------|--------------------------------------|-----------------------------|-------------------------------------------------------------------------------------------------------|
 | Sistema    | Pruebas Unitarias                    | JUnit                       | Validar la lógica y funcionalidad de los componentes del código de manera aislada.                     |
 | Sistema    | Pruebas de Interfaz de Usuario UI    | Espresso                    | Automatizar la interacción con la interfaz de la aplicación.                                           |
-| Sistema    | Funcional y Pruebas Manuales         | Pruebas Manuales de Reconocimiento | Realizar pruebas exploratorias para identificar comportamientos inesperados.                   |
-| Sistema    | Pruebas de Reconocimiento Automatizadas | Firebase Test/Lab           | Realizar pruebas aleatorias y exhaustivas.                                                             |
+| Sistema    | Funcional y Pruebas Manuales         | Pruebas Manuales exploratorias | Realizar pruebas exploratorias para identificar comportamientos inesperados.                   |
+| Sistema    | Pruebas de Reconocimiento Automatizadas | Pruebas de Reconocimiento| Realizar pruebas aleatorias y exhaustivas.                                                             |
 | Integración| Pruebas de API y en servidor         | Postman                     | Evaluar la correcta integración y respuesta de las APIs.                                               |
 | Sistema    | e2e                                  | Espresso (pruebas automatizadas) | Asegurar que las implementaciones recientes no introduzcan fallos en funcionalidades previamente verificadas. |
 | Sistema    | Análisis de calidad                  | Análisis Estático de Código | Desarrollar y ejecutar pruebas de extremo a extremo y de integración de datos.                         |
-| Sistema    | Pruebas de Accesibilidad             | AXE                         | Asegurar que la aplicación sea accesible para usuarios con discapacidades.                            |
+| Sistema    | Pruebas de Accesibilidad             | Firebase                         | Asegurar que la aplicación sea accesible para usuarios con discapacidades.                            |
 
 ### 2.5. Distribución de Esfuerzo:
 | Actividad                         | Esfuerzo (%) |
@@ -107,8 +110,8 @@ Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcion
 
 
 #### Evidencias de Pruebas Espresso:
-- Código Script/Casos de Pruebas
-- Video de Ejecución de Pruebas E2E
+* [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
+* [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
 ### Pruebas de Accesibilidad:
 Se realizaron pruebas de accesibilidad utilizando la herramienta AXE para asegurar que la aplicación sea accesible para usuarios con discapacidades. Las pruebas incluyeron la verificación de:
@@ -118,12 +121,26 @@ Se realizaron pruebas de accesibilidad utilizando la herramienta AXE para asegur
 - **Navegación mediante teclado:** Asegurando que todas las funciones sean accesibles mediante navegación por teclado.
 - **Etiquetas y roles accesibles:** Verificación de que todos los elementos de la UI tengan etiquetas y roles apropiados para la accesibilidad.
 
-Evidencias de Pruebas de Accesibilidad:
-- Reportes generados por la herramienta AXE.
-- Capturas de pantalla de las pruebas de accesibilidad.
-- Videos de ejecución de pruebas de accesibilidad.
-
 Las mejoras realizadas y las estrategias de pruebas implementadas han permitido asegurar que la aplicación "Vinilos" no solo cumpla con los requisitos funcionales, sino que también proporcione una experiencia accesible y de alta calidad a todos los usuarios.
+
+
+Análisis de Desempeño en Actividades de Collector
+Resultados Generales
+El análisis de la actividad CollectorActivity reveló un uso inicial elevado de CPU al cargar más de 10,000 registros, pero optimizamos el desarrollo, reduciendo significativamente el uso de la CPU. No se encontraron marcos inestables, lo que garantiza un desplazamiento fluido en la interfaz de usuario. El hilo principal pasó la mayor parte del tiempo en estado "Sleeping" (85.24%), indicando una espera por operaciones de entrada/salida y optimización del uso de CPU.
+
+En CollectorDetailActivity, observamos un alto uso inicial de CPU al cargar detalles de coleccionistas, pero la actividad gestionó eficientemente la carga de datos. Los hilos mostraron un buen manejo de entrada/salida, pasando la mayor parte del tiempo en estado "Runnable" (56.95%) y "Sleeping" (24.36%). En CollectorCreateActivity, aunque inicialmente la CPU mostró un uso elevado por la creación de datos, la actividad no causó problemas visibles de rendimiento, optimizando el tiempo del hilo en estado "Sleeping" (66.12%).
+
+Pruebas en Firebase Test Lab
+* General:
+* Nombre de la Prueba: Prueba Robo
+* Resultado General: Correcta, con 0 errores y 9 pruebas correctas en 9 dispositivos.
+* Dispositivos probados:
+  * Pixel 5: Uso de CPU variable con picos regulares entre 5% y 10%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
+  * AQUOS sense2 SH-01L: Uso de CPU variable con picos regulares entre 5% y 15%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
+  * Galaxy A03s: Uso de CPU variable con picos regulares entre 5% y 15%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
+
+* Las actividades manejan eficientemente la carga y creación de datos, sin causar problemas significativos de rendimiento visibles al usuario. La mayoría del tiempo del hilo está en estado de "Sleeping", lo que sugiere un buen manejo de entrada/salida y optimización del uso de CPU. Es importante seguir monitoreando el rendimiento en diferentes escenarios para asegurar un desempeño consistente.
+
 
 #### Gestión de Defectos:
 Se utiliza un enfoque para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub: [Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
