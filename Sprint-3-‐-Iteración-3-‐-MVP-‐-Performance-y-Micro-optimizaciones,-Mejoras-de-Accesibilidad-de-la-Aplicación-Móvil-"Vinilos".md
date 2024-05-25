@@ -5,18 +5,18 @@
 
 En el Sprint 3, nuestro equipo de desarrollo se centrará en la implementación de tres historias de usuario críticas para mejorar la funcionalidad y la experiencia del usuario en la aplicación móvil Vinilos. Los objetivos específicos de este sprint son:
 
-1. **Consultar listado de coleccionistas (HU05)**
+1. **Consultar listado de coleccionistas [(HU05)](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05)**
    - Como usuario, quiero ver una lista de coleccionistas para saber quiénes son.
 
-2. **Consultar la información detallada de coleccionista (HU06)**
+2. **Consultar la información detallada de coleccionista [(HU06)](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06)**
    - Como usuario, quiero ver los detalles de un coleccionista específico para conocer más sobre él.
 
-3. **Crear coleccionista (HU08)**
+3. **Crear coleccionista [(HU08)](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08)**
    - Como administrador, quiero crear nuevos coleccionistas para mantener actualizada la base de datos.
 
 ## Descripción de las Tareas
 
-### HU05: Consultar listado de coleccionistas
+### [HU05](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU05): Consultar listado de coleccionistas
 
 **Implementación:**
 
@@ -27,7 +27,7 @@ En el Sprint 3, nuestro equipo de desarrollo se centrará en la implementación 
 - **Adapter:** Implementar `CollectorViewAdapter` para gestionar la visualización de cada coleccionista en la lista, incluyendo la funcionalidad de filtrado.
 - **ViewModel:** Gestionar la lógica de negocio y la comunicación entre la vista y el repositorio mediante `CollectorViewModel`.
 
-### HU06: Consultar la información detallada de coleccionista
+### [HU06](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU06): Consultar la información detallada de coleccionista
 
 **Implementación:**
 
@@ -35,7 +35,7 @@ En el Sprint 3, nuestro equipo de desarrollo se centrará en la implementación 
 - **Vista:** Crear `CollectorDetailActivity` que muestre los detalles completos del coleccionista.
 - **ViewModel:** Manejar la carga y observación de los datos de un coleccionista específico mediante `CollectorViewModel`.
 
-### HU08: Crear coleccionista
+### [HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08): Crear coleccionista
 
 **Implementación:**
 
