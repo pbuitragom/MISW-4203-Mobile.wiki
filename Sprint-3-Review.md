@@ -113,7 +113,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 
 ## Sustentación de las 8 Historias de Usuarios Implementadas 
 
-* [**Video de Sustentación de Historia de Usuarios Implementadas**]()
+* [Sustencación 8 Historias Implementadas](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ec_nILzY_a9Hm1EX6Sova-EBq0WDFNlwNrHbI0JmgqYZsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=aGJUdJ)
 
 ## Informe de Microoptimizaciones y Análisis de Desempeño
 
