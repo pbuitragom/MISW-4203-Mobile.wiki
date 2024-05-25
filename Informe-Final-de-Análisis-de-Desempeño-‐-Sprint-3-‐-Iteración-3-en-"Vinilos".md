@@ -53,145 +53,310 @@ Se implementaron las siguientes soluciones de caché:
 
 ## Resultados del Análisis
 
-### Optimización de Recursos
+### Análisis General Coleccionistas
+Se realizó un análisis de la actividad `collector.view.CollectorActivity` para identificar el uso de la CPU al cargar coleccionistas. Inicialmente, se observó un uso elevado de la CPU debido a la carga de más de 10,000 registros desde el endpoint. Se ha utilizado la experiencia anterior de análisis en `album.view.AlbumActivity`s para mejorar y optimizar el desarrollo, reduciendo significativamente el uso de la CPU en esta actividad.
 
-#### Análisis General Albums
-Se realizó un análisis de la actividad `album.view.AlbumActivity` para identificar el uso de la CPU al cargar álbumes. Inicialmente, se observó un uso elevado de la CPU debido a la carga de más de 10,000 registros desde el endpoint.
+![alt text](image.png)
 
-- **Uso de CPU Inicial:** La CPU mostraba picos elevados durante la carga masiva de datos.
-- **Después de la Implementación del Caché:** La CPU ahora trabaja a un nivel significativamente más bajo, cerca del 50%, gracias a la reutilización de datos cacheados.
+1. **Uso de CPU:**
+   - La gráfica en la parte superior muestra la utilización de la CPU a lo largo del tiempo. Los picos elevados indican momentos de alta actividad del procesador. Esto sugiere que hay periodos donde se están realizando tareas intensivas en cuanto a procesamiento.
 
-![Uso de CPU - Albums](image-url)
+2. **Interacción:**
+   - Se está monitoreando la actividad específica `collector.view.CollectorActivity`.
 
-### Impacto en la UI
+3. **Marcos Inestables (Janky Frames):**
+   - No hay marcos inestables marcados, lo cual es positivo y sugiere que la animación o desplazamiento es fluido. Esto indica que la actividad no está causando problemas visibles en el rendimiento del interfaz de usuario.
 
-#### Mejora en la Fluidez de la UI
-La reducción en los marcos inestables (janky frames) sugiere una experiencia de usuario más suave y rápida.
+4. **Hilos (Threads):**
+   - Se muestran múltiples hilos, con un enfoque particular en `niandes.vinilos`, que es el hilo encargado del manejo de la información obtenida desde el request.
+   - El hilo `RenderThread` también se está monitoreando, para validar cómo se está cargando esta información en la vista.
 
-![Fluidez de la UI](image-url)
+**Estados del Hilo (Thread States):**
 
-#### Análisis General Detalle Album
-Se analizó la actividad `album.view.AlbumDetailActivity` para identificar el uso de la CPU al cargar el detalle del álbum, especialmente con imágenes de gran tamaño.
+- **Sleeping (Durmiendo):** 85.24% del tiempo (78.44 ms).
+- **Running (Ejecutándose):** 11.87% del tiempo (10.92 ms).
+- **Runnable (Ejecutable):** 2.89% del tiempo (2.66 ms).
 
-- **Uso de CPU Inicial:** Picos significativos en el uso de la CPU, alcanzando el 77.9%.
-- **Optimización Post-Implementación:** Reducción del uso de CPU y mejora en la fluidez de la interfaz.
+Como se puede observar, el hilo pasa la mayor parte del tiempo en estado de "Sleeping" (durmiendo), lo que puede indicar que el sistema está esperando por operaciones de entrada/salida (I/O) o que hay una optimización en el uso del CPU al no estar constantemente activo.
 
-![Uso de CPU - Detalle Album](image-url)
+### Análisis General de Detalle Coleccionista:
 
-### Reducción de ANRs
+![alt text](image-1.png)
 
-#### Análisis General Performer
-Se realizó un análisis de la actividad `performer.view.PerformerActivity` durante la carga del detalle del performer.
+**Actividad Analizada:**
+`collector.view.CollectorDetailActivity`
 
-- **Uso de CPU Inicial:** Picos significativos en el uso de la CPU, alcanzando el 80.4%.
-- **Optimización Post-Implementación:** Mover tareas pesadas a hilos de fondo mejoró significativamente la capacidad de respuesta de la aplicación.
+**Resumen del Análisis:**
 
-![Uso de CPU - Performer](image-url)
+1. **Uso de CPU:**
+   - La gráfica en la parte superior muestra la utilización de la CPU a lo largo del tiempo. Los picos elevados indican momentos de alta actividad del procesador. Esto sugiere que hay periodos donde se están realizando tareas intensivas en cuanto a procesamiento.
+   - Se realizó un análisis de la actividad `collector.view.CollectorDetailActivity` para identificar el uso de la CPU al cargar detalles de coleccionistas. Inicialmente, se observó un uso elevado de la CPU debido a la carga de datos detallados desde el endpoint.
 
-#### Análisis General Detalle Performer
-Se analizó la actividad `performer.view.PerformerDetailActivity` para identificar el uso de la CPU durante la carga del detalle del performer.
+2. **Interacción:**
+   - Se está monitoreando la actividad específica `collector.view.CollectorDetailActivity`.
 
-- **Uso de CPU Inicial:** Picos significativos en el uso de la CPU, alcanzando el 91.7%.
-- **Optimización Post-Implementación:** Reducción de tiempos de inicio y carga de la UI mediante optimización de `activityOnCreate` y `performLaunchActivity`.
+3. **Marcos Inestables (Janky Frames):**
+   - No hay marcos inestables marcados, lo cual es positivo y sugiere que la animación o desplazamiento es fluido. Esto indica que la actividad no está causando problemas visibles en el rendimiento del interfaz de usuario.
 
-![Uso de CPU - Detalle Performer](image-url)
+4. **Hilos (Threads):**
+   - Se muestran múltiples hilos, con un enfoque particular en `niandes.vinilos`, que es el hilo encargado del manejo de la información obtenida desde el request.
+   - El hilo `RenderThread` también se está monitoreando, para validar cómo se está cargando esta información en la vista.
 
-#### Análisis General Detalle Collector
-Se realizó un análisis de la actividad `collector.view.CollectorDetailActivity` para identificar el uso de la CPU durante la carga del detalle del collector. Se tuvieron en cuenta múltiples imágenes y datos detallados del collector con peso significativo.
+**Estados del Hilo (Thread States):**
 
-- **Uso de CPU Inicial:** La imagen muestra un pico significativo en el uso de la CPU, alcanzando el 89.2% en el punto marcado a los 5.011 segundos.
-- **Optimización Post-Implementación:** La CPU ahora trabaja a un nivel significativamente más bajo, cerca del 50%, gracias a la reutilización de datos cacheados y la optimización en el procesamiento de imágenes.
+- **Runnable (Ejecutable):** 56.95% del tiempo (77.86 ms).
+- **Sleeping (Durmiendo):** 24.36% del tiempo (33.93 ms).
+- **Running (Ejecutándose):** 17.44% del tiempo (23.85 ms).
+- **Waiting (Esperando):** 1.26% del tiempo (1.72 ms).
 
-![Uso de CPU - Detalle Collector](image-url)
+Como se puede observar, el hilo pasa la mayor parte del tiempo en estado de "Runnable" (ejecutable), lo que indica que está listo para ser ejecutado por la CPU pero está esperando su turno, y en estado de "Sleeping" (durmiendo), lo que puede indicar que el sistema está esperando por operaciones de entrada/salida (I/O) o que hay una optimización en el uso del CPU al no estar constantemente activo.
 
-### Análisis de la Aplicación usando Firebase Test Lab
+**Eventos de Ejecución más Largos (Top 10):**
 
-#### Resumen de Resultados de la Prueba
+- Los eventos más largos en términos de duración total y de CPU son operaciones relacionadas con la creación y manipulación de vistas (e.g., `activity`, `perform`, `traversal`), lo cual es común en actividades que manejan un `RecyclerView` o similar.
+
+
+El análisis sugiere que la actividad `collector.view.CollectorDetailActivity` maneja eficientemente la carga de datos sin causar problemas significativos de rendimiento visibles al usuario. La mayoría del tiempo del hilo está en estado de "Runnable" y "Sleeping", lo que puede indicar un buen manejo de la entrada/salida y una optimización general en el uso de la CPU. Sin embargo, es importante seguir monitoreando estos valores en diferentes escenarios de uso para asegurar un rendimiento consistente.
+
+### Análisis General de CollectorCreateActivity:
+
+**Actividad Analizada:**
+`collector.view.CollectorCreateActivity`
+
+![alt text](image-2.png)
+
+**Resumen del Análisis:**
+
+1. **Uso de CPU:**
+   - La gráfica en la parte superior muestra la utilización de la CPU a lo largo del tiempo. Los picos elevados indican momentos de alta actividad del procesador. Esto sugiere que hay periodos donde se están realizando tareas intensivas en cuanto a procesamiento.
+   - Se realizó un análisis de la actividad `collector.view.CollectorCreateActivity` para identificar el uso de la CPU al crear coleccionistas. Inicialmente, se observó un uso elevado de la CPU debido a las operaciones de creación y manipulación de datos.
+
+2. **Interacción:**
+   - Se está monitoreando la actividad específica `collector.view.CollectorCreateActivity`.
+
+3. **Marcos Inestables (Janky Frames):**
+   - No hay marcos inestables marcados, lo cual es positivo y sugiere que la animación o desplazamiento es fluido. Esto indica que la actividad no está causando problemas visibles en el rendimiento del interfaz de usuario.
+
+4. **Hilos (Threads):**
+   - Se muestran múltiples hilos, con un enfoque particular en `niandes.vinilos`, que es el hilo encargado del manejo de la información obtenida desde el request.
+   - El hilo `RenderThread` también se está monitoreando, para validar cómo se está cargando esta información en la vista.
+
+**Estados del Hilo (Thread States):**
+
+- **Sleeping (Durmiendo):** 66.12% del tiempo (19.77 s).
+- **No thread (Sin hilo):** 14.61% del tiempo (4.37 s).
+- **Runnable (Ejecutable):** 1.49% del tiempo (417.04 ms).
+- **Running (Ejecutándose):** 0.92% del tiempo (274.9 ms).
+- **Waiting (Esperando):** 0.07% del tiempo (20.54 ms).
+
+Como se puede observar, el hilo pasa la mayor parte del tiempo en estado de "Sleeping" (durmiendo), lo que puede indicar que el sistema está esperando por operaciones de entrada/salida (I/O) o que hay una optimización en el uso del CPU al no estar constantemente activo.
+
+**Eventos de Ejecución más Largos (Top 10):**
+
+- Los eventos más largos en términos de duración total y de CPU son operaciones relacionadas con la creación y manipulación de vistas (e.g., `activity`, `perform`, `traversal`), lo cual es común en actividades que manejan un `RecyclerView` o similar.
+
+El análisis sugiere que la actividad `collector.view.CollectorCreateActivity` maneja eficientemente la creación de datos sin causar problemas significativos de rendimiento visibles al usuario. La mayoría del tiempo del hilo está en estado de "Sleeping", lo que puede indicar un buen manejo de la entrada/salida y una optimización general en el uso de la CPU. Sin embargo, es importante seguir monitoreando estos valores en diferentes escenarios de uso para asegurar un rendimiento consistente.
+
+### Análisis de la aplicación haciendo uso de Test Lab Firebase
+
+![alt text](image-3.png)
+
+**Resumen de Resultados de la Prueba**
 - **Nombre de la Prueba:** Prueba Robo
-- **Fecha y Hora:** 12/5/24, 5:23 p.m.
+- **Fecha y Hora:** 25/5/24, 3:47 a.m.
 - **Resultado General:** Correcta
 - **Errores:** 0
 - **Pruebas Correctas:** 9
 - **Total de Dispositivos:** 9
 
-#### Detalles de los Dispositivos
-- **Galaxy Note9:** Nivel de API 29, Configuración Regional: Inglés (Estados Unidos)
-- **Galaxy Z Fold4:** Nivel de API 33, Configuración Regional: Inglés (Estados Unidos)
-- **AQUOS sense2 SH-01L:** Nivel de API 28, Configuración Regional: Inglés (Estados Unidos)
-- **Galaxy Tab A (2016):** Nivel de API 27, Configuración Regional: Inglés (Estados Unidos)
-- **F-01L:** Nivel de API 27, Configuración Regional: Inglés (Estados Unidos)
-- **Pixel 5:** Nivel de API 30, Configuración Regional: Inglés (Estados Unidos)
-- **Pixel 7:** Nivel de API 33, Configuración Regional: Inglés (Estados Unidos)
-- **Nokia 1:** Nivel de API 27, Configuración Regional: Inglés (Estados Unidos)
-- **Galaxy A03s:** Nivel de API 33, Configuración Regional: Inglés (Estados Unidos)
+**Detalles de los Dispositivos**
 
-#### Pruebas sobre API 27
-- **Dispositivos probados con API 27:**
-  - **Galaxy Tab A (2016):** Configuración Regional: Inglés (Estados Unidos), Duración de Rastreo: 1 min 12 s, Acciones Realizadas: 36, Actividades Exploradas: 2, Pantallas Exploradas: 8
-  - **F-01L**
-  - **Nokia 1**
+- **Pixel 5**
+  - **Nivel de API:** 30
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-![Resultados de las Pruebas de Firebase Test Lab sobre API 27](image-url)
+- **F-01L**
+  - **Nivel de API:** 27
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-#### Pruebas sobre API 28
-- **Dispositivos probados con API 28:**
-  - **AQUOS sense2 SH-01L:** Configuración Regional: Inglés (Estados Unidos), Duración de Rastreo: 1 min 32 s, Acciones Realizadas: 42, Actividades Exploradas: 3, Pantallas Exploradas: 11
+- **AQUOS sense2 SH-01L**
+  - **Nivel de API:** 28
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-![Resultados de las Pruebas de Firebase Test Lab sobre API 28](image-url)
+- **Galaxy Note9**
+  - **Nivel de API:** 29
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-#### Pruebas sobre API 33
-- **Dispositivos probados con API 33:**
-  - **Galaxy Z Fold4:** Configuración Regional: Inglés (Estados Unidos), Duración de Rastreo: 1 min 5 s, Acciones Realizadas: 63, Actividades Exploradas: 4, Pantallas Exploradas: 15
+- **Galaxy Tab A (2016)**
+  - **Nivel de API:** 27
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-![Resultados de las Pruebas de Firebase Test Lab sobre API 33](image-url)
+- **Galaxy A03s**
+  - **Nivel de API:** 33
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-## Accesibilidad
+- **Pixel 7**
+  - **Nivel de API:** 33
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-### Pruebas de Accesibilidad con Firebase
-Para mejorar la accesibilidad de la aplicación, realizamos pruebas exhaustivas utilizando Firebase Test Lab y otras herramientas específicas.
+- **Galaxy Z Fold4**
+  - **Nivel de API:** 33
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-#### Herramientas Utilizadas
-- **TalkBack:** Utilizamos TalkBack, la herramienta nativa de Android, para evaluar cómo los usuarios con discapacidades visuales interactúan con la aplicación.
-- **Accessibility Scanner:** Instalamos y ejecutamos Accessibility Scanner para identificar oportunidades de mejora en la accesibilidad de la aplicación.
-- **Pruebas Automatizadas de Accesibilidad:** Implementamos pruebas automatizadas usando la librería Accessibility Testing Framework for Android para validar los cambios de accesibilidad de manera continua.
-- **Firebase Test Lab:** Utilizamos Firebase Test Lab para realizar pruebas de accesibilidad en diferentes dispositivos y escenarios, asegurando una cobertura amplia y detallada.
+- **Nokia 1**
+  - **Nivel de API:** 27
+  - **Configuración Regional:** Inglés (Estados Unidos)
 
-#### Resultados
-- **TalkBack:** La navegación y la descripción del contenido mediante TalkBack fueron fluidas y precisas, mejorando significativamente la experiencia para usuarios con discapacidades visuales.
-- **Accessibility Scanner:** Identificamos y corregimos varias oportunidades de mejora, como la falta de descripciones de contenido en algunos elementos y problemas menores de contraste de colores.
-- **Pruebas Automatizadas:** Las pruebas automatizadas validaron consistentemente las mejoras de accesibilidad implementadas, asegurando que la aplicación cumpliera con los estándares de accesibilidad en cada iteración de desarrollo.
-- **Firebase Test Lab:** Las pruebas en Firebase Test Lab aseguraron una cobertura amplia en diferentes dispositivos y escenarios, identificando y corrigiendo problemas específicos de accesibilidad en diversos contextos de uso.
 
-### Pruebas de Reconocimiento
-Además de las pruebas mencionadas, se llevaron a cabo pruebas de reconocimiento para asegurar que la aplicación cumpla con los estándares de accesibilidad y sea fácil de usar para todos los usuarios.
+# Pruebas sobre API 30
 
-#### Tipos de Pruebas Realizadas
-1. **Pruebas de Lectores de Pantalla:**
-   - **Descripción de Contenido:** Verificamos que todos los elementos de la interfaz de usuario tuvieran descripciones de contenido adecuadas utilizando el atributo `android:contentDescription`.
-   - **Navegación Táctil:** Aseguramos que la navegación táctil fuera coherente y que todos los componentes interactivos fueran fácilmente localizables y usables mediante TalkBack.
+![alt text](image-4.png)
 
-2. **Pruebas de Texto a Voz y Voz a Texto:**
-   - **Implementación de Text to Speech (TTS):** Probamos la funcionalidad TTS en varias secciones de la aplicación para garantizar que el contenido textual pudiera ser leído en voz alta correctamente.
-   - **Reconocimiento de Voz:** Verificamos que los comandos de voz y la conversión de voz a texto funcionaran de manera eficiente, permitiendo a los usuarios interactuar con la aplicación sin necesidad de utilizar el teclado.
+Resultados de las Pruebas de Firebase Test Lab sobre API 30
 
-3. **Pruebas de Contraste de Colores:**
-   - **Evaluación de Contraste:** Revisamos todos los elementos visuales para asegurarnos de que los colores cumplieran con los estándares de contraste recomendados para usuarios con daltonismo y otras deficiencias visuales.
+### Dispositivos probados con API 30:
 
-4. **Pruebas de Tamaño de Interfaz:**
-   - **Tamaño Mínimo de Componentes:** Verificamos que todos los componentes interactivos tuvieran un tamaño mínimo de 48 dp por 48 dp, según las recomendaciones para la exploración táctil.
+**Pixel 5**
+- **Configuración Regional:** Inglés (Estados Unidos)
+- **Duración de Rastreo:** 5 min 8 s
+- **Acciones Realizadas:** 209
+- **Actividades Exploradas:** 7
+- **Pantallas Exploradas:** 31
 
-## Conclusiones
+## Detalles de la Prueba Robo en Pixel 5
 
-- **Reducción del Uso de CPU mediante Caché:** La implementación de un mecanismo de caché para manejar las cargas de datos masivas resultó en una reducción significativa del uso de la CPU. Anteriormente, los picos de CPU alcanzaban casi el 80% durante las operaciones intensivas, mientras que después de la implementación, la CPU se estabilizó alrededor del 50%, mejorando la eficiencia del procesamiento de datos.
-- **Mejora en la Fluidez de la Interfaz de Usuario:** La utilización de técnicas de caché y optimización de hilos resultó en una notable disminución de los marcos inestables (janky frames). Esto sugiere que la experiencia de usuario ha mejorado significativamente, con una interfaz más fluida y tiempos de respuesta más rápidos, especialmente durante la navegación y el scroll en listas de gran tamaño.
-- **Optimización de la Gestión de Memoria:** La optimización de la gestión de memoria, particularmente mediante el uso de librerías como Glide para la carga de imágenes, permitió una reducción en el uso de memoria. Esto se traduce en una disminución del riesgo de errores de memoria insuficiente (Out of Memory) y un mejor rendimiento general de la aplicación.
-- **Reducción de Errores ANR:** La implementación de co-rutinas y la optimización de la gestión de hilos han sido críticas para reducir los errores "Application Not Responding" (ANR). Al mover tareas intensivas fuera del hilo principal, se ha mejorado la capacidad de respuesta de la aplicación, reduciendo significativamente los ANR.
-- **Estabilidad del Uso de Recursos de Red:** Las pruebas de rendimiento mostraron que la frecuencia de red recibida y enviada se ha estabilizado, con picos controlados en momentos clave. Esto indica una mejor gestión de las operaciones de red, lo que puede contribuir a una experiencia de usuario más suave y eficiente.
-- **Eficiencia en la Carga de Datos:** La utilización de Room para el almacenamiento local ha mejorado la eficiencia en la carga de datos, reduciendo la dependencia de llamadas constantes a la API. Esto no solo mejora el rendimiento, sino que también reduce la carga en el servidor backend, contribuyendo a una mayor escalabilidad.
-- **Consistencia en Diferentes Configuraciones de Dispositivos:** Las pruebas realizadas en diversos dispositivos y niveles de API (27 a 33) mostraron que la aplicación mantiene un rendimiento consistente. Esto demuestra la robustez de las optimizaciones implementadas, garantizando un buen funcionamiento en una amplia gama de dispositivos y versiones de Android.
-- **Impacto Positivo de Firebase Test Lab:** El uso de Firebase Test Lab para pruebas remotas permitió identificar y corregir problemas específicos en dispositivos reales, mejorando la cobertura de pruebas y asegurando que la aplicación funcione de manera óptima en diferentes entornos de usuario.
-- **Mejora en el Tiempo de Respuesta de la UI:** Las optimizaciones en la carga y procesamiento de datos han resultado en una notable mejora en el tiempo de respuesta de la interfaz de usuario. Esto es particularmente evidente en actividades que anteriormente mostraban retrasos significativos debido a la carga intensiva de datos.
-- **Adopción de Mejores Prácticas en Ingeniería de Software:** El informe destaca la importancia de adoptar mejores prácticas en ingeniería de software, como la implementación de co-rutinas, caché eficiente y el uso de herramientas de profiling. Estas prácticas no solo mejoran el rendimiento, sino que también aseguran una mayor sostenibilidad y escalabilidad de la aplicación a largo plazo.
+- **Duración de Rastreo:** 5 min
+- **Estadísticas de Rastreo:**
+  - **Acciones Realizadas:** 209
+  - **Actividades Exploradas:** 7
+  - **Pantallas Exploradas:** 31
+
+### Gráfico de Rastreo (Fracción):
+- **Inicio:** START_SCREEN
+- **Actividades Visitadas:**
+  - CollectorActivity-4
+  - CollectorActivity-6
+  - CollectorDetailActivity-10
+  - CollectorDetailActivity-11
+  - CreateCollectorActivity-10
+  - CreateCollectorActivity-11
+- **Acciones Realizadas:**
+  - LONG_CLICK en More options
+  - ELEMENT_CLICK en Search
+  - ELEMENT_CLICK en Clear query
+  - ELEMENT_INPUT en Search src_text
+  - ELEMENT_CLICK en ListMenuItemView[0]
+  - ELEMENT_INPUT en id/editTextEmail
+  - ELEMENT_INPUT en id/editTextPhone
+  - ELEMENT_CLICK en Save
+  - BACK en CreateCollectorActivity
+
+### Análisis de Desempeño en Pixel 5
+
+![alt text](image-7.png)
+
+**CPU (Porcentaje):**
+
+- **Promedio de Uso:** Variable, con picos regulares entre 5% y 10%, y algunos picos más altos alcanzando cerca del 15%.
+- **Estabilidad:** Fluctuaciones regulares durante la duración de la prueba, indicando una actividad constante de la aplicación.
+
+**Memoria (KiB):**
+
+- **Inicio:** Aproximadamente 50 KiB.
+- **Incremento:** Subida gradual hasta cerca de 200 KiB.
+- **Estabilidad:** Posterior a un pequeño incremento, la memoria se mantiene estable con un pequeño decremento hacia el final de la prueba.
+- **Reducción:** Al finalizar la prueba, la memoria retorna a un valor cercano al inicial.
+
+**Red (Bytes/s):**
+
+- **Frecuencia de Red Recibida:** Picos notables alrededor de los 30 segundos, con varias transmisiones pequeñas durante la prueba.
+- **Frecuencia de Red Enviada:** Generalmente baja, con actividad mínima a lo largo de la prueba.
+
+### Análisis de Desempeño en AQUOS sense2 SH-01L
+
+![alt text](image-8.png)
+
+**CPU (Porcentaje):**
+
+- **Promedio de Uso:** Variable, con picos regulares entre 5% y 15%, y algunos picos más altos alcanzando cerca del 20%.
+- **Estabilidad:** Fluctuaciones regulares durante la duración de la prueba, indicando una actividad constante de la aplicación.
+
+**Memoria (KiB):**
+
+- **Inicio:** Aproximadamente 50 KiB.
+- **Incremento:** Subida gradual hasta cerca de 200 KiB.
+- **Estabilidad:** Posterior a un pequeño incremento, la memoria se mantiene estable con un pequeño decremento hacia el final de la prueba.
+- **Reducción:** Al finalizar la prueba, la memoria retorna a un valor cercano al inicial.
+
+**Red (Bytes/s):**
+
+- **Frecuencia de Red Recibida:** Picos notables alrededor de los 30 segundos, con varias transmisiones pequeñas durante la prueba.
+- **Frecuencia de Red Enviada:** Generalmente baja, con actividad mínima a lo largo de la prueba.
+
+
+# Pruebas sobre API 33
+
+![alt text](image-6.png)
+
+Resultados de las Pruebas de Firebase Test Lab sobre API 33
+
+### Dispositivos probados con API 33:
+
+**Galaxy A03s**
+- **Configuración Regional:** Inglés (Estados Unidos)
+- **Duración de Rastreo:** 5 min 11 s
+- **Acciones Realizadas:** 147
+- **Actividades Exploradas:** 7
+- **Pantallas Exploradas:** 32
+
+## Detalles de la Prueba Robo en Galaxy A03s
+
+- **Duración de Rastreo:** 5 min 1 s
+- **Estadísticas de Rastreo:**
+  - **Acciones Realizadas:** 147
+  - **Actividades Exploradas:** 7
+  - **Pantallas Exploradas:** 32
+
+### Gráfico de Rastreo(Fracción):
+- **Inicio:** START_SCREEN
+- **Actividades Visitadas:**
+  - CollectorActivity-4
+  - CollectorActivity-6
+  - CollectorDetailActivity-10
+  - CollectorDetailActivity-11
+  - CreateCollectorActivity-10
+  - CreateCollectorActivity-11
+- **Acciones Realizadas:**
+  - LONG_CLICK en More options
+  - ELEMENT_CLICK en Search
+  - ELEMENT_CLICK en Clear query
+  - ELEMENT_INPUT en Search src_text
+  - ELEMENT_CLICK en ListMenuItemView[0]
+  - ELEMENT_INPUT en id/editTextEmail
+  - ELEMENT_INPUT en id/editTextPhone
+  - ELEMENT_CLICK en Save
+  - BACK en CreateCollectorActivity
+
+### Análisis de Desempeño en Galaxy A03s
+
+![alt text](image-9.png)
+
+**CPU (Porcentaje):**
+
+- **Promedio de Uso:** Variable, con picos regulares entre 5% y 15%, y algunos picos más altos alcanzando cerca del 20%.
+- **Estabilidad:** Fluctuaciones regulares durante la duración de la prueba, indicando una actividad constante de la aplicación.
+
+**Memoria (KiB):**
+
+- **Inicio:** Aproximadamente 50 KiB.
+- **Incremento:** Subida gradual hasta cerca de 200 KiB.
+- **Estabilidad:** Posterior a un pequeño incremento, la memoria se mantiene estable con un pequeño decremento hacia el final de la prueba.
+- **Reducción:** Al finalizar la prueba, la memoria retorna a un valor cercano al inicial.
+
+**Red (Bytes/s):**
+
+- **Frecuencia de Red Recibida:** Picos notables alrededor de los 30 segundos, con varias transmisiones pequeñas durante la prueba.
+- **Frecuencia de Red Enviada:** Generalmente baja, con actividad mínima a lo largo de la prueba.
 
 ## Referencias
 1. [Tutorial de Profiling](https://thesoftwaredesignlab.github.io/SE4MACodelabs/android-profiling/index.html#0)
