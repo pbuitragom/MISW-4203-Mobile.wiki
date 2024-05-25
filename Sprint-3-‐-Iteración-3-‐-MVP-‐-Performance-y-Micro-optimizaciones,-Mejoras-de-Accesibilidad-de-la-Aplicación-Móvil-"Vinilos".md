@@ -73,7 +73,7 @@ Para mantener el rendimiento de la aplicación y mejorar la experiencia del usua
 
 - **Firebase Test Lab:** Evaluar la estabilidad de la aplicación en diferentes dispositivos. Adicionalmente, realizar pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
 
-### Reporte de Accesibilidad con Firebase
+### Accesibilidad con Firebase
 
 - **Accesibilidad:** Utilizar Firebase para generar un reporte de accesibilidad e implementar correcciones para asegurar que la aplicación sea accesible para todos los usuarios.
 
