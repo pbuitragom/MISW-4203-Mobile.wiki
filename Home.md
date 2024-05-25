@@ -173,7 +173,7 @@
 -  [**Descripción de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-%E2%80%90-MVP-%E2%80%90-Performance-y-Micro-optimizaciones,-Mejoras-de-Accesibilidad-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  **Entregables de la iteración 3 - Sprint 3** 
-   * [**Archivo APK listo para instalar**]()
+   * [**Archivo APK listo para instalar**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/download/v0.0.3/vinyls.zip)
    * **Enlace a Repositorio**
      * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
