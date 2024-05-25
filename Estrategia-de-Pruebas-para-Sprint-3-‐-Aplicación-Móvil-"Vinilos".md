@@ -124,13 +124,14 @@ Se realizaron pruebas de accesibilidad utilizando la herramienta AXE para asegur
 Las mejoras realizadas y las estrategias de pruebas implementadas han permitido asegurar que la aplicación "Vinilos" no solo cumpla con los requisitos funcionales, sino que también proporcione una experiencia accesible y de alta calidad a todos los usuarios.
 
 
-Análisis de Desempeño en Actividades de Collector
-Resultados Generales
+## Análisis de Desempeño en Actividades de Collector
+
+## Resultados Generales
 El análisis de la actividad CollectorActivity reveló un uso inicial elevado de CPU al cargar más de 10,000 registros, pero optimizamos el desarrollo, reduciendo significativamente el uso de la CPU. No se encontraron marcos inestables, lo que garantiza un desplazamiento fluido en la interfaz de usuario. El hilo principal pasó la mayor parte del tiempo en estado "Sleeping" (85.24%), indicando una espera por operaciones de entrada/salida y optimización del uso de CPU.
 
-En CollectorDetailActivity, observamos un alto uso inicial de CPU al cargar detalles de coleccionistas, pero la actividad gestionó eficientemente la carga de datos. Los hilos mostraron un buen manejo de entrada/salida, pasando la mayor parte del tiempo en estado "Runnable" (56.95%) y "Sleeping" (24.36%). En CollectorCreateActivity, aunque inicialmente la CPU mostró un uso elevado por la creación de datos, la actividad no causó problemas visibles de rendimiento, optimizando el tiempo del hilo en estado "Sleeping" (66.12%).
+#### En CollectorDetailActivity, observamos un alto uso inicial de CPU al cargar detalles de coleccionistas, pero la actividad gestionó eficientemente la carga de datos. Los hilos mostraron un buen manejo de entrada/salida, pasando la mayor parte del tiempo en estado "Runnable" (56.95%) y "Sleeping" (24.36%). En CollectorCreateActivity, aunque inicialmente la CPU mostró un uso elevado por la creación de datos, la actividad no causó problemas visibles de rendimiento, optimizando el tiempo del hilo en estado "Sleeping" (66.12%).
 
-Pruebas en Firebase Test Lab
+#### Pruebas en Firebase Test Lab
 * General:
 * Nombre de la Prueba: Prueba Robo
 * Resultado General: Correcta, con 0 errores y 9 pruebas correctas en 9 dispositivos.
