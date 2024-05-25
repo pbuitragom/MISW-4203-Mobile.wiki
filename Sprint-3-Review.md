@@ -133,7 +133,7 @@ Implementamos el patrón ViewHolder en nuestros adapters de RecyclerView. Esto m
 
 ### Profiling
 
-Siguiendo [este tutorial](https://developer.android.com/studio/profile), realizamos un perfilado exhaustivo de la aplicación. Identificamos problemas como consultas ineficientes en la base de datos y procesos que bloqueaban el hilo principal. Estos problemas fueron corregidos para mejorar el rendimiento general de la aplicación.
+Realizamos un perfilado exhaustivo de la aplicación. Identificamos problemas como consultas ineficientes en la base de datos y procesos que bloqueaban el hilo principal. Estos problemas fueron corregidos para mejorar el rendimiento general de la aplicación.
 
 * [**Reporte de Profiling**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
 
