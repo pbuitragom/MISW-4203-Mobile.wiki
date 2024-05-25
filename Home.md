@@ -205,8 +205,8 @@
        * **Inventario**
          * [**Inventario de Pruebas - Excel**](https://uniandes-my.sharepoint.com/:x:/g/personal/i_sinning_uniandes_edu_co/EYo-zGGe2FBGrMLc9_wHUJcBb0nqkeSiO_MFLWJCC-6Cyw?e=IcRqn2)
        * **Scripts/Casos de prueba**
-         * [**Código Script/Casos de Pruebas**]()
-         * [**Video de Ejecución de Pruebas E2E**]()
+         * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
+         * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
        * **Reportes de defectos**
          * [**Reportes de defectos**](https://github.com/pbuitragom/MISW-4203-Mobile/issues?q=is%3Aissue+is%3Aopen+label%3Abug+milestone%3A%22Entrega+Iteraci%C3%B3n+2%22)
    * **Retrospectiva Sprint 3** 
