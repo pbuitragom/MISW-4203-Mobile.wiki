@@ -146,8 +146,7 @@ Para evitar errores ANR, implementamos las siguientes técnicas:
 
 Realizamos pruebas de desempeño utilizando las siguientes herramientas:
 
-- **Firebase Test Lab:** Evaluamos la estabilidad de la aplicación en diferentes dispositivos, asegurando una experiencia de usuario consistente y sin fallos.
-- **Monkey Test Android:** Realizamos pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
+- **Firebase Test Lab:** Evaluamos la estabilidad de la aplicación en diferentes dispositivos, asegurando una experiencia de usuario consistente y sin fallos. Realizamos pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
 
 ### Reporte de Accesibilidad con Firebase
 
