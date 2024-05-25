@@ -9,8 +9,8 @@
 
 La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes clave que definen su lógica de negocio y gestión de datos. 
 
-* ![**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
-* [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0bfa1bc0-bd0f-4b8a-a891-83191d5fa3b9)
+* ![**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/7113d2ae-9206-406b-8d7f-2d9675f83a9b)
+* [**Diagramas de Clases**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/7113d2ae-9206-406b-8d7f-2d9675f83a9b)
 
 ## Clases Principales
 ### Clase Comment
@@ -79,6 +79,20 @@ La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes
   - `addAlbum(album: Album)`: Método para añadir un álbum a la colección.
   - `addComment(comment: Comment)`: Método para añadir un comentario en representación de un coleccionista.
 
+
+### Clase CreateCollector
+- **Atributos**:
+  - `viewModel: CollectorViewModel`
+  - `editTextName: EditText`
+  - `editTextTelephone: EditText`
+  - `editTextEmail: EditText`
+  - `buttonSave: Button`
+  - `viewAdapter: CollectorViewAdapter`
+- **Métodos**:
+  - `onCreate(savedInstanceState: Bundle?)`: void
+  - `initializeViewModel()`: void
+
+
 ### Clase Prize
 - **Atributos**:
   - `id`: int
@@ -88,6 +102,12 @@ La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes
 - **Métodos**:
   - `awardPrize(performer: Performer)`: Método para otorgar un premio a un artista.
 
+### Clase Menu (VinilosActivityBase)
+- **Métodos**:
+  - `showError(message: String)`: void
+  - `onCreateOptionsMenu(menu: Menu)`: Boolean
+  - `onOptionsItemSelected(item: MenuItem)`: Boolean
+
 ## Relaciones entre Clases
 
 - **Comment ↔ Album**: Un comentario está asociado directamente con un álbum.
@@ -95,6 +115,7 @@ La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes
 - **Collector_Album ↔ Album**: Esta relación vincula los álbumes con los coleccionistas que los han adquirido.
 - **Album ↔ Performer**: Un álbum está vinculado con el artista o banda que lo ha producido.
 - **Performer ↔ Prize**: Un artista o banda puede estar asociado con uno o más premios.
+- **CreateCollector ↔ Menu**: `CreateCollector` hereda de `Menu`.
 
 
 
@@ -102,18 +123,20 @@ La aplicación Vinilos se gestiona la arquitectura en torno a varios componentes
 
 La arquitectura de la aplicación Vinilos se organizó en varios componentes distribuidos en categorías que siguen el patrón Modelo-Vista-ViewModel (MVVM). A continuación, se detallan la estructura y las responsabilidades de cada componente:
 
-* ![**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
-* [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/283ba833-da26-4bdd-accd-d3fb5dc2ba28)
+* ![**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/e5578b0b-647f-411d-97ad-986565e10c0c)
+* [**Diagrama de Componentes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/e5578b0b-647f-411d-97ad-986565e10c0c)
 
 ## Vista (View)
 
 ### Actividades (Activities)
 - **AlbumActivity**: Presenta la lista de álbumes y gestiona las interacciones del usuario.
 - **CollectorActivity**: Muestra la información de coleccionistas y maneja las acciones relacionadas.
+  - **CreateCollectorActivity**: Actividad para crear un nuevo coleccionista.
 - **PerformerActivity**: Despliega los perfiles de los artistas permitiendo la navegación por sus detalles.
 - **TrackActivity**: Exhibe pistas de música con opciones para explorar detalles.
 - **PrizeActivity**: Visualiza los premios asociados a artistas o álbumes.
 - **CommentActivity**: Facilita la visualización y adición de comentarios a los álbumes.
+- **Menu**: Clase base para las actividades, proporcionando funcionalidades comunes como gestión de menús y manejo de errores.
 
 ### Adaptadores (Adapters)
 - **AlbumAdapter / CollectorAdapter / PerformerAdapter / TrackAdapter / PrizeAdapter / CommentAdapter**: Conectan los datos con la representación visual en la interfaz de usuario.
@@ -148,8 +171,9 @@ La arquitectura de la aplicación Vinilos se organizó en varios componentes dis
 La estructura de paquetes de la aplicación Vinilos sigue un enfoque modular basado en el patrón de diseño MVVM (Modelo-Vista-ViewModel). Cada paquete encapsula una parte específica de la funcionalidad de la aplicación y se detalla a continuación:
 
 
-* ![**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
-* [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/8d3dcda1-7410-4927-8c8b-5da25ec87612)
+* ![**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/d5cb3fdd-e180-40f5-b726-61b20fe8308b)
+* [**Diagrama de Paquetes**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/d5cb3fdd-e180-40f5-b726-61b20fe8308b)
+
 
 ## Paquete View
 Este paquete alberga todos los componentes relacionados con la interfaz de usuario de la aplicación.
@@ -158,10 +182,12 @@ Este paquete alberga todos los componentes relacionados con la interfaz de usuar
 Contiene las actividades (`Activities`) que representan las pantallas de la aplicación:
 - **AlbumActivity**: Interfaz para mostrar la colección de álbumes.
 - **CollectorActivity**: Pantalla para visualizar la información del coleccionista.
+  - **CreateCollectorActivity**: Actividad para crear un nuevo coleccionista.
 - **PerformerActivity**: Vista para los detalles del artista.
 - **TrackActivity**: Pantalla de detalles de las pistas de música.
 - **PrizeActivity**: Presenta los premios obtenidos.
 - **CommentActivity**: Para la visualización y gestión de comentarios.
+- **Menu**: Clase base que proporciona funcionalidades comunes para las actividades.
 
 ### Package Adapters
 Incluye los adaptadores (`Adapters`) que enlazan los datos a los componentes de UI como listas o recicladores:
