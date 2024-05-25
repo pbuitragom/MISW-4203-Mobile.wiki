@@ -65,7 +65,7 @@ El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de
 | Sistema    | Pruebas Unitarias                    | JUnit                       | Validar la lógica y funcionalidad de los componentes del código de manera aislada.                     |
 | Sistema    | Pruebas de Interfaz de Usuario UI    | Espresso                    | Automatizar la interacción con la interfaz de la aplicación.                                           |
 | Sistema    | Funcional y Pruebas Manuales         | Pruebas Manuales exploratorias | Realizar pruebas exploratorias para identificar comportamientos inesperados.                   |
-| Sistema    | Pruebas de Reconocimiento Automatizadas | Pruebas de Reconocimiento| Realizar pruebas aleatorias y exhaustivas.                                                             |
+| Sistema    | Pruebas de Reconocimiento Automatizadas | Pruebas de Reconocimiento con Firebase | Realizar pruebas aleatorias y exhaustivas.                                                             |
 | Integración| Pruebas de API y en servidor         | Postman                     | Evaluar la correcta integración y respuesta de las APIs.                                               |
 | Sistema    | e2e                                  | Espresso (pruebas automatizadas) | Asegurar que las implementaciones recientes no introduzcan fallos en funcionalidades previamente verificadas. |
 | Sistema    | Análisis de calidad                  | Análisis Estático de Código | Desarrollar y ejecutar pruebas de extremo a extremo y de integración de datos.                         |
@@ -89,41 +89,107 @@ Esta distribución de esfuerzo se diseñó siguiendo el modelo de la pirámide i
 ### 2.6. Reporte de Experiencia y de Resultados de las Pruebas Sprint 3
 
 #### Pruebas Espresso en Vinilos App:
-Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcionalidades relacionadas con la gestión de coleccionistas y performers. A continuación, se detallan los resultados de las pruebas Espresso realizadas en la aplicación:
+Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcionalidades relacionadas con la gestión de coleccionistas. A continuación, se detallan los resultados de las pruebas Espresso realizadas en la aplicación:
 
-#### Pruebas en `CollectorActivityTest`:
-- **Prueba de Visibilidad del Listado de Coleccionistas:** Verificar que el listado de coleccionistas se muestre correctamente en la pantalla.
-- **Prueba de Orden Alfabético de Coleccionistas:** Comprobar que los coleccionistas se ordenen alfabéticamente por nombre.
-- **Prueba de Búsqueda de Coleccionistas por Nombre:** Realizar una búsqueda por el nombre de un coleccionista y verificar que el coleccionista buscado aparezca en los resultados.
-- **Prueba de Detalle de Coleccionista:** Seleccionar un coleccionista para ver su detalle y comprobar que se cargue correctamente el nombre, imagen y descripción del coleccionista.
+### Pruebas en CollectorActivityTest
 
-#### Pruebas en `CollectorDetailActivityTest`:
-- **Prueba de Visibilidad del Detalle del Coleccionista:** Comprobar que el diseño del detalle del coleccionista, incluido el toolbar, esté presente.
-- **Prueba de Visibilidad de la Imagen en Detalle del Coleccionista:** Verificar que la imagen del coleccionista sea visible en el detalle.
-- **Prueba de Visibilidad del Nombre en Detalle del Coleccionista:** Asegurar que el nombre del coleccionista esté visible en el detalle.
-- **Prueba de Visibilidad de la Descripción en Detalle del Coleccionista:** Comprobar que la descripción del coleccionista esté detallada y visible en el detalle.
+1. **Prueba de Visibilidad del Toolbar**
+   - Verificamos que el toolbar se mostrara correctamente en la pantalla.
+   
+2. **Prueba de Visibilidad del Listado de Coleccionistas**
+   - Comprobamos que el listado de coleccionistas se mostrara correctamente en la pantalla.
+   
+3. **Prueba de Visibilidad del menú de Búsqueda**
+   - Verificamos que el menú de búsqueda estuviera visible.
+   
+4. **Prueba de Funcionalidad de Búsqueda**
+   - Realizamos una búsqueda por el nombre de un coleccionista y verificamos que el coleccionista buscado apareciera en los resultados.
+   
+5. **Prueba de Navegación al Detalle del Coleccionista**
+   - Seleccionamos un coleccionista para ver su detalle y comprobamos que se cargara correctamente el coleccionista.
 
-#### Pruebas en `CreateCollectorActivityTest`:
-- **Prueba de Visibilidad de la Pantalla de Creación de Coleccionista:** Comprobar que el formulario de creación de coleccionista se muestre correctamente.
-- **Prueba de Validación de Campos:** Verificar que todos los campos del formulario de creación de coleccionista sean obligatorios.
-- **Prueba de Creación de Coleccionista:** Navegar a la pantalla de creación de coleccionista, llenar el formulario y verificar que el nuevo coleccionista sea creado correctamente.
+### Pruebas en CollectorDetailActivityTest
 
+1. **Prueba de Visibilidad del Detalle del Coleccionista**
+   - Comprobamos que el diseño del detalle del coleccionista, incluido el toolbar, estuviera presente.
+   
+2. **Prueba de Visibilidad de la Imagen en Detalle del Coleccionista**
+   - Verificamos que la imagen del coleccionista fuera visible en el detalle.
+   
+3. **Prueba de Visibilidad del Email del Coleccionista**
+   - Aseguramos que el email del coleccionista estuviera visible en el detalle.
+   
+4. **Prueba de Visibilidad del Teléfono del Coleccionista**
+   - Comprobamos que el teléfono del coleccionista estuviera visible en el detalle.
 
-## Evidencias de Pruebas Espresso:
+### Pruebas en CreateCollectorActivityTest
+
+1. **Prueba de Visibilidad de la Pantalla de Creación de Coleccionista**
+   - Comprobamos que el formulario de creación de coleccionista se mostrara correctamente.
+   
+2. **Prueba de Ingreso del Nombre del Coleccionista**
+   - Verificamos que se pudiera ingresar el nombre del coleccionista correctamente.
+   
+3. **Prueba de Ingreso del Teléfono del Coleccionista**
+   - Verificamos que se pudiera ingresar el teléfono del coleccionista correctamente.
+   
+4. **Prueba de Ingreso del Email del Coleccionista**
+   - Verificamos que se pudiera ingresar el email del coleccionista correctamente.
+   
+5. **Prueba de Funcionalidad del Botón Guardar**
+   - Llenamos el formulario de creación de coleccionista y verificamos que se pudiera guardar correctamente.
+   
+6. **Prueba de Guardado y Búsqueda del Coleccionista por Nombre**
+   - Creamos un nuevo coleccionista y luego realizamos una búsqueda por su nombre para verificar que el coleccionista fuera creado y encontrado correctamente.
+
+### Pruebas en PerformerActivityTest
+
+1. **Prueba de Visibilidad del Título del Performer**
+   - Verificamos que el título del performer se mostrara correctamente en la pantalla.
+   
+2. **Prueba de Visibilidad de la Lista de Performers**
+   - Comprobamos que la lista de performers fuera visible en la pantalla.
+   
+3. **Prueba de Visibilidad de la Barra de Búsqueda**
+   - Verificamos que la barra de búsqueda estuviera visible y funcional.
+   
+4. **Prueba de Visibilidad de los Detalles del Performer en la Búsqueda**
+   - Realizamos una búsqueda por "Gustavo" y verificamos que se mostraran los detalles del performer, como la imagen y el título.
+
+### Pruebas en PerformerDetailActivityTest
+
+1. **Prueba de Visibilidad del Detalle del Performer**
+   - Verificamos que el detalle del performer, incluida la imagen y la descripción, fuera visible.
+   
+2. **Prueba de Visibilidad de la Imagen del Performer**
+   - Aseguramos que la imagen del performer fuera visible en el detalle.
+   
+3. **Prueba de Visibilidad de la Descripción del Performer**
+   - Comprobamos que la descripción del performer estuviera detallada y visible en el detalle.
+   
+4. **Prueba de Visibilidad de la Fecha de Nacimiento del Performer**
+   - Verificamos que la fecha de nacimiento del performer fuera visible.
+
+### Pruebas en AlbumViewModelTest
+
+1. **Prueba de Carga Correcta de Álbumes**
+   - Observamos los datos de álbumes en el ViewModel y verificamos que se notificara correctamente a los observadores sobre la carga de datos.
+
+Las pruebas realizadas durante el Sprint 3 en la aplicación Vinilos permitieron verificar la correcta implementación y visibilidad de las nuevas funcionalidades relacionadas con la gestión de coleccionistas. Las pruebas de visibilidad y funcionalidad garantizaron que los componentes principales estuvieran presentes y operativos, proporcionando una base sólida para futuras mejoras y desarrollos en la aplicación. 
+
+## Evidencias de Pruebas Espresso ‐ Sprint 3:
 * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
 * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
 
-## Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs)
+## Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs) ‐ Sprint 3
 * [**Reporte del Uso de Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
-## Accesibilidad
+## Accesibilidad ‐ Sprint 3
 * [**Reporte de Accesibilidad en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
 ## Análisis de Desempeño ‐ Sprint 3
 * [**Informe Final de Análisis de Desempeño ‐ Sprint 3 ‐ Iteración 3 en "Vinilos"**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
-
-
 
 
 ### Gestión de Defectos:
