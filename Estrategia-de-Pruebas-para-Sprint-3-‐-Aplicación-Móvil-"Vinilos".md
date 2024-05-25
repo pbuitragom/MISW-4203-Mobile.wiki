@@ -109,19 +109,22 @@ Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcion
 - **Prueba de Creación de Coleccionista:** Navegar a la pantalla de creación de coleccionista, llenar el formulario y verificar que el nuevo coleccionista sea creado correctamente.
 
 
-#### Evidencias de Pruebas Espresso:
+## Evidencias de Pruebas Espresso:
 * [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
 * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
-### Pruebas de Accesibilidad:
+
+## Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs)
+* [**Reporte del Uso de Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+
+## Accesibilidad
 * [**Reporte de Accesibilidad en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
 ## Análisis de Desempeño ‐ Sprint 3
 * [**Informe Final de Análisis de Desempeño ‐ Sprint 3 ‐ Iteración 3 en "Vinilos"**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
 
-## Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs)
-* [**Reporte del Uso de Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
 
-#### Gestión de Defectos:
+
+### Gestión de Defectos:
 Se utiliza un enfoque para la gestión de defectos, con un proceso de seguimiento y resolución de issues documentado en el repositorio de GitHub: [Repositorio de Issues](https://github.com/pbuitragom/MISW-4203-Mobile/issues)
