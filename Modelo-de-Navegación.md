@@ -39,10 +39,10 @@ Se incorpora un menú global que permite la navegación eficiente entre las dive
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/1183aa64-becf-4fc2-93b4-9942562f901f)
 
 
-- **Crear Álbum ([HU10](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07))**: Permite a coleccionistas añadir nuevos álbumes al catálogo con la opción de incluir información detallada y cargar imágenes.
+- **Crear Álbum ([HU10](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU10))**: Permite a coleccionistas añadir nuevos álbumes al catálogo con la opción de incluir información detallada y cargar imágenes.
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0ce4716a-36fb-492d-82fd-2aa29a7c7caa)
 
-- **Comentar en Álbum ([HU11](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Habilita a los coleccionistas para comentar sobre álbumes y compartir opiniones.
+- **Comentar en Álbum ([HU11](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU11))**: Habilita a los coleccionistas para comentar sobre álbumes y compartir opiniones.
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/1ab67952-6096-47c6-9d5a-fc476efc98cd)
 
 Consulta el siguiente enlace para ver el funcionamiento del [**Diseño UX/UI - ENLACE FIGMA**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160) 
