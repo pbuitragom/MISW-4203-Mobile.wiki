@@ -19,7 +19,7 @@ Este informe documenta el uso de hilos y co-rutinas en la `CollectorActivity` de
 
 ### Resumen de Cambios Realizados en los Archivos
 
-A continuación, se presenta un resumen detallado de los cambios realizados en los archivos clave, comparando los fragmentos de código originales con los actualizados para cada archivo.
+A continuación, se presenta un resumen detallado de los cambios realizados en los archivos clave. Durante la revisión, se determinó que no se encontraron más optimizaciones posibles, debido a que los features implementados no contenían estructuras de datos complejas ni elementos gráficos como imágenes que pudieran beneficiarse de optimizaciones adicionales. Todos los componentes ya estaban en su forma más eficiente en términos de rendimiento y uso de recursos.
 
 ### 1. CollectorServiceAdapter.kt
 
