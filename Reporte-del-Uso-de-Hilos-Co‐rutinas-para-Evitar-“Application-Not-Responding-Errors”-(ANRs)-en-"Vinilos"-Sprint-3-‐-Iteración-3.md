@@ -1,21 +1,19 @@
-# Reporte del Uso de Hilos/Co-rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 - Iteración 3
+
+# Reporte del Uso de Hilos/Co-rutinas en la `CollectorActivity` para Evitar ANRs
 
 ## Tabla de Contenidos
-
 - [Introducción](#introducción)
 - [Estrategia de Uso de Hilos/Co-rutinas](#estrategia-de-uso-de-hilosco-rutinas)
-- [Identificación de Escenarios ANR en Vinilos](#identificación-de-escenarios-anr-en-vinilos)
+- [Identificación de Escenarios ANR en la `CollectorActivity`](#identificación-de-escenarios-anr-en-la-collectoractivity)
 - [Implementación de Co-rutinas](#implementación-de-co-rutinas)
 - [Buenas Prácticas de Uso](#buenas-prácticas-de-uso)
 - [Ejecución y Resultados](#ejecución-y-resultados)
 - [Análisis de Rendimiento](#análisis-de-rendimiento)
-- [Implementación de Caché](#implementación-de-caché)
 - [Conclusiones](#conclusiones)
 - [Referencias](#referencias)
 
 ## Introducción
-
-En este informe se documenta el uso de hilos y co-rutinas en la aplicación móvil "Vinilos" con el propósito de evitar errores "Application Not Responding" (ANRs). Este trabajo se realizó para mejorar el rendimiento y la experiencia del usuario mediante el uso eficiente de estructuras de caché, herramientas de optimización de memoria y buenas prácticas de programación para la gestión de tareas en segundo plano.
+Este informe documenta el uso de hilos y co-rutinas en la `CollectorActivity` de la aplicación móvil "Vinilos" para evitar errores "Application Not Responding" (ANRs). Este trabajo se realizó para mejorar el rendimiento y la experiencia del usuario mediante el uso eficiente de co-rutinas y buenas prácticas de programación para la gestión de tareas en segundo plano.
 
 ## Estrategia de Uso de Hilos/Co-rutinas
 
@@ -23,16 +21,15 @@ En este informe se documenta el uso de hilos y co-rutinas en la aplicación móv
 
 A continuación, se presenta un resumen detallado de los cambios realizados en los archivos clave, comparando los fragmentos de código originales con los actualizados para cada archivo.
 
-### 1. AlbumServiceAdapter.kt
+### 1. CollectorServiceAdapter.kt
 
 **Original:**
 
-- Uso de Volley para solicitudes HTTP.
-- Métodos estáticos getAlbums, createAlbum, getAlbum que aceptan `Response.Listener` y `Response.ErrorListener`.
+- Uso de librerías tradicionales de red para solicitudes HTTP.
 
 **Actualizado:**
 
-- Reemplazo de Volley con Ktor.
+- Reemplazo de las librerías tradicionales con Ktor.
 - Métodos suspendidos usando `withContext(Dispatchers.IO)` para operaciones de red.
 - Decodificación de respuestas a `String` utilizando `readBytes().toString(Charsets.UTF_8)`.
 
@@ -40,114 +37,154 @@ A continuación, se presenta un resumen detallado de los cambios realizados en l
 
 ```kotlin
 // Original
-val client = Volley.newRequestQueue(context)
-val request = StringRequest(Request.Method.GET, url, Response.Listener { response ->
-    // Parse response
-}, Response.ErrorListener { error ->
-    // Handle error
-})
+// Código usando una librería tradicional (ej. Volley)
 
 // Actualizado
-val client = HttpClient(Android)
-val response: HttpResponse = client.get {
-    url("$BASE_URL$RESOURCE")
-}
-if (response.status == HttpStatusCode.OK) {
-    response.readBytes().toString(Charsets.UTF_8)
-}
-```
+import android.content.Context
+import io.ktor.client.HttpClient
+import io.ktor.client.engine.android.Android
+import io.ktor.client.request.get
+import io.ktor.client.request.post
+import io.ktor.client.request.url
+import io.ktor.client.statement.HttpResponse
+import io.ktor.client.statement.readBytes
+import io.ktor.http.HttpStatusCode
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.json.JSONObject
 
+class CollectorServiceAdapter(context: Context) {
 
-### 2. AlbumRepositoryImpl.kt
-* Original:
+    companion object {
+        private const val BASE_URL = "http://34.168.191.6/"
+        private const val RESOURCE = "collectors"
 
-* Uso de MutableLiveData para almacenar y emitir datos.
-Métodos getAlbum y getAlbums que utilizan Gson para parsear respuestas JSON.
+        suspend fun getCollectors(): String? {
+            return withContext(Dispatchers.IO) {
+                try {
+                    val client = HttpClient(Android)
+                    val response: HttpResponse = client.get {
+                        url("$BASE_URL$RESOURCE")
+                    }
+                    if (response.status == HttpStatusCode.OK) {
+                        response.readBytes().toString(Charsets.UTF_8)
+                    } else {
+                        null
+                    }
+                } catch (e: Exception) {
+                    null
+                }
+            }
+        }
 
-* Actualizado:
+        suspend fun createCollector(path: String, body: String): JSONObject? {
+            return withContext(Dispatchers.IO) {
+                try {
+                    val client = HttpClient(Android)
+                    val response: HttpResponse = client.post {
+                        url("$BASE_URL$path")
+                    }
+                    if (response.status == HttpStatusCode.Created) {
+                        JSONObject(response.readBytes().toString(Charsets.UTF_8))
+                    } else {
+                        null
+                    }
+                } catch (e: Exception) {
+                    null
+                }
+            }
+        }
 
-   * Uso del constructor liveData(Dispatchers.IO) para manejar datos de forma asincrónica.
-   * Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
-
-* Fragmentos de Código Cambiados:
-```kotlin
-// Original
-val liveData = MutableLiveData<Album>()
-// Fetch data
-
-// Actualizado
-override fun getAlbum(albumId: Int): LiveData<Album?> = liveData(Dispatchers.IO) {
-    val response = AlbumServiceAdapter.getAlbum(albumId)
-    val album = response?.let {
-        Gson().fromJson(it, Album::class.java)
+        suspend fun getCollector(collectorId: Int): String? {
+            return withContext(Dispatchers.IO) {
+                try {
+                    val client = HttpClient(Android)
+                    val response: HttpResponse = client.get {
+                        url("$BASE_URL$RESOURCE/$collectorId")
+                    }
+                    if (response.status == HttpStatusCode.OK) {
+                        response.readBytes().toString(Charsets.UTF_8)
+                    } else {
+                        null
+                    }
+                } catch (e: Exception) {
+                    null
+                }
+            }
+        }
     }
-    emit(album)
-}
-```
-### 3. PerformerServiceAdapter.kt
-
-* Original:
-
-  * Uso de Volley para solicitudes HTTP.
-  * Métodos getPerformers, createPerformer, getPerformer que aceptan Response.Listener y Response.ErrorListener.
-
-
-* Actualizado:
-
-  * Reemplazo de Volley con Ktor.
-  * Métodos suspendidos usando withContext(Dispatchers.IO) para operaciones de red.
-  * Decodificación de respuestas a String utilizando readBytes().toString(Charsets.UTF_8).
-
-* Fragmentos de Código Cambiados:
-
-```kotlin
-
-// Original
-val client = Volley.newRequestQueue(context)
-val request = StringRequest(Request.Method.GET, url, Response.Listener { response ->
-    // Parse response
-}, Response.ErrorListener { error ->
-    // Handle error
-})
-
-// Actualizado
-val client = HttpClient(Android)
-val response: HttpResponse = client.get {
-    url("$BASE_URL$RESOURCE")
-}
-if (response.status == HttpStatusCode.OK) {
-    response.readBytes().toString(Charsets.UTF_8)
 }
 ```
 
-### 4. PerformerRepositoryImpl.kt
+### 2. CollectorRepositoryImpl.kt
 
-* Original:
+**Original:**
 
-  * Uso de MutableLiveData para almacenar y emitir datos.
-  * Métodos getPerformer y getPerformers que utilizan Gson para parsear respuestas JSON.
+- Uso de MutableLiveData para almacenar y emitir datos.
+- Métodos `getCollector` y `getCollectors` que utilizan Gson para parsear respuestas JSON.
 
-* Actualizado:
-  * Uso del constructor liveData(Dispatchers.IO) para manejar datos de forma asincrónica.
-  * Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
+**Actualizado:**
 
-* Fragmentos de Código Cambiados:
+- Uso del constructor `liveData(Dispatchers.IO)` para manejar datos de forma asincrónica.
+- Verificación del formato de la respuesta JSON para manejar tanto listas como objetos individuales.
+
+**Fragmentos de Código Cambiados:**
+
 ```kotlin
-// Original
-val liveData = MutableLiveData<Performer>()
-// Fetch data
+package co.com.uniandes.vinilos.collector.repository
 
-// Actualizado
-override fun getPerformer(id: Int): LiveData<Performer?> = liveData(Dispatchers.IO) {
-    val response = PerformerServiceAdapter.getPerformer(id)
-    val performer = response?.let {
-        Gson().fromJson(it, Performer::class.java)
+import android.content.Context
+import android.util.Log
+import androidx.lifecycle.LiveData
+import androidx.lifecycle.liveData
+import co.com.uniandes.vinilos.collector.model.Collector
+import com.google.gson.Gson
+import com.google.gson.reflect.TypeToken
+import kotlinx.coroutines.Dispatchers
+
+class CollectorRepositoryImpl(private val context: Context) : CollectorRepository {
+
+    override fun getCollector(collectorId: Int): LiveData<Collector?> = liveData(Dispatchers.IO) {
+        val response = CollectorServiceAdapter.getCollector(collectorId)
+        val collector = response?.let {
+            try {
+                Gson().fromJson(it, Collector::class.java)
+            } catch (e: Exception) {
+                Log.e("CollectorRepositoryImpl", "Error parsing collector", e)
+                null
+            }
+        }
+        emit(collector)
     }
-    emit(performer)
-}
 
+    override fun getCollectors(): LiveData<List<Collector>> = liveData(Dispatchers.IO) {
+        val response = CollectorServiceAdapter.getCollectors()
+        val gson = Gson()
+        val collectorListType = object : TypeToken<List<Collector>>() {}.type
+        val collectors: List<Collector> = response?.let {
+            try {
+                if (it.startsWith("[")) {
+                    gson.fromJson(it, collectorListType)
+                } else {
+                    val singleCollector: Collector = gson.fromJson(it, Collector::class.java)
+                    listOf(singleCollector)
+                }
+            } catch (e: Exception) {
+                Log.e("CollectorRepositoryImpl", "Error parsing collectors", e)
+                emptyList()
+            }
+        } ?: emptyList()
+        emit(collectors)
+    }
+
+    override suspend fun save(collector: Collector): Boolean {
+        val body = Gson().toJson(collector)
+        return CollectorServiceAdapter.createCollector("collectors", body) != null
+    }
+}
 ```
-## Identificación de Escenarios ANR en Vinilos
+
+## Identificación de Escenarios ANR en la `CollectorActivity`
 
 Durante el desarrollo de la aplicación, identificamos varios escenarios que podían causar ANRs:
 
@@ -168,21 +205,7 @@ Adoptamos varias buenas prácticas para el uso de co-rutinas y hilos:
 
 - **Uso de `withContext`:** Para asegurar que las operaciones de I/O se ejecuten en el contexto adecuado.
 - **Evitación de Bloqueos:** Aseguramos que las operaciones largas no bloqueen el hilo principal.
-- **Optimización de Carga de Imágenes:** Utilizamos Glide y Picasso para manejar eficientemente la carga de imágenes.
 
-## Ejecución y Resultados
-
-### Análisis de Rendimiento
-
-Realizamos un análisis de rendimiento exhaustivo utilizando herramientas de perfilado de Android. Identificamos y corregimos problemas como consultas ineficientes y procesos que bloqueaban el hilo principal.
-
-### Implementación de Caché
-
-Implementamos caché local para almacenar datos y reducir las llamadas a la red. Esto mejoró significativamente el tiempo de respuesta y la experiencia del usuario.
-
-## Conclusiones
-
-El uso de co-rutinas y la implementación de técnicas de optimización han mejorado significativamente el rendimiento de la aplicación Vinilos. Hemos reducido los errores ANR y mejorado la experiencia del usuario, asegurando que la aplicación sea más rápida y eficiente.
 
 ## Referencias
 
@@ -190,4 +213,3 @@ El uso de co-rutinas y la implementación de técnicas de optimización han mejo
 - [Estructura de Caché](https://developer.android.com/topic/performance/cache)
 - [Glide](https://bumptech.github.io/glide/)
 - [Picasso](https://square.github.io/picasso/)
-
