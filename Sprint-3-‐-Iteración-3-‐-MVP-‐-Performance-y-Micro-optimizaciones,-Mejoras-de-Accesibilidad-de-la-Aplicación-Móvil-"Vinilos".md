@@ -69,7 +69,7 @@ Para mantener el rendimiento de la aplicación y mejorar la experiencia del usua
 - **Co-rutinas de Kotlin:** Delegar procesos pesados al hilo IO utilizando `Dispatchers.IO` para evitar errores ANR.
 - **Estrategias de Caching:** Implementar estructuras de caché para evitar llamadas duplicadas a la red, agilizando el rendimiento de las vistas.
 
-### Pruebas de Desempeño
+### Pruebas de Desempeño y Reconocimiento 
 
 - **Firebase Test Lab:** Evaluar la estabilidad de la aplicación en diferentes dispositivos. Adicionalmente, realizar pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
 
