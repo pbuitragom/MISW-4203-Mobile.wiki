@@ -4,20 +4,20 @@
 # Burndown Chart
 
 
-* ![Burndown Chart Sprint 3](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/07939c7a-2bd7-425a-8087-ac5c3f77a3e3)
-)
+* ![Burndown Chart Sprint 3](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/b33c6c42-6a52-4b21-8564-e02b8dfa2f31)
+
 
 
 ## Análisis del Burndown Chart
 
 * **Burn Down Chart - Herramienta en MIRO - Iteración 3 - Reporte actualizado a las actividades realizadas**
   * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
+  * [**Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
   * ![**Burn Down Chart - Imagen en MIRO - Iteración 3 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/c8a70374-630b-46e6-b3ef-6bcb18c75bc4)
   * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=36830218703)
 
   * **Burn Down Chart - Herramienta Para las estimación de las iteraciones**
-    * [**Burn Down Chart - Herramienta  propuesta Para las estimación de las iteraciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-1-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-1-%22Vinilos%22-%E2%80%90-Burndown-Chart#workspaces/my-team-workspace-66303ff0dc50f7000f2b833c/reports/milestones)
+    * [**Burn Down Chart - Herramienta  propuesta Para las estimación de las iteraciones**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki#workspaces/my-team-workspace-66303ff0dc50f7000f2b833c/reports/milestones)
 
 ## Análisis del Burndown Chart
 
