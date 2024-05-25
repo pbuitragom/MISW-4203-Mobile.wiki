@@ -62,7 +62,7 @@ El equipo de pruebas está compuesto por un Desarrollador Senior, un Analista de
 | Sistema    | Pruebas Unitarias                    | JUnit                       | Validar la lógica y funcionalidad de los componentes del código de manera aislada.                     |
 | Sistema    | Pruebas de Interfaz de Usuario UI    | Espresso                    | Automatizar la interacción con la interfaz de la aplicación.                                           |
 | Sistema    | Funcional y Pruebas Manuales         | Pruebas Manuales de Reconocimiento | Realizar pruebas exploratorias para identificar comportamientos inesperados.                   |
-| Sistema    | Pruebas de Reconocimiento Automatizadas | Monkey Testing           | Realizar pruebas aleatorias y exhaustivas.                                                             |
+| Sistema    | Pruebas de Reconocimiento Automatizadas | Firebase Test/Lab           | Realizar pruebas aleatorias y exhaustivas.                                                             |
 | Integración| Pruebas de API y en servidor         | Postman                     | Evaluar la correcta integración y respuesta de las APIs.                                               |
 | Sistema    | e2e                                  | Espresso (pruebas automatizadas) | Asegurar que las implementaciones recientes no introduzcan fallos en funcionalidades previamente verificadas. |
 | Sistema    | Análisis de calidad                  | Análisis Estático de Código | Desarrollar y ejecutar pruebas de extremo a extremo y de integración de datos.                         |

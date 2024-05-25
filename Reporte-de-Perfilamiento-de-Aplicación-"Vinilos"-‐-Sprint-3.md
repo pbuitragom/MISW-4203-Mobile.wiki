@@ -91,6 +91,6 @@ Se puede encontrar un video con el recorrido de extremo a extremo del perfilamie
 ## Referencias
 
 1. [Tutorial de Perfilamiento](https://thesoftwaredesignlab.github.io/SE4MACodelabs/android-profiling/index.html#0)
-2. [Pruebas de Reconocimiento Monkey y Firebase](https://thesoftwaredesignlab.github.io/SE4MACodelabs/monkey-rip-tests/index.html#0)
+2. [Pruebas de Reconocimiento Firebase](https://thesoftwaredesignlab.github.io/SE4MACodelabs/monkey-rip-tests/index.html#0)
 3. [Glide: Documentación Oficial](https://github.com/bumptech/glide)
 4. [Picasso: Documentación Oficial](https://square.github.io/picasso/)
