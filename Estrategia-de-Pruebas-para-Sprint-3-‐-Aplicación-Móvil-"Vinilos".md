@@ -114,33 +114,13 @@ Durante el Sprint 3 de la aplicación "Vinilos", se implementaron nuevas funcion
 * [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
 ### Pruebas de Accesibilidad:
-Se realizaron pruebas de accesibilidad utilizando la herramienta AXE para asegurar que la aplicación sea accesible para usuarios con discapacidades. Las pruebas incluyeron la verificación de:
+* [**Reporte de Accesibilidad en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
-- **Compatibilidad con lectores de pantalla:** Asegurando que todos los elementos interactivos sean accesibles mediante lectores de pantalla.
-- **Contraste de color:** Verificación del contraste de color en todos los elementos de la UI para garantizar la legibilidad.
-- **Navegación mediante teclado:** Asegurando que todas las funciones sean accesibles mediante navegación por teclado.
-- **Etiquetas y roles accesibles:** Verificación de que todos los elementos de la UI tengan etiquetas y roles apropiados para la accesibilidad.
+## Análisis de Desempeño ‐ Sprint 3
+* [**Informe Final de Análisis de Desempeño ‐ Sprint 3 ‐ Iteración 3 en "Vinilos"**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
 
-Las mejoras realizadas y las estrategias de pruebas implementadas han permitido asegurar que la aplicación "Vinilos" no solo cumpla con los requisitos funcionales, sino que también proporcione una experiencia accesible y de alta calidad a todos los usuarios.
-
-
-## Análisis de Desempeño en Actividades de Collector
-
-## Resultados Generales
-El análisis de la actividad CollectorActivity reveló un uso inicial elevado de CPU al cargar más de 10,000 registros, pero optimizamos el desarrollo, reduciendo significativamente el uso de la CPU. No se encontraron marcos inestables, lo que garantiza un desplazamiento fluido en la interfaz de usuario. El hilo principal pasó la mayor parte del tiempo en estado "Sleeping" (85.24%), indicando una espera por operaciones de entrada/salida y optimización del uso de CPU.
-
-#### En CollectorDetailActivity, observamos un alto uso inicial de CPU al cargar detalles de coleccionistas, pero la actividad gestionó eficientemente la carga de datos. Los hilos mostraron un buen manejo de entrada/salida, pasando la mayor parte del tiempo en estado "Runnable" (56.95%) y "Sleeping" (24.36%). En CollectorCreateActivity, aunque inicialmente la CPU mostró un uso elevado por la creación de datos, la actividad no causó problemas visibles de rendimiento, optimizando el tiempo del hilo en estado "Sleeping" (66.12%).
-
-#### Pruebas en Firebase Test Lab
-* General:
-* Nombre de la Prueba: Prueba Robo
-* Resultado General: Correcta, con 0 errores y 9 pruebas correctas en 9 dispositivos.
-* Dispositivos probados:
-  * Pixel 5: Uso de CPU variable con picos regulares entre 5% y 10%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
-  * AQUOS sense2 SH-01L: Uso de CPU variable con picos regulares entre 5% y 15%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
-  * Galaxy A03s: Uso de CPU variable con picos regulares entre 5% y 15%. Memoria inicial de 50 KiB incrementando hasta 200 KiB.
-
-* Las actividades manejan eficientemente la carga y creación de datos, sin causar problemas significativos de rendimiento visibles al usuario. La mayoría del tiempo del hilo está en estado de "Sleeping", lo que sugiere un buen manejo de entrada/salida y optimización del uso de CPU. Es importante seguir monitoreando el rendimiento en diferentes escenarios para asegurar un desempeño consistente.
+## Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs)
+* [**Reporte del Uso de Hilos Co‐rutinas para Evitar “Application Not Responding Errors” (ANRs) en "Vinilos" Sprint 3 ‐ Iteración 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
 
 #### Gestión de Defectos:
