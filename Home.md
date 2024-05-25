@@ -173,7 +173,7 @@
 -  [**Descripción de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-%E2%80%90-MVP-%E2%80%90-Performance-y-Micro-optimizaciones,-Mejoras-de-Accesibilidad-de-la-Aplicaci%C3%B3n-M%C3%B3vil-%22Vinilos%22)
 
 -  **Entregables de la iteración 3 - Sprint 3** 
-   * **Archivo APK listo para instalar**
+   * [**Archivo APK listo para instalar**]()
    * **Enlace a Repositorio**
      * [**README**](https://github.com/pbuitragom/MISW-4203-Mobile/blob/main/README.md) 
      * [**Tablero de Tareas**](https://github.com/users/pbuitragom/projects/3)
@@ -185,7 +185,7 @@
        * [**Release Sprint 3**]()
        * [**Código de la app con las historias de usuario de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main)  
        * [**Sprint 3 Review - Documento**]( https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-Review)
-       * **Sprint 3 Review - Video Reunión**
+       * [**Sprint 3 Review - Video Reunión**]()
        * [Video - Demostración Sprint 3](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ec_nILzY_a9Hm1EX6Sova-EBq0WDFNlwNrHbI0JmgqYZsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z0c6Bm)
      * [**Diseño arquitectónico**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Dise%C3%B1o-Arquitect%C3%B3nico-Sprint-3-%E2%80%90-Vinilos)
        * [**Diseño de UX/UI**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160)
@@ -225,9 +225,9 @@
   -  [**Sprint 2 Review - Documento**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-2-Review)
   -  [**Sprint 2 Review - Video Reunión**](https://www.loom.com/share/cf591e1f76d74b2693aec6e5c4a01759)
 - **Sprint 3**
-  - Demostración Sprint 3 - Video
+  - [Demostración Sprint 3 - Video](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ec_nILzY_a9Hm1EX6Sova-EBq0WDFNlwNrHbI0JmgqYZsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z0c6Bm)
   - [**Sprint 3 Review - Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Sprint-3-Review)
-  - Sprint 2 Review - Video Reunión**
+  - [Sprint 3 Review - Video Reunión**]()
 
 ### Sprint Retrospective
 - **Inception**
@@ -251,10 +251,10 @@
 - **Sprint 3**
   - [**Retrospectiva - Pagina Wiki**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
   - [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=164344887640)
-  - **Video - Reunión Retrospective Sprint 3 "Vinilos"**
+  - [**Video - Reunión Retrospective Sprint 3 "Vinilos"**]()
   * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - MIRO**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=328149946549)
   * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * **Video - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
+  * [**Video - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
 
 ### Reuniones de Equipo 
 - **Inception**
@@ -281,10 +281,10 @@
        * [**Reunión de equipo W7 - Reunión Reflexión de la estimación de la iteración 2 - Burndown Chart**](https://www.loom.com/share/65418513319a454d97d1a40a73097db2?sid=ad00adaa-cb56-475b-9e4e-707bcb17e7fa)
        * [**Reunión de equipo W7 - Reunión Planning Sprint 3**](https://www.loom.com/share/122eec78fc214155a11f6e1e93896fd0?sid=a269eb6e-24a4-4a3c-b378-fe60423cfcba)
   - Reunión de equipo W8
-       * **Reunión de equipo W8 - Reunión Demostración Sprint 3**
-       * **Reunión de equipo W8 - Reunión Demostracion Pruebas Sprint 3**
-       * **Reunión de equipo W8 - Reunión Retrospectiva Sprint 3**
-       * **Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**
+       * [**Reunión de equipo W8 - Reunión Demostración Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ec_nILzY_a9Hm1EX6Sova-EBq0WDFNlwNrHbI0JmgqYZsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z0c6Bm)
+       * [**Reunión de equipo W8 - Reunión Demostracion Pruebas Sprint 3**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
+       * [**Reunión de equipo W8 - Reunión Retrospectiva Sprint 3**]()
+       * [**Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
 
 ### Tablero de Tareas - Projects 
 - **Inception**
