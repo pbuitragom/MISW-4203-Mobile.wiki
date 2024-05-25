@@ -74,7 +74,7 @@ Estas funcionalidades mejoran significativamente la capacidad de los usuarios pa
 - **Componentes:** Se utilizaron `BottomNavigationView` y `NavigationView` para proporcionar un menú de navegación intuitivo y consistente en toda la aplicación.
 - **Integración:** Cada `Activity` se ajustó para incluir y manejar el menú de navegación, asegurando una experiencia de usuario fluida y coherente.
 
-### Iteración 3 - Sprint 3
+## Iteración 3 - Sprint 3
 
 ### HU05: Consultar listado de coleccionistas
 
@@ -121,7 +121,7 @@ Para mantener el rendimiento de la aplicación y mejorar la experiencia del usua
 
 ### Estrategias de Caché
 
-Utilizamos almacenamiento local para reducir las llamadas a la red. Siguiendo [este tutorial](https://developer.android.com/topic/performance/cache), implementamos caché para los datos de los álbumes, intérpretes y coleccionistas, mejorando significativamente la velocidad de carga y la experiencia del usuario.
+Utilizamos almacenamiento local para reducir las llamadas a la red. Implementamos caché para los datos de los álbumes, intérpretes y coleccionistas, mejorando significativamente la velocidad de carga y la experiencia del usuario.
 
 ### Uso de Glide y Picasso
 
@@ -135,6 +135,8 @@ Implementamos el patrón ViewHolder en nuestros adapters de RecyclerView. Esto m
 
 Siguiendo [este tutorial](https://developer.android.com/studio/profile), realizamos un perfilado exhaustivo de la aplicación. Identificamos problemas como consultas ineficientes en la base de datos y procesos que bloqueaban el hilo principal. Estos problemas fueron corregidos para mejorar el rendimiento general de la aplicación.
 
+* [**Reporte de Profiling**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
+
 ### Manejo de Hilos y Corrutinas
 
 Para evitar errores ANR, implementamos las siguientes técnicas:
@@ -142,15 +144,23 @@ Para evitar errores ANR, implementamos las siguientes técnicas:
 - **Co-rutinas de Kotlin:** Delegamos procesos pesados al hilo IO utilizando `Dispatchers.IO`, asegurando que las operaciones intensivas no bloqueen el hilo principal.
 - **Estrategias de Caching:** Implementamos estructuras de caché para evitar llamadas duplicadas a la red, agilizando el rendimiento de las vistas.
 
+* [**Reporte del Uso de Hilos Co‐rutinas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+
 ### Pruebas de Desempeño
 
 Realizamos pruebas de desempeño utilizando las siguientes herramientas:
 
 - **Firebase Test Lab:** Evaluamos la estabilidad de la aplicación en diferentes dispositivos, asegurando una experiencia de usuario consistente y sin fallos. Realizamos pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
+* [**Reporte de Análisis de Desempeño**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
 
 ### Reporte de Accesibilidad con Firebase
 
 Utilizamos Firebase para generar un reporte de accesibilidad, identificando áreas de mejora en la accesibilidad de la aplicación. Implementamos correcciones basadas en este reporte para asegurar que nuestra aplicación sea accesible para todos los usuarios.
+* [**Reporte de Accesibilidad**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+
+## Evidencias de Pruebas Espresso:
+* [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
+* [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
 ## Resultados Obtenidos
 
@@ -158,6 +168,6 @@ El Sprint 3 ha sido exitoso en la implementación de las historias de usuarios p
 
 ## Conclusiones del Sprint 3
 
-En resumen, el Sprint 3 ha sido un éxito en términos de implementación y optimización. Hemos logrado cumplir con los objetivos establecidos, mejorando significativamente la experiencia del usuario y la eficiencia de nuestra aplicación. El equipo está preparado para abordar el Sprint 4 con el mismo nivel de dedicación y profesionalismo, enfocado en seguir mejorando y expandiendo las capacidades de nuestra aplicación.
+En resumen, el Sprint 3 ha sido un éxito en términos de implementación y optimización. Hemos logrado cumplir con los objetivos establecidos, mejorando significativamente la experiencia del usuario y la eficiencia de nuestra aplicación.
 
 
