@@ -146,7 +146,7 @@ Para evitar errores ANR, implementamos las siguientes técnicas:
 
 * [**Reporte del Uso de Hilos Co‐rutinas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
 
-### Pruebas de Desempeño
+### Pruebas de Desempeño y Reconocimiento 
 
 Realizamos pruebas de desempeño utilizando las siguientes herramientas:
 
