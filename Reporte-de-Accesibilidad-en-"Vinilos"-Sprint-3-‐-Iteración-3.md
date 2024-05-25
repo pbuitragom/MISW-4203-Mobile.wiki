@@ -1,64 +1,63 @@
 # Reporte de Accesibilidad en "Vinilos" Sprint 3 ‐ Iteración 3
 
+## Análisis Basado en Test/Lab de firebase usando uno de los casos de prueba API 33
 
-Durante el Sprint 3 de desarrollo de la aplicación móvil "Vinilos", hemos enfocado nuestros esfuerzos en mejorar la accesibilidad de la aplicación. Reconociendo la importancia de la accesibilidad para proporcionar una experiencia inclusiva, hemos implementado varias mejoras y realizamos pruebas exhaustivas para asegurar que la aplicación sea accesible para todos los usuarios, incluyendo aquellos con discapacidades.
+![alt text](image-10.png)
 
-## Pruebas de Accesibilidad Realizadas
+### Descripción General
+Se exponen algunos problemas identificados y las posibles soluciones para mejorar la accesibilidad de la aplicación móvil "Vinilos".
 
-### Herramientas Utilizadas
+### Tamaño de Objetivos Táctiles
+**Problemas Identificados:**
+1. **Elementos Táctiles Demasiado Pequeños:**
+   - Se encontraron varios elementos táctiles con dimensiones inferiores a las recomendadas (48dp x 48dp).
+   - Ejemplos:
+     - Botón de comentario en la vista de detalles del álbum "Son del Caribe".
+     - Campos de entrada de texto (Nombre, Teléfono, Email) en el formulario de creación de coleccionistas.
+     - Elementos de la lista de coleccionistas (icono de menú de desbordamiento).
 
-1. **TalkBack:** Utilizamos TalkBack, la herramienta nativa de Android, para evaluar cómo los usuarios con discapacidades visuales interactúan con la aplicación.
-2. **Accessibility Scanner:** Instalamos y ejecutamos Accessibility Scanner para identificar oportunidades de mejora en la accesibilidad de la aplicación.
-3. **Pruebas Automatizadas de Accesibilidad:** Implementamos pruebas automatizadas usando la librería Accessibility Testing Framework for Android para validar los cambios de accesibilidad de manera continua.
+**Solución Propuesta:**
+- Aumentar las dimensiones de los elementos táctiles a un mínimo de 48dp x 48dp para facilitar la interacción táctil y cumplir con las recomendaciones de accesibilidad.
 
-### Tipos de Pruebas Realizadas
+### Contraste Bajo
+**Problemas Identificados:**
+1. **Relación de Contraste Insuficiente:**
+   - Se identificaron varios elementos con una relación de contraste insuficiente entre el texto y el fondo.
+   - Ejemplos:
+     - Texto de los elementos en la lista de coleccionistas.
+     - Información del álbum en la vista de detalles del álbum "Son del Caribe".
 
-1. **Pruebas de Lectores de Pantalla:**
-   - **Descripción de Contenido:** Verificamos que todos los elementos de la interfaz de usuario tuvieran descripciones de contenido adecuadas utilizando el atributo `android:contentDescription`.
-   - **Navegación Táctil:** Aseguramos que la navegación táctil fuera coherente y que todos los componentes interactivos fueran fácilmente localizables y usables mediante TalkBack.
+**Solución Propuesta:**
+- Incrementar la relación de contraste entre el texto y el fondo para cumplir con los estándares de accesibilidad (WCAG 2.1 recomienda una relación de al menos 4.5:1 para texto normal).
 
-2. **Pruebas de Texto a Voz y Voz a Texto:**
-   - **Implementación de Text to Speech (TTS):** Probamos la funcionalidad TTS en varias secciones de la aplicación para garantizar que el contenido textual pudiera ser leído en voz alta correctamente.
-   - **Reconocimiento de Voz:** Verificamos que los comandos de voz y la conversión de voz a texto funcionaran de manera eficiente, permitiendo a los usuarios interactuar con la aplicación sin necesidad de utilizar el teclado.
+### Etiquetas de Contenido
+**Problemas Identificados:**
+1. **Falta de Etiquetas Descriptivas:**
+   - Algunos elementos interactivos carecen de descripciones adecuadas, lo que dificulta su uso con lectores de pantalla.
+   - Ejemplos:
+     - Campo de búsqueda en la lista de coleccionistas.
+     - Botones y campos de entrada en el formulario de creación de coleccionistas.
 
-3. **Pruebas de Contraste de Colores:**
-   - **Evaluación de Contraste:** Revisamos todos los elementos visuales para asegurarnos de que los colores cumplieran con los estándares de contraste recomendados para usuarios con daltonismo y otras deficiencias visuales.
+**Solución Propuesta:**
+- Añadir descripciones de contenido (`android:contentDescription`) a todos los elementos interactivos para mejorar la compatibilidad con lectores de pantalla y proporcionar una mejor experiencia a los usuarios con discapacidades visuales.
 
-4. **Pruebas de Tamaño de Interfaz:**
-   - **Tamaño Mínimo de Componentes:** Verificamos que todos los componentes interactivos tuvieran un tamaño mínimo de 48 dp por 48 dp, según las recomendaciones para la exploración táctil.
+### Ejemplos Detallados
+A continuación, se presentan ejemplos los problemas identificados:
 
-## Mejoras Implementadas
+1. **Elemento Táctil (Botón de Comentario):**
+   - **Ruta de acceso:** `co.com.uniandes.vinilos:id/backImage`
+   - **Problema:** Tamaño del elemento táctil es 24dp x 24dp.
+   ![alt text](image-11.png)
+   ![alt text](image-12.png)
 
-### Descripciones de Contenido
+2. **Contraste de la Imagen (Lista de Coleccionistas):**
+   - **Ruta de acceso:** `co.com.uniandes.vinilos:id/action_bar/ActionMenuView[2]/OverflowMenuButton[1]`
+   - **Problema:** Relación de contraste de 2.65.
+   ![alt text](image-13.png)
+   ![alt text](image-14.png)
 
-- Añadimos descripciones de contenido detalladas (`android:contentDescription`) a todos los elementos de la interfaz de usuario, asegurando que TalkBack pudiera proporcionar información adecuada a los usuarios.
-
-### Text to Speech (TTS)
-
-- Implementamos TTS en las secciones críticas de la aplicación, permitiendo a los usuarios escuchar la información clave de manera clara y precisa.
-
-### Reconocimiento de Voz
-
-- Mejoramos la funcionalidad de reconocimiento de voz para permitir comandos de voz precisos y la conversión de voz a texto en áreas como la búsqueda y la navegación dentro de la aplicación.
-
-### Contraste de Colores
-
-- Ajustamos los colores de la interfaz para cumplir con los estándares de contraste, mejorando la legibilidad y la visibilidad para usuarios con deficiencias visuales.
-
-### Tamaño de Componentes
-
-- Aseguramos que todos los componentes interactivos tuvieran un tamaño adecuado para facilitar la navegación táctil, siguiendo la recomendación de un tamaño mínimo de 48 dp por 48 dp.
-
-## Resultados de las Pruebas
-
-Las pruebas de accesibilidad realizadas durante el Sprint 3 arrojaron los siguientes resultados:
-
-- **TalkBack:** La navegación y la descripción del contenido mediante TalkBack fueron fluidas y precisas, mejorando significativamente la experiencia para usuarios con discapacidades visuales.
-- **Accessibility Scanner:** Identificamos y corregimos varias oportunidades de mejora, como la falta de descripciones de contenido en algunos elementos y problemas menores de contraste de colores.
-- **Pruebas Automatizadas:** Las pruebas automatizadas validaron consistentemente las mejoras de accesibilidad implementadas, asegurando que la aplicación cumpliera con los estándares de accesibilidad en cada iteración de desarrollo.
-- **Firebase Test Lab:** Las pruebas en Firebase Test Lab aseguraron una cobertura amplia en diferentes dispositivos y escenarios, identificando y corrigiendo problemas específicos de accesibilidad en diversos contextos de uso.
-
-
-## Conclusión
-
-Durante el Sprint 3, logramos mejorar considerablemente la accesibilidad de la aplicación "Vinilos". Las mejoras implementadas y las pruebas exhaustivas nos permiten ofrecer una experiencia más inclusiva y accesible para todos los usuarios, independientemente de sus habilidades o limitaciones. Continuaremos evaluando y mejorando la accesibilidad en futuros sprints para asegurar que la aplicación cumpla con los más altos estándares de accesibilidad y usabilidad.
+3. **Etiqueta del Elemento (Campo de Búsqueda):**
+   - **Ruta de acceso:** `co.com.uniandes.vinilos:id/search_src_text`
+   - **Problema:** Falta de etiqueta descriptiva.
+   ![alt text](image-15.png)
+   ![alt text](image-16.png)
