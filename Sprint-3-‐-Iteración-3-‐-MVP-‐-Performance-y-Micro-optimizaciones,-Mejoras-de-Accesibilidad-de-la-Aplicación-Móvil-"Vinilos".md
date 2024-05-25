@@ -64,18 +64,30 @@ Para mantener el rendimiento de la aplicación y mejorar la experiencia del usua
 
 - **Análisis de Desempeño:** Realizar un perfilado exhaustivo de la aplicación siguiendo [este tutorial](https://developer.android.com/studio/profile) para identificar y corregir problemas de desempeño.
 
+* [**Reporte de Profiling**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
+
 ### Manejo de Hilos y Corrutinas
 
 - **Co-rutinas de Kotlin:** Delegar procesos pesados al hilo IO utilizando `Dispatchers.IO` para evitar errores ANR.
 - **Estrategias de Caching:** Implementar estructuras de caché para evitar llamadas duplicadas a la red, agilizando el rendimiento de las vistas.
 
+* [**Reporte del Uso de Hilos Co‐rutinas**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-del-Uso-de-Hilos-Co%E2%80%90rutinas-para-Evitar-%E2%80%9CApplication-Not-Responding-Errors%E2%80%9D-(ANRs)-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+
 ### Pruebas de Desempeño y Reconocimiento 
 
 - **Firebase Test Lab:** Evaluar la estabilidad de la aplicación en diferentes dispositivos. Adicionalmente, realizar pruebas de reconocimiento automatizadas para identificar y corregir posibles fallos en la interfaz de usuario y la lógica de la aplicación.
 
+* [**Reporte de Análisis de Desempeño**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Informe-Final-de-An%C3%A1lisis-de-Desempe%C3%B1o-%E2%80%90-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3-en-%22Vinilos%22)
+
 ### Accesibilidad con Firebase
 
 - **Accesibilidad:** Utilizar Firebase para generar un reporte de accesibilidad e implementar correcciones para asegurar que la aplicación sea accesible para todos los usuarios.
+
+* [**Reporte de Accesibilidad**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Reporte-de-Accesibilidad-en-%22Vinilos%22-Sprint-3-%E2%80%90-Iteraci%C3%B3n-3)
+
+## Pruebas Espresso:
+* [**Código Script/Casos de Pruebas**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main/app/src/androidTest/java/co/com/uniandes/vinilos/collector/view)
+* [**Video de Ejecución de Pruebas E2E**](https://www.loom.com/share/f266c8968f8c4838b94c04a1c5507560?sid=155d4baf-e7c6-4345-b220-b74806d67085)
 
 ## Conclusión
 
