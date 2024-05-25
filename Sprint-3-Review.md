@@ -166,6 +166,11 @@ Utilizamos Firebase para generar un reporte de accesibilidad, identificando áre
 
 El Sprint 3 ha sido exitoso en la implementación de las historias de usuarios planificadas y en la optimización del rendimiento de la aplicación. Las funcionalidades añadidas y las mejoras de rendimiento proporcionan una experiencia de usuario fluida y eficiente.
 
+   * [**Archivo APK listo para instalar**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/download/v0.0.3/vinyls.zip)
+   * [**Release Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/releases/tag/v0.0.3)
+   * [**Código de la app con las historias de usuario de la iteración 3 - Sprint 3**](https://github.com/pbuitragom/MISW-4203-Mobile/tree/main)  
+   * [**Video - Demostración Sprint 3**](https://uniandes-my.sharepoint.com/:v:/g/personal/p_buitragom_uniandes_edu_co/Ec_nILzY_a9Hm1EX6Sova-EBq0WDFNlwNrHbI0JmgqYZsQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=z0c6Bm)
+
 ## Conclusiones del Sprint 3
 
 En resumen, el Sprint 3 ha sido un éxito en términos de implementación y optimización. Hemos logrado cumplir con los objetivos establecidos, mejorando significativamente la experiencia del usuario y la eficiencia de nuestra aplicación.
