@@ -35,7 +35,7 @@ Se incorpora un menú global que permite la navegación eficiente entre las dive
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/d6384a15-6c34-4ad6-8769-5990c7242c7f)
 
 
-- **Crear Coleccionista ([HU8](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Esta funcionalidad permite agregar nuevos coleccionistas a la base de datos para que puedan empezar a utilizar la plataforma y gestionar su colección de música.
+- **Crear Coleccionista ([HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Esta funcionalidad permite agregar nuevos coleccionistas a la base de datos para que puedan empezar a utilizar la plataforma y gestionar su colección de música.
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/1183aa64-becf-4fc2-93b4-9942562f901f)
 
 
