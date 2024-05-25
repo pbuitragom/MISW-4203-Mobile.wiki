@@ -31,11 +31,18 @@ Se incorpora un menú global que permite la navegación eficiente entre las dive
 - ![HU06](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/5ec5e928-bb86-42e6-b683-5222a34639f2)
 
 
-- **Crear Álbum ([HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07))**: Permite a coleccionistas añadir nuevos álbumes al catálogo con la opción de incluir información detallada y cargar imágenes.
+- **Gestionar Menú ([HU07](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07))**: Esta funcionalidad permite a los usuarios navegar fácilmente entre las secciones de álbumes, artistas y coleccionistas utilizando un menú de navegación
+* ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/d6384a15-6c34-4ad6-8769-5990c7242c7f)
+
+
+- **Crear Coleccionista ([HU8](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Esta funcionalidad permite agregar nuevos coleccionistas a la base de datos para que puedan empezar a utilizar la plataforma y gestionar su colección de música.
+* ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/1183aa64-becf-4fc2-93b4-9942562f901f)
+
+
+- **Crear Álbum ([HU10](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU07))**: Permite a coleccionistas añadir nuevos álbumes al catálogo con la opción de incluir información detallada y cargar imágenes.
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/0ce4716a-36fb-492d-82fd-2aa29a7c7caa)
 
-
-- **Comentar en Álbum ([HU08](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Habilita a los coleccionistas para comentar sobre álbumes y compartir opiniones.
+- **Comentar en Álbum ([HU11](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/HU08))**: Habilita a los coleccionistas para comentar sobre álbumes y compartir opiniones.
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/1ab67952-6096-47c6-9d5a-fc476efc98cd)
 
 Consulta el siguiente enlace para ver el funcionamiento del [**Diseño UX/UI - ENLACE FIGMA**](https://www.figma.com/proto/jrm7H4gss8AXtnhRC3Ar2L/Material-3-Design-Kit-(Community)?node-id=57-47160&scaling=min-zoom&page-id=11%3A1833&starting-point-node-id=57%3A47160) 
