@@ -12,7 +12,7 @@
 
 * **Burn Down Chart - Herramienta en MIRO - Iteración 3 - Reporte actualizado a las actividades realizadas**
   * [**Reflexión estimación de la Iteración 3 "Vinilos" - Burndown Chart - Página WIKI**](https://github.com/pbuitragom/MISW-4203-Mobile/wiki/Retrospectiva-del-Sprint-3-%E2%80%90-Reflexi%C3%B3n-estimaci%C3%B3n-de-la-Iteraci%C3%B3n-3-%22Vinilos%22-%E2%80%90-Burndown-Chart)
-  * [**Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**]()
+  * [**Reunión de equipo W8 - Reunión Reflexión de la estimación de la iteración 3 - Burndown Chart**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYwqxa8UQzZHkiBTSO0eL24BA6KlhyAJEwIm94JzyLl4Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zYzsZh)
   * ![**Burn Down Chart - Imagen en MIRO - Iteración 3 - Reporte Actualizado a las actividades realizadas**](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/c8a70374-630b-46e6-b3ef-6bcb18c75bc4)
   * [**Enlace a MIRO de Burn Down Chart**](https://miro.com/app/board/uXjVKNeeb18=/?share_link_id=36830218703)
 
@@ -55,7 +55,7 @@ Posterior al análisis del Burndown Chart, concluimos que nuestro equipo está b
 ## Enlaces a Herramientas Retrospective - Sprint 3 
 
 * [**Retrospective Sprint 3 - MIRO**](https://miro.com/app/board/uXjVKXlw2qM=/?share_link_id=49790242990)
-* [**Video - Reunión Retrospective Sprint 3 "Vinilos"**]()
+* [**Video - Reunión Retrospective Sprint 3 "Vinilos"**](https://uniandes-my.sharepoint.com/:v:/g/personal/i_sinning_uniandes_edu_co/EYwqxa8UQzZHkiBTSO0eL24BA6KlhyAJEwIm94JzyLl4Xg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=zYzsZh)
 * ![image](https://github.com/pbuitragom/MISW-4203-Mobile/assets/142732610/a0c1bec3-e42d-4711-9c6b-6e8f0d0ed5f4)
 
 Durante el Sprint 2 del Proyecto Vinilos, el equipo llevó a cabo una retrospectiva para analizar el progreso y determinar áreas de mejora. Por consiguiente, presentamos las observaciones y acciones derivadas de esta sesión, con un enfoque en la implementación de prácticas ágiles efectivas.
